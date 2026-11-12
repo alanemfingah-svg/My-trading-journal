@@ -1,0 +1,485 @@
+[
+  {
+    "database": "Advance Report",
+    "templatePageIds": [
+      "c8d32844-b64c-8301-89f7-01d79ecf74ad"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Transactions / Database",
+    "templatePageIds": [
+      "0d432844-b64c-8383-a8d9-01efa691a858"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Accounts",
+    "templatePageIds": [
+      "6ff32844-b64c-82ff-8623-81b01b4aa5bd"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Symbols",
+    "templatePageIds": [
+      "8c432844-b64c-8345-a18f-01fcb8568580"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Time Frames",
+    "templatePageIds": [
+      "b2f32844-b64c-83f7-8baf-8198cf229d03"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Models",
+    "templatePageIds": [
+      "99832844-b64c-83da-9a4b-01b7cfce721f"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Confluences",
+    "templatePageIds": [
+      "98832844-b64c-8347-ad03-0103bd0cd296"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Entry Signal",
+    "templatePageIds": [
+      "75632844-b64c-831c-a935-01c67c751fe3"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Trading Order Types",
+    "templatePageIds": [
+      "41632844-b64c-8261-9366-81b7b05844e1"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Types of Trades",
+    "templatePageIds": [
+      "d6732844-b64c-82f1-9f3c-01b1e2f37177"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Bias Review",
+    "templatePageIds": [
+      "cce32844-b64c-8244-9c3e-0170afa2d6cb"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Bias STATS / Year",
+    "templatePageIds": [
+      "f8a32844-b64c-837a-b332-0131603ed0b2"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Bias STATS / Current Year",
+    "templatePageIds": [
+      "d1132844-b64c-8291-9d30-019e497d64cb"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Bias STATS / Month",
+    "templatePageIds": [
+      "8ed32844-b64c-8254-b42d-81861a4f5b5e"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Bias STATS / Current Month",
+    "templatePageIds": [
+      "27932844-b64c-824c-9d74-016a1a0f7016"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Bias STATS / Week Days",
+    "templatePageIds": [
+      "77c32844-b64c-831c-be66-019ed62a69cb"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Bias STATS / Current Week",
+    "templatePageIds": [
+      "5b532844-b64c-83a8-8c24-817f41a217ec"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Market Sessions",
+    "templatePageIds": [
+      "e1032844-b64c-8268-8b9a-016fcc5e60dd"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "After-Action Report",
+    "templatePageIds": [
+      "8a032844-b64c-8201-b48c-810ec8f90582"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Lesson Learned",
+    "templatePageIds": [
+      "b6f32844-b64c-8307-923e-01c49e717bd3"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Key Levels",
+    "templatePageIds": [
+      "f0232844-b64c-8268-9eec-81585b5caa1e"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Trade Timeline",
+    "templatePageIds": [
+      "a2232844-b64c-82b9-b3eb-01218af25712"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Setup Grade",
+    "templatePageIds": [
+      "49832844-b64c-8271-9ed5-810047c3ddb2"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Market Conditions",
+    "templatePageIds": [
+      "24332844-b64c-83c2-889c-81ddd3ba8a33"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "SL Management",
+    "templatePageIds": [
+      "bf132844-b64c-8222-a726-0164bb26eb05"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "TP Management",
+    "templatePageIds": [
+      "10c32844-b64c-8215-9952-8184c0e4119f"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Trading / Research",
+    "templatePageIds": [
+      "39b32844-b64c-8327-acea-814e91a11bd0"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Trade Mistakes",
+    "templatePageIds": [
+      "fdf32844-b64c-831e-b1f1-01c76bfd91c9"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "News Impact",
+    "templatePageIds": [
+      "9c432844-b64c-8379-8682-817d94735dbb"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Entry Performance",
+    "templatePageIds": [
+      "eb832844-b64c-828f-9402-81c6bf7b99e8"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Markets",
+    "templatePageIds": [
+      "caa32844-b64c-83e0-879f-814ff0e1dc74"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Pre-Trade Checklist",
+    "templatePageIds": [
+      "1e032844-b64c-820b-bf4b-01822b93484b"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Entry Rules",
+    "templatePageIds": [
+      "83432844-b64c-8254-9e95-01364c782bbf"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Exit Rules",
+    "templatePageIds": [
+      "02632844-b64c-8394-ac45-012a1bfc7025"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Trades",
+    "templatePageIds": [
+      "7ad32844-b64c-83b1-b088-01f45c33c9c5"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Daily Reports",
+    "templatePageIds": [
+      "93132844-b64c-8360-8d07-01d1c3ea8881"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Weekly Report",
+    "templatePageIds": [
+      "93332844-b64c-83e9-82d6-81c8de75200a"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Monthly Reports",
+    "templatePageIds": [
+      "40132844-b64c-82c5-a2cf-815e30ca7b6b"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Yearly Reports",
+    "templatePageIds": [
+      "d5c32844-b64c-830a-9631-019bca3fdebd"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "LeaderBoard",
+    "templatePageIds": [
+      "b3832844-b64c-836c-b0d2-81627cb3508c"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Psychology Tracker",
+    "templatePageIds": [
+      "a0932844-b64c-8366-9a8b-013c6788e5bc"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Date Year Report",
+    "templatePageIds": [
+      "da532844-b64c-8251-ad1f-815a820cc328"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Date Month Report",
+    "templatePageIds": [
+      "bdd32844-b64c-8320-96aa-81d4bce0c5ce"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Date Day Report",
+    "templatePageIds": [
+      "06232844-b64c-8231-964f-01b28d31c3c4"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Books",
+    "templatePageIds": [
+      "0fb32844-b64c-83c4-a6aa-819e75222c2f"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Books Categories",
+    "templatePageIds": [
+      "15b32844-b64c-8293-9139-81a2d3deac0c"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Book Authors",
+    "templatePageIds": [
+      "cbb32844-b64c-821a-8a49-811e522e5a61"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Books Quotes",
+    "templatePageIds": [
+      "2cb32844-b64c-83a0-9aca-810940d5f461"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Books Stats",
+    "templatePageIds": [
+      "f4032844-b64c-8201-a71e-813c450549ff"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Resources Categories",
+    "templatePageIds": [
+      "b4a32844-b64c-82fc-980c-01f0f035789c"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Resources Type",
+    "templatePageIds": [
+      "0f932844-b64c-824a-94c1-81bd6073e36c"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Resources Items",
+    "templatePageIds": [
+      "6ec32844-b64c-8354-b4b6-815eec54531d"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Notebooks",
+    "templatePageIds": [
+      "81b32844-b64c-825e-b674-01066ba0d18e"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Notes",
+    "templatePageIds": [
+      "13732844-b64c-82d6-88ff-01406d16dc31"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Note Type",
+    "templatePageIds": [
+      "47532844-b64c-8377-81a3-01a9bf914c19"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Tasks DataBase",
+    "templatePageIds": [
+      "4a732844-b64c-82fa-be23-012e275147b6"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Task-Tags DataBase",
+    "templatePageIds": [
+      "35e32844-b64c-8273-bec4-8114d3a4d6ed"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Habits",
+    "templatePageIds": [
+      "c1932844-b64c-8379-a252-01fb180542cb"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Habits Setting",
+    "templatePageIds": [
+      "57f32844-b64c-8366-aeb4-814cb2cb096f"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Goals Tracker",
+    "templatePageIds": [
+      "d1432844-b64c-83fb-b4e9-01ab8af32b4c"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Goals Tracker / Tasks",
+    "templatePageIds": [
+      "18a32844-b64c-8227-92d3-81cf601ee667"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "Goals Tracker / Areas",
+    "templatePageIds": [
+      "49932844-b64c-82c4-93f4-8138dba5d857"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "FinanceTracker / Accounts",
+    "templatePageIds": [
+      "95932844-b64c-82c7-bc3a-01ef9efc47d0"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "FinanceTracker / Expenses",
+    "templatePageIds": [
+      "75232844-b64c-8391-8087-019d65830eaa"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "FinanceTracker / Incomes",
+    "templatePageIds": [
+      "42f32844-b64c-8350-b390-0116128a73ae"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "FinanceTracker / Categories",
+    "templatePageIds": [
+      "c5832844-b64c-8336-8fb2-013bafb27dbc"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "FinanceTracker / Accounts Transfers",
+    "templatePageIds": [
+      "51832844-b64c-83d8-90ea-819813055776"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "FinanceTracker / Goals",
+    "templatePageIds": [
+      "ab832844-b64c-83fd-ba92-012500a99104"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  },
+  {
+    "database": "FinanceTracker / Subscriptions",
+    "templatePageIds": [
+      "24132844-b64c-82f4-b4da-01450dea2204"
+    ],
+    "bodyStatus": "IDENTIFIED_NOT_TRANSCRIBED"
+  }
+]

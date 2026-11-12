@@ -1,0 +1,11 @@
+{
+  "collectionUrl": "collection://ab432844-b64c-8307-924a-873ae1e577bb",
+  "query": "SELECT \"Name\" FROM \"collection://ab432844-b64c-8307-924a-873ae1e577bb\" LIMIT 100",
+  "columns": [
+    "Name"
+  ],
+  "has_more": false,
+  "rowCount": 0,
+  "error": null,
+  "rows": []
+}

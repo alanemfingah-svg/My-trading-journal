@@ -1,0 +1,53 @@
+{
+  "collectionUrl": "collection://82c32844-b64c-83ec-bf92-878c8c37790a",
+  "query": "SELECT \"Name\", \"Resource URL\", \"Type\", \"Categories\" FROM \"collection://82c32844-b64c-83ec-bf92-878c8c37790a\" LIMIT 100",
+  "columns": [
+    "Name",
+    "Resource URL",
+    "Type",
+    "Categories"
+  ],
+  "descriptionColumn": null,
+  "note": "Resources Items has no description property and the fetched sqlite table has no description column, so description was not queried.",
+  "has_more": false,
+  "rowCount": 6,
+  "error": null,
+  "rows": [
+    {
+      "Name": "Barchart",
+      "Resource URL": "https://www.barchart.com/",
+      "Type": "[\"https://app.notion.com/f9f32844b64c82cdaf10010aa8df7792\"]",
+      "Categories": "[\"https://app.notion.com/63832844b64c83d285ba819ecd3005e5\"]"
+    },
+    {
+      "Name": "Excalidraw",
+      "Resource URL": null,
+      "Type": "[\"https://app.notion.com/b2332844b64c82c99c9d01bcc79aab5e\"]",
+      "Categories": null
+    },
+    {
+      "Name": "Treasury Auctions",
+      "Resource URL": "https://treasurydirect.gov/auctions/upcoming/",
+      "Type": "[\"https://app.notion.com/f9f32844b64c82cdaf10010aa8df7792\"]",
+      "Categories": "[\"https://app.notion.com/71e32844b64c82acb8fe01658410c27e\"]"
+    },
+    {
+      "Name": "ForexFactory",
+      "Resource URL": "forexfactory.com",
+      "Type": "[\"https://app.notion.com/f9f32844b64c82cdaf10010aa8df7792\"]",
+      "Categories": "[\"https://app.notion.com/ccc32844b64c821da98f014d0f461242\"]"
+    },
+    {
+      "Name": "Myfxbook",
+      "Resource URL": "https://www.myfxbook.com/",
+      "Type": "[\"https://app.notion.com/f9f32844b64c82cdaf10010aa8df7792\"]",
+      "Categories": null
+    },
+    {
+      "Name": "TradingView",
+      "Resource URL": "Tradingview.com",
+      "Type": "[\"https://app.notion.com/f9f32844b64c82cdaf10010aa8df7792\"]",
+      "Categories": "[\"https://app.notion.com/63832844b64c83d285ba819ecd3005e5\"]"
+    }
+  ]
+}

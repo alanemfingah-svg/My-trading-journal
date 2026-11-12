@@ -1,0 +1,2169 @@
+{
+  "relationCount": 215,
+  "rollupCount": 1,
+  "relations": [
+    {
+      "database": "Advance Report",
+      "property": "Account",
+      "targetId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "target": "Accounts",
+      "reversePropertyId": "JoFz",
+      "limit": 1,
+      "reverseProperty": "Advance Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Transactions / Database",
+      "property": "Account",
+      "targetId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "target": "Accounts",
+      "reversePropertyId": "?yB~",
+      "limit": 1,
+      "reverseProperty": "Transactions",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Accounts",
+      "property": "Monthly Report",
+      "targetId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "target": "Monthly Reports",
+      "reversePropertyId": "=ETv",
+      "limit": null,
+      "reverseProperty": "Account",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Accounts",
+      "property": "Transactions",
+      "targetId": "55232844-b64c-824c-89af-8736180e520f",
+      "target": "Transactions / Database",
+      "reversePropertyId": "ZHbx",
+      "limit": null,
+      "reverseProperty": "Account",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Accounts",
+      "property": "Advance Report",
+      "targetId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "target": "Advance Report",
+      "reversePropertyId": "unsL",
+      "limit": null,
+      "reverseProperty": "Account",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Accounts",
+      "property": "Daily Report",
+      "targetId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "target": "Daily Reports",
+      "reversePropertyId": "=ETv",
+      "limit": null,
+      "reverseProperty": "Account",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Accounts",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "Dj<V",
+      "limit": null,
+      "reverseProperty": "Account",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Accounts",
+      "property": "Yearly Reports",
+      "targetId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "target": "Yearly Reports",
+      "reversePropertyId": "=ETv",
+      "limit": null,
+      "reverseProperty": "Account",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Trade Errors",
+      "targetId": "74332844-b64c-8210-92fe-077091aa536a",
+      "target": "Trade Mistakes",
+      "reversePropertyId": "TOl\\",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Date Hour Report",
+      "targetId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "target": "Date Hour Report",
+      "reversePropertyId": "WSIE",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Time Frames",
+      "targetId": "43732844-b64c-8397-af0b-0788c4106852",
+      "target": "Time Frames",
+      "reversePropertyId": "rhL@",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Market Direction",
+      "targetId": "3f0a8f99-d332-45d9-981d-403040854a4c",
+      "target": null,
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "TARGET_SCHEMA_NOT_IN_WORKSPACE"
+    },
+    {
+      "database": "Symbols",
+      "property": "Types of Trades",
+      "targetId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "target": "Types of Trades",
+      "reversePropertyId": "SBny",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Dates Report",
+      "targetId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "target": "Date Year Report",
+      "reversePropertyId": ">Cf{",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Models",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "_\\^X",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Date Day Report",
+      "targetId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "target": "Date Day Report",
+      "reversePropertyId": "u[^?",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Sessions",
+      "targetId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "target": "Market Sessions",
+      "reversePropertyId": "O{]~",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Confluences",
+      "targetId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "target": "Confluences",
+      "reversePropertyId": "mtJv",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Date Month Report",
+      "targetId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "target": "Date Month Report",
+      "reversePropertyId": "gEi|",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "paAz",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "Market",
+      "targetId": "00532844-b64c-83a4-99f4-078bcee4616e",
+      "target": "Markets",
+      "reversePropertyId": "On}Y",
+      "limit": 1,
+      "reverseProperty": "Symbols",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "News Impact",
+      "targetId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "target": "News Impact",
+      "reversePropertyId": "yGEU",
+      "limit": null,
+      "reverseProperty": "Symbol",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Symbols",
+      "property": "psychology",
+      "targetId": "aa6688a3-b329-42db-b550-f02248683b78",
+      "target": null,
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "TARGET_SCHEMA_NOT_IN_WORKSPACE"
+    },
+    {
+      "database": "Time Frames",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Time Frames",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "hflF",
+      "limit": 1,
+      "reverseProperty": "Time Frames",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Time Frames",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "`}wz",
+      "limit": null,
+      "reverseProperty": "Entry TimeFrame",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Time Frames",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "C\\jj",
+      "limit": 1,
+      "reverseProperty": "Time Frames",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "peir",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "News Impact",
+      "targetId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "target": "News Impact",
+      "reversePropertyId": "@mGc",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Trading Plan",
+      "targetId": "2279a196-6e7d-80e1-970c-000b14c0f4cd",
+      "target": null,
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "TARGET_SCHEMA_NOT_IN_WORKSPACE"
+    },
+    {
+      "database": "Models",
+      "property": "Confluences",
+      "targetId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "target": "Confluences",
+      "reversePropertyId": "RHwk",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Types of Trades",
+      "targetId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "target": "Types of Trades",
+      "reversePropertyId": "qij~",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Market Direction",
+      "targetId": "3f0a8f99-d332-45d9-981d-403040854a4c",
+      "target": null,
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "TARGET_SCHEMA_NOT_IN_WORKSPACE"
+    },
+    {
+      "database": "Models",
+      "property": "Trade Errors",
+      "targetId": "74332844-b64c-8210-92fe-077091aa536a",
+      "target": "Trade Mistakes",
+      "reversePropertyId": "S[wt",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Date Day Report",
+      "targetId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "target": "Date Day Report",
+      "reversePropertyId": "mF~A",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Sessions",
+      "targetId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "target": "Market Sessions",
+      "reversePropertyId": "PbFf",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "S[pS",
+      "limit": 1,
+      "reverseProperty": "Models",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "psychology",
+      "targetId": "aa6688a3-b329-42db-b550-f02248683b78",
+      "target": null,
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "TARGET_SCHEMA_NOT_IN_WORKSPACE"
+    },
+    {
+      "database": "Models",
+      "property": "Date Hour Report",
+      "targetId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "target": "Date Hour Report",
+      "reversePropertyId": "}B>L",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Time Frames",
+      "targetId": "43732844-b64c-8397-af0b-0788c4106852",
+      "target": "Time Frames",
+      "reversePropertyId": "L>ek",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Date Year Report",
+      "targetId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "target": "Date Year Report",
+      "reversePropertyId": "yvFk",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Date Month Report",
+      "targetId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "target": "Date Month Report",
+      "reversePropertyId": "kgBn",
+      "limit": null,
+      "reverseProperty": "Model",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Models",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Confluences",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "QzM=",
+      "limit": null,
+      "reverseProperty": "Confluences",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Confluences",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Confluences",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "=yJq",
+      "limit": 1,
+      "reverseProperty": "Confluences",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Confluences",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "iKmz",
+      "limit": 1,
+      "reverseProperty": "Confluences",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Signal",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "v}La",
+      "limit": null,
+      "reverseProperty": "Entry Signal",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Signal",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Signal",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Signal",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trading Order Types",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trading Order Types",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trading Order Types",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trading Order Types",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "Tcs_",
+      "limit": null,
+      "reverseProperty": "Order Type",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Types of Trades",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Types of Trades",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "FJbM",
+      "limit": 1,
+      "reverseProperty": "Types of Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Types of Trades",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "IA@S",
+      "limit": 1,
+      "reverseProperty": "Types of Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Types of Trades",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "jGck",
+      "limit": null,
+      "reverseProperty": "Type of Trade",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias Review",
+      "property": "Instrument",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias Review",
+      "property": "Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "{:~j",
+      "limit": null,
+      "reverseProperty": "Bias Review",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias Review",
+      "property": "Related Bias Review",
+      "targetId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "reversePropertyId": "XL?E",
+      "limit": null,
+      "reverseProperty": "Related Bias Review",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias Review",
+      "property": "Forecasted Bias",
+      "targetId": "20532844-b64c-830a-a965-078d9564e365",
+      "target": "Bias",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias STATS / Year",
+      "property": "Bias Review",
+      "targetId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias STATS / Current Year",
+      "property": "Bias Review",
+      "targetId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias STATS / Month",
+      "property": "Bias Review",
+      "targetId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias STATS / Current Month",
+      "property": "Bias Review",
+      "targetId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias STATS / Week Days",
+      "property": "Bias Review",
+      "targetId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias STATS / Current Week",
+      "property": "Bias Review",
+      "targetId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Market Sessions",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "]CHB",
+      "limit": 1,
+      "reverseProperty": "Sessions",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Market Sessions",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "]~s<",
+      "limit": 1,
+      "reverseProperty": "Sessions",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Market Sessions",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "tN>j",
+      "limit": null,
+      "reverseProperty": "Session",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Market Sessions",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "After-Action Report",
+      "property": "Trade",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Lesson Learned",
+      "property": "Trade",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Key Levels",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Key Levels",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Key Levels",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "PqI~",
+      "limit": null,
+      "reverseProperty": "Key Levels",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Key Levels",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trade Timeline",
+      "property": "Trade",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Setup Grade",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Setup Grade",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Setup Grade",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "GnHd",
+      "limit": null,
+      "reverseProperty": "Setup Grade",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Setup Grade",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Market Conditions",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Market Conditions",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Market Conditions",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Market Conditions",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "`snr",
+      "limit": null,
+      "reverseProperty": "Market Conditions",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "SL Management",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "SL Management",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "SL Management",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "SL Management",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "mufL",
+      "limit": null,
+      "reverseProperty": "SL Management",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "TP Management",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "TP Management",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "TP Management",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "TP Management",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "PQkl",
+      "limit": null,
+      "reverseProperty": "TP Management",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trading / Research",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trading / Research",
+      "property": "Ticker",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trade Mistakes",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "YfUu",
+      "limit": 1,
+      "reverseProperty": "Trade Errors",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trade Mistakes",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "<Tud",
+      "limit": 1,
+      "reverseProperty": "Trade Errors",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trade Mistakes",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trade Mistakes",
+      "property": "Related Trade Mistakes",
+      "targetId": "74332844-b64c-8210-92fe-077091aa536a",
+      "target": "Trade Mistakes",
+      "reversePropertyId": "m`KI",
+      "limit": null,
+      "reverseProperty": "Related Trade Mistakes",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trade Mistakes",
+      "property": "Trades_STATS",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "^{DJ",
+      "limit": null,
+      "reverseProperty": "Trade Mistakes STATS",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trade Mistakes",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "^g{[",
+      "limit": null,
+      "reverseProperty": "Mistakes",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "News Impact",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": ";>|h",
+      "limit": 1,
+      "reverseProperty": "News Impact",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "News Impact",
+      "property": "Live Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "BTWG",
+      "limit": null,
+      "reverseProperty": "News Impact",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "News Impact",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "News Impact",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "}Ai[",
+      "limit": 1,
+      "reverseProperty": "News Impact",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Order Type",
+      "targetId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "target": "Trading Order Types",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "News Impact",
+      "targetId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "target": "News Impact",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Related check_entries (don't change)",
+      "targetId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "target": "Entry Performance",
+      "reversePropertyId": "UebD",
+      "limit": null,
+      "reverseProperty": "Related check_entries (don't change)",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "SL Management",
+      "targetId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "target": "SL Management",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Key Levels",
+      "targetId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "target": "Key Levels",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Session",
+      "targetId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "target": "Market Sessions",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Entry Signal",
+      "targetId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "target": "Entry Signal",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "TP Management",
+      "targetId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "target": "TP Management",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "All_Trades (don't change)",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "UtLc",
+      "limit": null,
+      "reverseProperty": "Entry Performance",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Market Conditions",
+      "targetId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "target": "Market Conditions",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Time Frame",
+      "targetId": "43732844-b64c-8397-af0b-0788c4106852",
+      "target": "Time Frames",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Bais",
+      "targetId": "20532844-b64c-830a-a965-078d9564e365",
+      "target": "Bias",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Confluences",
+      "targetId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "target": "Confluences",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Performance",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Markets",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Markets",
+      "property": "Symbols",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "{CoE",
+      "limit": null,
+      "reverseProperty": "Market",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Markets",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Pre-Trade Checklist",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Entry Rules",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Exit Rules",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Bias",
+      "property": "Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "lP{z",
+      "limit": null,
+      "reverseProperty": "Bias",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Psychology Tracker",
+      "targetId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "target": "Psychology Tracker",
+      "reversePropertyId": "~R|t",
+      "limit": null,
+      "reverseProperty": "&Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "News Impact",
+      "targetId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "target": "News Impact",
+      "reversePropertyId": "AfJK",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Account",
+      "targetId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "target": "Accounts",
+      "reversePropertyId": "jfT@",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Setup Grade",
+      "targetId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "target": "Setup Grade",
+      "reversePropertyId": "`\\\\k",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Weekly Report",
+      "targetId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "target": "Weekly Report",
+      "reversePropertyId": "gWa@",
+      "limit": 1,
+      "reverseProperty": "Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "TP Management",
+      "targetId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "target": "TP Management",
+      "reversePropertyId": "`\\\\k",
+      "limit": null,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Key Levels",
+      "targetId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "target": "Key Levels",
+      "reversePropertyId": "`\\\\k",
+      "limit": null,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Confluences",
+      "targetId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "target": "Confluences",
+      "reversePropertyId": "B@Sf",
+      "limit": null,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Order Type",
+      "targetId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "target": "Trading Order Types",
+      "reversePropertyId": "rBNc",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Entry Performance",
+      "targetId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "target": "Entry Performance",
+      "reversePropertyId": "evkJ",
+      "limit": 1,
+      "reverseProperty": "All_Trades (don't change)",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "LeaderBoard",
+      "targetId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "target": "LeaderBoard",
+      "reversePropertyId": "HSvB",
+      "limit": null,
+      "reverseProperty": "Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Mistakes",
+      "targetId": "74332844-b64c-8210-92fe-077091aa536a",
+      "target": "Trade Mistakes",
+      "reversePropertyId": "yQ;`",
+      "limit": null,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Trade Mistakes STATS",
+      "targetId": "74332844-b64c-8210-92fe-077091aa536a",
+      "target": "Trade Mistakes",
+      "reversePropertyId": "vcp?",
+      "limit": null,
+      "reverseProperty": "Trades_STATS",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Market Conditions",
+      "targetId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "target": "Market Conditions",
+      "reversePropertyId": "`\\\\k",
+      "limit": null,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Entry TimeFrame",
+      "targetId": "43732844-b64c-8397-af0b-0788c4106852",
+      "target": "Time Frames",
+      "reversePropertyId": "ZQC@",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Type of Trade",
+      "targetId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "target": "Types of Trades",
+      "reversePropertyId": "s[=W",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Bias",
+      "targetId": "20532844-b64c-830a-a965-078d9564e365",
+      "target": "Bias",
+      "reversePropertyId": "}@:`",
+      "limit": 1,
+      "reverseProperty": "Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "SL Management",
+      "targetId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "target": "SL Management",
+      "reversePropertyId": "`\\\\k",
+      "limit": null,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "mUNL",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": ":Se=",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Session",
+      "targetId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "target": "Market Sessions",
+      "reversePropertyId": "`\\\\k",
+      "limit": 1,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Entry Signal",
+      "targetId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "target": "Entry Signal",
+      "reversePropertyId": "B@Sf",
+      "limit": null,
+      "reverseProperty": "Live Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Trades",
+      "property": "Bias Review",
+      "targetId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "reversePropertyId": "Rqwc",
+      "limit": null,
+      "reverseProperty": "Trades",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Daily Reports",
+      "property": "Account",
+      "targetId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "target": "Accounts",
+      "reversePropertyId": "i`f[",
+      "limit": 1,
+      "reverseProperty": "Daily Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Weekly Report",
+      "property": "Account",
+      "targetId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "target": "Accounts",
+      "reversePropertyId": null,
+      "limit": 1,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Weekly Report",
+      "property": "Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "Jvg@",
+      "limit": null,
+      "reverseProperty": "Weekly Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Weekly Report",
+      "property": "Related Weekly_Report_DB",
+      "targetId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "target": "Weekly Report",
+      "reversePropertyId": "loNf",
+      "limit": null,
+      "reverseProperty": "Related Weekly_Report_DB",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Monthly Reports",
+      "property": "Account",
+      "targetId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "target": "Accounts",
+      "reversePropertyId": ":LRM",
+      "limit": 1,
+      "reverseProperty": "Monthly Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Yearly Reports",
+      "property": "Account",
+      "targetId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "target": "Accounts",
+      "reversePropertyId": "o|Xc",
+      "limit": 1,
+      "reverseProperty": "Yearly Reports",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "LeaderBoard",
+      "property": "Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "Vv_p",
+      "limit": null,
+      "reverseProperty": "LeaderBoard",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "LeaderBoard",
+      "property": "Related LeaderBoard",
+      "targetId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "target": "LeaderBoard",
+      "reversePropertyId": "ZJCQ",
+      "limit": null,
+      "reverseProperty": "Related LeaderBoard",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Psychology Tracker",
+      "property": "Related Psychology Tracker",
+      "targetId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "target": "Psychology Tracker",
+      "reversePropertyId": "RZgJ",
+      "limit": null,
+      "reverseProperty": "Related Psychology Tracker",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Psychology Tracker",
+      "property": "&Trades",
+      "targetId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "target": "Trades",
+      "reversePropertyId": "@@T~",
+      "limit": null,
+      "reverseProperty": "Psychology Tracker",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Year Report",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "I`V|",
+      "limit": 1,
+      "reverseProperty": "Dates Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Year Report",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Year Report",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "lYa_",
+      "limit": 1,
+      "reverseProperty": "Date Year Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Month Report",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "luml",
+      "limit": 1,
+      "reverseProperty": "Date Month Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Month Report",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "wvZ{",
+      "limit": 1,
+      "reverseProperty": "Date Month Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Month Report",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Day Report",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "Y}oN",
+      "limit": 1,
+      "reverseProperty": "Date Day Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Day Report",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": "Uda;",
+      "limit": 1,
+      "reverseProperty": "Date Day Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Day Report",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Hour Report",
+      "property": "Symbol",
+      "targetId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "reversePropertyId": ">hjP",
+      "limit": 1,
+      "reverseProperty": "Date Hour Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Hour Report",
+      "property": "Setting",
+      "targetId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "target": "System Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Date Hour Report",
+      "property": "Model",
+      "targetId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "reversePropertyId": "eX{p",
+      "limit": 1,
+      "reverseProperty": "Date Hour Report",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Books",
+      "property": "Categories",
+      "targetId": "ab432844-b64c-8307-924a-873ae1e577bb",
+      "target": "Books Categories",
+      "reversePropertyId": "WymG",
+      "limit": null,
+      "reverseProperty": "Books",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Books",
+      "property": "Quotes",
+      "targetId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "target": "Books Quotes",
+      "reversePropertyId": "S;?R",
+      "limit": null,
+      "reverseProperty": "Books",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Books",
+      "property": "Books Stats",
+      "targetId": "5de32844-b64c-8322-896c-872977ee245f",
+      "target": "Books Stats",
+      "reversePropertyId": "M}Ys",
+      "limit": 1,
+      "reverseProperty": "Books",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Books",
+      "property": "Author",
+      "targetId": "30632844-b64c-820b-ab48-07272fe4c474",
+      "target": "Book Authors",
+      "reversePropertyId": "ASfe",
+      "limit": 1,
+      "reverseProperty": "Books",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Books Categories",
+      "property": "Books",
+      "targetId": "63b32844-b64c-826a-b184-87803975f863",
+      "target": "Books",
+      "reversePropertyId": "<V`:",
+      "limit": null,
+      "reverseProperty": "Categories",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Book Authors",
+      "property": "Books",
+      "targetId": "63b32844-b64c-826a-b184-87803975f863",
+      "target": "Books",
+      "reversePropertyId": "n|l<",
+      "limit": null,
+      "reverseProperty": "Author",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Books Quotes",
+      "property": "Books",
+      "targetId": "63b32844-b64c-826a-b184-87803975f863",
+      "target": "Books",
+      "reversePropertyId": "dvs[",
+      "limit": null,
+      "reverseProperty": "Quotes",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Books Stats",
+      "property": "Related Book Stats",
+      "targetId": "5de32844-b64c-8322-896c-872977ee245f",
+      "target": "Books Stats",
+      "reversePropertyId": "GViu",
+      "limit": null,
+      "reverseProperty": "Related Book Stats",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Books Stats",
+      "property": "Books",
+      "targetId": "63b32844-b64c-826a-b184-87803975f863",
+      "target": "Books",
+      "reversePropertyId": "mA>u",
+      "limit": null,
+      "reverseProperty": "Books Stats",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Resources Categories",
+      "property": "Resources",
+      "targetId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "target": "Resources Items",
+      "reversePropertyId": "HBy@",
+      "limit": null,
+      "reverseProperty": "Categories",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Resources Type",
+      "property": "Resources",
+      "targetId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "target": "Resources Items",
+      "reversePropertyId": "TV\\C",
+      "limit": null,
+      "reverseProperty": "Type",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Resources Items",
+      "property": "Categories",
+      "targetId": "d0232844-b64c-8375-8a55-87cb6d496503",
+      "target": "Resources Categories",
+      "reversePropertyId": "Ab;h",
+      "limit": null,
+      "reverseProperty": "Resources",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Resources Items",
+      "property": "Type",
+      "targetId": "81732844-b64c-83d7-a883-875cfbd8934a",
+      "target": "Resources Type",
+      "reversePropertyId": "dcWe",
+      "limit": null,
+      "reverseProperty": "Resources",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Notebooks",
+      "property": "Notes",
+      "targetId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "target": "Notes",
+      "reversePropertyId": "hO]~",
+      "limit": null,
+      "reverseProperty": "Notebook",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Notes",
+      "property": "Type",
+      "targetId": "24a32844-b64c-8221-b226-07e29e84f2fe",
+      "target": "Note Type",
+      "reversePropertyId": "wX{n",
+      "limit": 1,
+      "reverseProperty": "Notes",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Notes",
+      "property": "Notebook",
+      "targetId": "8bc32844-b64c-82c4-88d7-072402c8ccbd",
+      "target": "Notebooks",
+      "reversePropertyId": "\\?i_",
+      "limit": 1,
+      "reverseProperty": "Notes",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Note Type",
+      "property": "Notes",
+      "targetId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "target": "Notes",
+      "reversePropertyId": "f?eD",
+      "limit": null,
+      "reverseProperty": "Type",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Tasks DataBase",
+      "property": "Tag",
+      "targetId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "target": "Task-Tags DataBase",
+      "reversePropertyId": "swnF",
+      "limit": 1,
+      "reverseProperty": "Task_List",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Task-Tags DataBase",
+      "property": "Task_List",
+      "targetId": "be532844-b64c-83c9-8547-87574165e68a",
+      "target": "Tasks DataBase",
+      "reversePropertyId": "S`bT",
+      "limit": null,
+      "reverseProperty": "Tag",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Habits",
+      "property": "Habits Records",
+      "targetId": "e1532844-b64c-828d-a95f-87e940c1fd4d",
+      "target": "Habits Records",
+      "reversePropertyId": "Siwt",
+      "limit": null,
+      "reverseProperty": "Habits",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Habits",
+      "property": "Habits Setting",
+      "targetId": "e1332844-b64c-82f1-ace8-07cf3169e68a",
+      "target": "Habits Setting",
+      "reversePropertyId": null,
+      "limit": null,
+      "reverseProperty": null,
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Habits Records",
+      "property": "Habits",
+      "targetId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "target": "Habits",
+      "reversePropertyId": "Ecll",
+      "limit": null,
+      "reverseProperty": "Habits Records",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Goals Tracker",
+      "property": "Goals Tracker / Tasks",
+      "targetId": "78432844-b64c-830a-9240-87c803518341",
+      "target": "Goals Tracker / Tasks",
+      "reversePropertyId": "dp`S",
+      "limit": null,
+      "reverseProperty": "Goals Tracker",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Goals Tracker",
+      "property": "Areas",
+      "targetId": "49732844-b64c-820a-b668-87e4e9b7f9ec",
+      "target": "Goals Tracker / Areas",
+      "reversePropertyId": ":o@r",
+      "limit": null,
+      "reverseProperty": "Goals Tracker",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Goals Tracker / Tasks",
+      "property": "Goals Tracker",
+      "targetId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "target": "Goals Tracker",
+      "reversePropertyId": "<L]g",
+      "limit": null,
+      "reverseProperty": "Goals Tracker / Tasks",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "Goals Tracker / Areas",
+      "property": "Goals Tracker",
+      "targetId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "target": "Goals Tracker",
+      "reversePropertyId": "l_d\\",
+      "limit": null,
+      "reverseProperty": "Areas",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Accounts",
+      "property": "Goals",
+      "targetId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "target": "FinanceTracker / Goals",
+      "reversePropertyId": "PM]d",
+      "limit": null,
+      "reverseProperty": "Saving Accounts",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Accounts",
+      "property": "Incomes",
+      "targetId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "target": "FinanceTracker / Incomes",
+      "reversePropertyId": "~L;=",
+      "limit": null,
+      "reverseProperty": "Account",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Accounts",
+      "property": "Account Transfers In",
+      "targetId": "d3332844-b64c-834f-96c3-07ec39d083df",
+      "target": "FinanceTracker / Accounts Transfers",
+      "reversePropertyId": "nNQz",
+      "limit": null,
+      "reverseProperty": "ToAccount",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Accounts",
+      "property": "Expenses",
+      "targetId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "target": "FinanceTracker / Expenses",
+      "reversePropertyId": "~L;=",
+      "limit": null,
+      "reverseProperty": "Account",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Accounts",
+      "property": "Account Transfers out",
+      "targetId": "d3332844-b64c-834f-96c3-07ec39d083df",
+      "target": "FinanceTracker / Accounts Transfers",
+      "reversePropertyId": "X=lD",
+      "limit": null,
+      "reverseProperty": "fromAccount",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Expenses",
+      "property": "Categories / Budgets",
+      "targetId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "target": "FinanceTracker / Categories",
+      "reversePropertyId": "Y;hX",
+      "limit": null,
+      "reverseProperty": "Expenses",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Expenses",
+      "property": "Account",
+      "targetId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "target": "FinanceTracker / Accounts",
+      "reversePropertyId": "stny",
+      "limit": 1,
+      "reverseProperty": "Expenses",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Incomes",
+      "property": "Account",
+      "targetId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "target": "FinanceTracker / Accounts",
+      "reversePropertyId": "QkDC",
+      "limit": 1,
+      "reverseProperty": "Incomes",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Categories",
+      "property": "Expenses",
+      "targetId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "target": "FinanceTracker / Expenses",
+      "reversePropertyId": "CJON",
+      "limit": null,
+      "reverseProperty": "Categories / Budgets",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Accounts Transfers",
+      "property": "fromAccount",
+      "targetId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "target": "FinanceTracker / Accounts",
+      "reversePropertyId": "~qJS",
+      "limit": 1,
+      "reverseProperty": "Account Transfers out",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Accounts Transfers",
+      "property": "ToAccount",
+      "targetId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "target": "FinanceTracker / Accounts",
+      "reversePropertyId": "ayTH",
+      "limit": 1,
+      "reverseProperty": "Account Transfers In",
+      "targetStatus": "SCHEMA_PRESENT"
+    },
+    {
+      "database": "FinanceTracker / Goals",
+      "property": "Saving Accounts",
+      "targetId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "target": "FinanceTracker / Accounts",
+      "reversePropertyId": ":<Sf",
+      "limit": null,
+      "reverseProperty": "Goals",
+      "targetStatus": "SCHEMA_PRESENT"
+    }
+  ],
+  "rollups": [
+    {
+      "database": "Task-Tags DataBase",
+      "property": "Tasks",
+      "config": {
+        "icon": "/icons/checklist_gray.svg",
+        "aggregation": "count",
+        "target_property": "title",
+        "relation_property": "swnF",
+        "target_property_type": "title"
+      }
+    }
+  ]
+}

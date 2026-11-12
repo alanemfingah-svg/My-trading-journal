@@ -1,0 +1,46 @@
+{
+  "collectionUrl": "collection://63b32844-b64c-826a-b184-87803975f863",
+  "query": "SELECT url, \"Name\", \"Author\", \"Categories\", \"Pages\" FROM \"collection://63b32844-b64c-826a-b184-87803975f863\" LIMIT 100",
+  "columns": [
+    "url",
+    "Name",
+    "Author",
+    "Categories",
+    "Pages"
+  ],
+  "urlProperty": null,
+  "note": "Books has no URL property. url is the system page URL column from the fetched sqlite schema. Pages is the total-pages number column. Pages Read, Progress (%), Progress  Stats, Rating, Started, and Finished were not selected.",
+  "has_more": false,
+  "rowCount": 4,
+  "error": null,
+  "rows": [
+    {
+      "url": "https://app.notion.com/37932844b64c83de9a0d8129516d6f0d",
+      "Name": "The Disciplined Trader",
+      "Author": "[\"https://app.notion.com/42c32844b64c8381a76201a315b15b76\"]",
+      "Categories": null,
+      "Pages": 256
+    },
+    {
+      "url": "https://app.notion.com/d3c32844b64c8215bd2801b5d0464999",
+      "Name": "The Intelligent Investor",
+      "Author": "[\"https://app.notion.com/e6732844b64c82fe8dc60165acf55966\"]",
+      "Categories": null,
+      "Pages": 640
+    },
+    {
+      "url": "https://app.notion.com/f8532844b64c8256b15d8148e694b783",
+      "Name": "Trading In The Zone",
+      "Author": "[\"https://app.notion.com/42c32844b64c8381a76201a315b15b76\"]",
+      "Categories": null,
+      "Pages": 240
+    },
+    {
+      "url": "https://app.notion.com/ff032844b64c83668339013384b13ecb",
+      "Name": "Trade Your Way to Financial Freedom",
+      "Author": "[\"https://app.notion.com/e6c32844b64c820387f201091b2fb078\"]",
+      "Categories": null,
+      "Pages": 636
+    }
+  ]
+}

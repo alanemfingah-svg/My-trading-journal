@@ -1,0 +1,18 @@
+{
+  "collectionUrl": "collection://daa32844-b64c-82e0-a0f6-07daef62f863",
+  "query": "SELECT \"Quote\", \"Books\" FROM \"collection://daa32844-b64c-82e0-a0f6-07daef62f863\" LIMIT 100",
+  "columns": [
+    "Quote",
+    "Books"
+  ],
+  "note": "Quote is the title column. Books is the relation column. The Book formula is not in the sqlite table and was not queried.",
+  "has_more": false,
+  "rowCount": 1,
+  "error": null,
+  "rows": [
+    {
+      "Quote": "The key to successful trading is emotional control.",
+      "Books": "[\"https://app.notion.com/f8532844b64c8256b15d8148e694b783\"]"
+    }
+  ]
+}

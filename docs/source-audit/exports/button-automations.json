@@ -1,0 +1,1724 @@
+{
+  "automations": [
+    {
+      "id": "be332844-b64c-8299-9a4b-19392f1ad494",
+      "name": "Accounts",
+      "parentId": "25432844-b64c-8203-b78d-013357578388",
+      "parentName": "25432844-b64c-8203-b78d-013357578388",
+      "trigger": {
+        "id": "1d709fc5-530c-4cca-9190-aa6d88e53bc6",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "38a32844-b64c-825b-aaa2-1a448e6d87a0",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "page": {
+                "id": "b9b32844-b64c-8346-8805-815888cbc870",
+                "table": "block"
+              },
+              "type": "page"
+            }
+          }
+        }
+      ],
+      "buttonProperty": null
+    },
+    {
+      "id": "91c32844-b64c-8212-b066-998f88bca1c5",
+      "name": "Models",
+      "parentId": "c8432844-b64c-836c-a2cf-017116440eaa",
+      "parentName": "c8432844-b64c-836c-a2cf-017116440eaa",
+      "trigger": {
+        "id": "1dc29bf1-c28d-47e5-ab45-818d6e1dabb9",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "32a32844-b64c-8248-9d43-9ade07e6b043",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "page": {
+                "id": "eab32844-b64c-839a-bdda-817d084aa017",
+                "table": "block"
+              },
+              "type": "page"
+            }
+          }
+        }
+      ],
+      "buttonProperty": null
+    },
+    {
+      "id": "64532844-b64c-83b4-9e7d-19b6f2ad74e0",
+      "name": "New Trade",
+      "parentId": "10332844-b64c-83e7-b46f-01340bbad5ff",
+      "parentName": "10332844-b64c-83e7-b46f-01340bbad5ff",
+      "trigger": {
+        "id": "6bee167c-f36d-45ad-8061-0674b54aa343",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "65032844-b64c-827a-afd5-1a87f781a737",
+          "type": "create_page",
+          "target": "Trades",
+          "config": {
+            "values": {
+              "title": {
+                "value": {
+                  "type": "simple",
+                  "value": [
+                    [
+                      "Trade #"
+                    ]
+                  ]
+                },
+                "action": "replace"
+              }
+            },
+            "collection": {
+              "id": "ae732844-b64c-83ac-bc3d-877f1583856a",
+              "table": "collection"
+            },
+            "properties": [
+              "title"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "id": "aae32844-b64c-8224-bb15-1ae998eeabdf",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "id": "{\"action_id\":\"65032844-b64c-827a-afd5-1a87f781a737\",\"action_output_type\":\"page\",\"source\":\"action\"}",
+              "type": "variable"
+            }
+          }
+        }
+      ],
+      "buttonProperty": null
+    },
+    {
+      "id": "59e32844-b64c-82c5-9749-9958e3f85c6a",
+      "name": "New Task",
+      "parentId": "0cc32844-b64c-8386-a6de-819dd358736b",
+      "parentName": "0cc32844-b64c-8386-a6de-819dd358736b",
+      "trigger": {
+        "id": "88813ba3-7764-43ae-ac56-f6585f04610a",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "c9032844-b64c-837a-b2b1-9aef63445cf8",
+          "type": "create_page",
+          "target": "Tasks DataBase",
+          "config": {
+            "collection": {
+              "id": "be532844-b64c-83c9-8547-87574165e68a",
+              "table": "collection"
+            },
+            "properties": [
+              "title"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "id": "bb732844-b64c-8257-b647-9a82407f5817",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "id": "{\"action_id\":\"c9032844-b64c-837a-b2b1-9aef63445cf8\",\"action_output_type\":\"page\",\"source\":\"action\"}",
+              "type": "variable"
+            }
+          }
+        }
+      ],
+      "buttonProperty": null
+    },
+    {
+      "id": "7ea32844-b64c-82e8-b4ba-1972fd5246a2",
+      "name": "New Goal",
+      "parentId": "69032844-b64c-839a-b3b3-01246cdedbed",
+      "parentName": "69032844-b64c-839a-b3b3-01246cdedbed",
+      "trigger": {
+        "id": "4b189100-b156-43c9-8186-c48c9f65389c",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "9a132844-b64c-823e-8e86-9abbe07e488c",
+          "type": "create_page",
+          "target": "Goals Tracker",
+          "config": {
+            "collection": {
+              "id": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+              "table": "collection"
+            },
+            "properties": [
+              "title"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "id": "40d32844-b64c-8392-a6e2-9a63e3b735a6",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "id": "{\"action_id\":\"9a132844-b64c-823e-8e86-9abbe07e488c\",\"action_output_type\":\"page\",\"source\":\"action\"}",
+              "type": "variable"
+            }
+          }
+        }
+      ],
+      "buttonProperty": null
+    },
+    {
+      "id": "acf32844-b64c-83d8-9f13-19ed4bc9c9f5",
+      "name": "New Note",
+      "parentId": "adc32844-b64c-830b-8d29-01fba9914acc",
+      "parentName": "adc32844-b64c-830b-8d29-01fba9914acc",
+      "trigger": {
+        "id": "322d558a-e2c3-45b6-a693-2ccfd5e2acdb",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "a1032844-b64c-83d0-95c0-9a0277f03248",
+          "type": "create_page",
+          "target": "Notes",
+          "config": {
+            "collection": {
+              "id": "39632844-b64c-82a4-b69c-07c446493cdc",
+              "table": "collection"
+            },
+            "properties": [
+              "title"
+            ]
+          }
+        },
+        {
+          "order": 2,
+          "id": "89f32844-b64c-82ea-9a02-1a7cc4275b49",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "id": "{\"action_id\":\"a1032844-b64c-83d0-95c0-9a0277f03248\",\"action_output_type\":\"page\",\"source\":\"action\"}",
+              "type": "variable"
+            }
+          }
+        }
+      ],
+      "buttonProperty": null
+    },
+    {
+      "id": "0ed32844-b64c-83f6-b5de-195d474eba3d",
+      "name": "Save Report",
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "trigger": {
+        "id": "337d4be3-1562-4b23-a5ed-c3458b51baca",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "44d32844-b64c-828d-b84a-9a8243dd6ccb",
+          "type": "create_page",
+          "target": "Yearly Reports",
+          "config": {
+            "values": {
+              "=ETv": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "ifs(\n\t"
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "o|Xc",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      ".filter(\n\tcurrent."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "z:RV",
+                            "collection": {
+                              "id": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      ".formatDate(\"YYYY\") == \n\t\ttoday().formatDate(\"YYYY\")).length() == 0, ["
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "])"
+                    ]
+                  ],
+                  "expression": "ifs(\n\tbutton page.Yearly Reports.filter(\n\tcurrent.Report Created Time.formatDate(\"YYYY\") == \n\t\ttoday().formatDate(\"YYYY\")).length() == 0, [button page])"
+                },
+                "action": "replace"
+              }
+            },
+            "collection": {
+              "id": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+              "table": "collection"
+            },
+            "properties": [
+              "=ETv"
+            ]
+          }
+        }
+      ],
+      "buttonProperty": "Accounts / Save Yearly Report"
+    },
+    {
+      "id": "7e332844-b64c-82f9-bc68-198b8f329a41",
+      "name": "Save Report",
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "trigger": {
+        "id": "a38bbc83-7c86-4180-8d94-517660c243b0",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "d9f32844-b64c-8232-b448-9a025a739126",
+          "type": "create_page",
+          "target": "Monthly Reports",
+          "config": {
+            "values": {
+              "=ETv": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "ifs(\n\t"
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": ":LRM",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      ".filter(\n\tcurrent."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "z:RV",
+                            "collection": {
+                              "id": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      ".formatDate(\"YYYY-MM\") == \n\t\ttoday().formatDate(\"YYYY-MM\")).length() == 0, ["
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "])"
+                    ]
+                  ],
+                  "expression": "ifs(\n\tbutton page.Monthly Report.filter(\n\tcurrent.Report Created Time.formatDate(\"YYYY-MM\") == \n\t\ttoday().formatDate(\"YYYY-MM\")).length() == 0, [button page])"
+                },
+                "action": "replace"
+              }
+            },
+            "collection": {
+              "id": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+              "table": "collection"
+            },
+            "properties": [
+              "=ETv"
+            ]
+          }
+        }
+      ],
+      "buttonProperty": "Accounts / Save Monthly Report"
+    },
+    {
+      "id": "6bb32844-b64c-8266-a846-99f81f2b55ed",
+      "name": "Save Report",
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "trigger": {
+        "id": "a38bbc83-7c86-4180-8d94-517660c243b0",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "94e32844-b64c-82ea-b628-1a57f6cc76b6",
+          "type": "create_page",
+          "target": "Daily Reports",
+          "config": {
+            "values": {
+              "=ETv": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "ifs(\n\t"
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "i`f[",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      ".filter(\n\tcurrent."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "z:RV",
+                            "collection": {
+                              "id": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      ".formatDate(\"MMMM D, Y\") == \n\t\ttoday().formatDate(\"MMMM D, Y\")).length() == 0, ["
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "])"
+                    ]
+                  ],
+                  "expression": "ifs(\n\tbutton page.Daily Report.filter(\n\tcurrent.Report Date.formatDate(\"MMMM D, Y\") == \n\t\ttoday().formatDate(\"MMMM D, Y\")).length() == 0, [button page])"
+                },
+                "action": "replace"
+              }
+            },
+            "collection": {
+              "id": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+              "table": "collection"
+            },
+            "properties": [
+              "=ETv"
+            ]
+          }
+        }
+      ],
+      "buttonProperty": "Accounts / Save Today Report"
+    },
+    {
+      "id": "7d132844-b64c-82c4-922e-193c76121789",
+      "name": null,
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "trigger": {
+        "id": "7858d158-3776-4531-a290-3db0f040aa6d",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "1f532844-b64c-833d-97c9-1a34e5bf4127",
+          "type": "modal_confirmation",
+          "target": null,
+          "config": {
+            "text": {
+              "type": "formula",
+              "value": [
+                [
+                  "if(\n\t"
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "SfgZ",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  " > "
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "rPMc",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  ",\n\t\"⚠️ withdrawal Amount \" + \"< \" + "
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "SfgZ",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  ".formatNumber(\"usd\") + \" >\" + \" greater than Account Balance \\n Click 'Cancel'\",\n\tif(\n\t"
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "SfgZ",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  ".empty() or "
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "SfgZ",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  " <= 0,\n\t\"⚠️ Invalid withdrawal amount. Please enter a value greater than $0. \\n Click 'Cancel'\",\n\t\"Do you want withdraw < \" + "
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "SfgZ",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  " + \" > \\n from < \" + "
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "title",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  " + \" >\"\n)\n)"
+                ]
+              ],
+              "expression": "if(\n\tbutton page.Withdrawal Amount > button page.!Current Balance,\n\t\"⚠️ withdrawal Amount \" + \"< \" + button page.Withdrawal Amount.formatNumber(\"usd\") + \" >\" + \" greater than Account Balance \\n Click 'Cancel'\",\n\tif(\n\tbutton page.Withdrawal Amount.empty() or button page.Withdrawal Amount <= 0,\n\t\"⚠️ Invalid withdrawal amount. Please enter a value greater than $0. \\n Click 'Cancel'\",\n\t\"Do you want withdraw < \" + button page.Withdrawal Amount + \" > \\n from < \" + button page.account + \" >\"\n)\n)"
+            },
+            "cancel_button": {
+              "text": "Cancel"
+            },
+            "continue_button": {
+              "text": "Withdrawal"
+            }
+          }
+        },
+        {
+          "order": 2,
+          "id": "d5532844-b64c-8372-8b80-1a1f27341c4b",
+          "type": "create_page",
+          "target": "Transactions / Database",
+          "config": {
+            "values": {
+              "Cf`v": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "if(\n\t"
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "SfgZ",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      " > "
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "rPMc",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      " or \n\t"
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "SfgZ",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      " <= 0,\n\t\"\".toNumber(),\n\t"
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "SfgZ",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      " * -1\n)"
+                    ]
+                  ],
+                  "expression": "if(\n\tbutton page.Withdrawal Amount > button page.!Current Balance or \n\tbutton page.Withdrawal Amount <= 0,\n\t\"\".toNumber(),\n\tbutton page.Withdrawal Amount * -1\n)"
+                },
+                "action": "replace"
+              },
+              "ZHbx": {
+                "value": {
+                  "type": "simple",
+                  "value": [
+                    [
+                      "["
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "]"
+                    ]
+                  ]
+                },
+                "action": "replace"
+              },
+              "}Jjz": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "now()"
+                    ]
+                  ],
+                  "expression": "now()"
+                },
+                "action": "replace"
+              },
+              "title": {
+                "value": {
+                  "type": "simple",
+                  "value": [
+                    [
+                      "Withdrawal"
+                    ]
+                  ]
+                },
+                "action": "replace"
+              }
+            },
+            "collection": {
+              "id": "55232844-b64c-824c-89af-8736180e520f",
+              "table": "collection"
+            },
+            "properties": [
+              "title",
+              "ZHbx",
+              "Cf`v",
+              "}Jjz"
+            ]
+          }
+        },
+        {
+          "order": 3,
+          "id": "08632844-b64c-8256-8607-1ae9b3881711",
+          "type": "update_pages",
+          "target": null,
+          "config": {
+            "target": {
+              "id": "{\"global\":\"button_page\",\"source\":\"global\"}",
+              "type": "variable"
+            },
+            "properties": [
+              "SfgZ"
+            ]
+          }
+        }
+      ],
+      "buttonProperty": "Accounts / Withdrawal"
+    },
+    {
+      "id": "b2732844-b64c-8275-a3e4-99676844461a",
+      "name": null,
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "trigger": {
+        "id": "7858d158-3776-4531-a290-3db0f040aa6d",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "e3d32844-b64c-8257-9a37-1acda03f64f3",
+          "type": "modal_confirmation",
+          "target": null,
+          "config": {
+            "text": {
+              "type": "formula",
+              "value": [
+                [
+                  "if(\n\t"
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "[l:\\",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  ".empty() or "
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "[l:\\",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  " <= 0,\n\t\"⚠️ Invalid Deposit amount. Please enter a value greater than $0. \\n Click 'Cancel'\",\n\t\"Do you want Deposit < \" + "
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "[l:\\",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  ".formatNumber(\"usd\") + \" > \\n to < \" + "
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fv",
+                      {
+                        "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  "."
+                ],
+                [
+                  "‣",
+                  [
+                    [
+                      "fpp",
+                      {
+                        "property": "title",
+                        "collection": {
+                          "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                          "table": "collection"
+                        }
+                      }
+                    ]
+                  ]
+                ],
+                [
+                  " + \" >\"\n)"
+                ]
+              ],
+              "expression": "if(\n\tbutton page.Deposit Amount.empty() or button page.Deposit Amount <= 0,\n\t\"⚠️ Invalid Deposit amount. Please enter a value greater than $0. \\n Click 'Cancel'\",\n\t\"Do you want Deposit < \" + button page.Deposit Amount.formatNumber(\"usd\") + \" > \\n to < \" + button page.account + \" >\"\n)"
+            },
+            "cancel_button": {
+              "text": "Cancel"
+            },
+            "continue_button": {
+              "text": "Deposit"
+            }
+          }
+        },
+        {
+          "order": 2,
+          "id": "11432844-b64c-8365-ad31-9a5fc87ef2ff",
+          "type": "create_page",
+          "target": "Transactions / Database",
+          "config": {
+            "values": {
+              "Cf`v": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "if(\n\t"
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "[l:\\",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      " <= 0,\n\t\"\".toNumber(),\n\t"
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "[l:\\",
+                            "collection": {
+                              "id": "3f532844-b64c-8360-8457-078c86896fbc",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "\n)"
+                    ]
+                  ],
+                  "expression": "if(\n\tbutton page.Deposit Amount <= 0,\n\t\"\".toNumber(),\n\tbutton page.Deposit Amount\n)"
+                },
+                "action": "replace"
+              },
+              "ZHbx": {
+                "value": {
+                  "type": "simple",
+                  "value": [
+                    [
+                      "["
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "]"
+                    ]
+                  ]
+                },
+                "action": "replace"
+              },
+              "}Jjz": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "now()"
+                    ]
+                  ],
+                  "expression": "now()"
+                },
+                "action": "replace"
+              },
+              "title": {
+                "value": {
+                  "type": "simple",
+                  "value": [
+                    [
+                      "Deposit"
+                    ]
+                  ]
+                },
+                "action": "replace"
+              }
+            },
+            "collection": {
+              "id": "55232844-b64c-824c-89af-8736180e520f",
+              "table": "collection"
+            },
+            "properties": [
+              "title",
+              "ZHbx",
+              "Cf`v",
+              "}Jjz"
+            ]
+          }
+        },
+        {
+          "order": 3,
+          "id": "b5532844-b64c-82ba-beb2-1ae1e314ac28",
+          "type": "update_pages",
+          "target": null,
+          "config": {
+            "target": {
+              "id": "{\"global\":\"button_page\",\"source\":\"global\"}",
+              "type": "variable"
+            },
+            "properties": [
+              "[l:\\"
+            ]
+          }
+        }
+      ],
+      "buttonProperty": "Accounts / Deposit"
+    },
+    {
+      "id": "b4d32844-b64c-8268-bfb7-19af278a478e",
+      "name": null,
+      "parentId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "parentName": "Daily Reports",
+      "trigger": {
+        "id": "6043924f-c760-463b-98cc-3b3dadc5bc5c",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "7d732844-b64c-82e5-b8cf-9a5dd0c5a5eb",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "page": {
+                "id": "65032844-b64c-8213-9f13-8137de0efaac",
+                "table": "block"
+              },
+              "type": "page"
+            }
+          }
+        }
+      ],
+      "buttonProperty": "Daily Reports / Daily Reports"
+    },
+    {
+      "id": "81232844-b64c-83c5-95da-1954b8dfc698",
+      "name": null,
+      "parentId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "parentName": "Monthly Reports",
+      "trigger": {
+        "id": "06c01ed5-c310-4fac-b002-a785319459aa",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "1f632844-b64c-83a0-8d32-9a86f1b64ab6",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "page": {
+                "id": "78232844-b64c-828c-a263-01cc4c7c131f",
+                "table": "block"
+              },
+              "type": "page"
+            }
+          }
+        }
+      ],
+      "buttonProperty": "Monthly Reports / Monthly Reports"
+    },
+    {
+      "id": "73932844-b64c-83de-a677-197ff28f2a94",
+      "name": null,
+      "parentId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "parentName": "Yearly Reports",
+      "trigger": {
+        "id": "6723ca95-3b88-448c-9947-183a1dc4d5d6",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "ae232844-b64c-829f-8ccb-9a1f6239a928",
+          "type": "open_page",
+          "target": null,
+          "config": {
+            "target": {
+              "page": {
+                "id": "52a32844-b64c-8385-9b18-81f2c35ef06b",
+                "table": "block"
+              },
+              "type": "page"
+            }
+          }
+        }
+      ],
+      "buttonProperty": "Yearly Reports / Yearly Reports"
+    },
+    {
+      "id": "d5b32844-b64c-82ad-a9a5-998d76477ea8",
+      "name": "✅",
+      "parentId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentName": "Habits",
+      "trigger": {
+        "id": "a296b89b-6092-4166-8474-53f40bb4ba1f",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "56732844-b64c-837e-ad6f-9ac1c992f07e",
+          "type": "create_page",
+          "target": "Habits Records",
+          "config": {
+            "values": {
+              ">aV<": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "now()"
+                    ]
+                  ],
+                  "expression": "now()"
+                },
+                "action": "replace"
+              },
+              "Siwt": {
+                "value": {
+                  "type": "simple",
+                  "value": [
+                    [
+                      "["
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "]"
+                    ]
+                  ]
+                },
+                "action": "replace"
+              },
+              "title": {
+                "value": {
+                  "type": "formula",
+                  "value": [
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "."
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fpp",
+                          {
+                            "property": "title",
+                            "collection": {
+                              "id": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+                              "table": "collection"
+                            }
+                          }
+                        ]
+                      ]
+                    ]
+                  ],
+                  "expression": "button page.Name"
+                },
+                "action": "replace"
+              }
+            },
+            "collection": {
+              "id": "e1532844-b64c-828d-a95f-87e940c1fd4d",
+              "table": "collection"
+            },
+            "properties": [
+              "title",
+              ">aV<",
+              "Siwt"
+            ]
+          }
+        }
+      ],
+      "buttonProperty": "Habits / Done"
+    },
+    {
+      "id": "fe332844-b64c-8392-bf61-994d81e633d2",
+      "name": "❌",
+      "parentId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentName": "Habits",
+      "trigger": {
+        "id": "ac57c1fa-6829-43d7-81b8-9a95aeff7e65",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "e0032844-b64c-82ad-87e0-9a1a3d5c5fa3",
+          "type": "update_pages",
+          "target": null,
+          "config": {
+            "target": {
+              "type": "collection",
+              "filter": {
+                "filters": [
+                  {
+                    "filter": {
+                      "value": {
+                        "type": "relative",
+                        "unit": "day",
+                        "value": "surrounding"
+                      },
+                      "operator": "date_is_relative_to"
+                    },
+                    "property": ">aV<"
+                  }
+                ],
+                "operator": "and"
+              },
+              "collection": {
+                "id": "e1532844-b64c-828d-a95f-87e940c1fd4d",
+                "table": "collection"
+              }
+            },
+            "values": {
+              "Siwt": {
+                "value": {
+                  "type": "simple",
+                  "value": [
+                    [
+                      "["
+                    ],
+                    [
+                      "‣",
+                      [
+                        [
+                          "fv",
+                          {
+                            "id": "{\"global\":\"button_page\",\"source\":\"global\"}"
+                          }
+                        ]
+                      ]
+                    ],
+                    [
+                      "]"
+                    ]
+                  ]
+                },
+                "action": "remove"
+              }
+            },
+            "properties": [
+              "Siwt",
+              "title",
+              ">aV<"
+            ]
+          }
+        }
+      ],
+      "buttonProperty": "Habits / !Done"
+    }
+  ],
+  "databaseButtons": [
+    {
+      "database": "Accounts",
+      "property": "Save Yearly Report",
+      "automationId": "0ed32844-b64c-83f6-b5de-195d474eba3d"
+    },
+    {
+      "database": "Accounts",
+      "property": "Save Monthly Report",
+      "automationId": "7e332844-b64c-82f9-bc68-198b8f329a41"
+    },
+    {
+      "database": "Accounts",
+      "property": "Save Today Report",
+      "automationId": "6bb32844-b64c-8266-a846-99f81f2b55ed"
+    },
+    {
+      "database": "Accounts",
+      "property": "Withdrawal",
+      "automationId": "7d132844-b64c-82c4-922e-193c76121789"
+    },
+    {
+      "database": "Accounts",
+      "property": "Deposit",
+      "automationId": "b2732844-b64c-8275-a3e4-99676844461a"
+    },
+    {
+      "database": "Daily Reports",
+      "property": "Daily Reports",
+      "automationId": "b4d32844-b64c-8268-bfb7-19af278a478e"
+    },
+    {
+      "database": "Monthly Reports",
+      "property": "Monthly Reports",
+      "automationId": "81232844-b64c-83c5-95da-1954b8dfc698"
+    },
+    {
+      "database": "Yearly Reports",
+      "property": "Yearly Reports",
+      "automationId": "73932844-b64c-83de-a677-197ff28f2a94"
+    },
+    {
+      "database": "Habits",
+      "property": "Done",
+      "automationId": "d5b32844-b64c-82ad-a9a5-998d76477ea8"
+    },
+    {
+      "database": "Habits",
+      "property": "!Done",
+      "automationId": "fe332844-b64c-8392-bf61-994d81e633d2"
+    }
+  ],
+  "pageButtons": [
+    {
+      "blockId": "25432844-b64c-8203-b78d-013357578388",
+      "automationId": "be332844-b64c-8299-9a4b-19392f1ad494",
+      "title": ""
+    },
+    {
+      "blockId": "c8432844-b64c-836c-a2cf-017116440eaa",
+      "automationId": "91c32844-b64c-8212-b066-998f88bca1c5",
+      "title": ""
+    },
+    {
+      "blockId": "10332844-b64c-83e7-b46f-01340bbad5ff",
+      "automationId": "64532844-b64c-83b4-9e7d-19b6f2ad74e0",
+      "title": ""
+    },
+    {
+      "blockId": "0cc32844-b64c-8386-a6de-819dd358736b",
+      "automationId": "59e32844-b64c-82c5-9749-9958e3f85c6a",
+      "title": ""
+    },
+    {
+      "blockId": "69032844-b64c-839a-b3b3-01246cdedbed",
+      "automationId": "7ea32844-b64c-82e8-b4ba-1972fd5246a2",
+      "title": ""
+    },
+    {
+      "blockId": "adc32844-b64c-830b-8d29-01fba9914acc",
+      "automationId": "acf32844-b64c-83d8-9f13-19ed4bc9c9f5",
+      "title": ""
+    }
+  ]
+}
