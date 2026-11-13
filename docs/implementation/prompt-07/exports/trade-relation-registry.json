@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "prompt-07",
+  "count": 23,
+  "relations": [
+    {
+      "propertyId": "Dj<V",
+      "name": "Account",
+      "targetCollectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "target": "Accounts",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "paAz",
+      "name": "Symbol",
+      "targetCollectionId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "target": "Symbols",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "`}wz",
+      "name": "Entry TimeFrame",
+      "targetCollectionId": "43732844-b64c-8397-af0b-0788c4106852",
+      "target": "Time Frames",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "peir",
+      "name": "Model",
+      "targetCollectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "target": "Models",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "QzM=",
+      "name": "Confluences",
+      "targetCollectionId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "target": "Confluences",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "v}La",
+      "name": "Entry Signal",
+      "targetCollectionId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "target": "Entry Signal",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "Tcs_",
+      "name": "Order Type",
+      "targetCollectionId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "target": "Trading Order Types",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "jGck",
+      "name": "Type of Trade",
+      "targetCollectionId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "target": "Types of Trades",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "{:~j",
+      "name": "Bias Review",
+      "targetCollectionId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "target": "Bias Review",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "tN>j",
+      "name": "Session",
+      "targetCollectionId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "target": "Market Sessions",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "PqI~",
+      "name": "Key Levels",
+      "targetCollectionId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "target": "Key Levels",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "GnHd",
+      "name": "Setup Grade",
+      "targetCollectionId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "target": "Setup Grade",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "`snr",
+      "name": "Market Conditions",
+      "targetCollectionId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "target": "Market Conditions",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "mufL",
+      "name": "SL Management",
+      "targetCollectionId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "target": "SL Management",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "PQkl",
+      "name": "TP Management",
+      "targetCollectionId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "target": "TP Management",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "^{DJ",
+      "name": "Trade Mistakes STATS",
+      "targetCollectionId": "74332844-b64c-8210-92fe-077091aa536a",
+      "target": "Trade Mistakes",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "^g{[",
+      "name": "Mistakes",
+      "targetCollectionId": "74332844-b64c-8210-92fe-077091aa536a",
+      "target": "Trade Mistakes",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "BTWG",
+      "name": "News Impact",
+      "targetCollectionId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "target": "News Impact",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "UtLc",
+      "name": "Entry Performance",
+      "targetCollectionId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "target": "Entry Performance",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "lP{z",
+      "name": "Bias",
+      "targetCollectionId": "20532844-b64c-830a-a965-078d9564e365",
+      "target": "Bias",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "@@T~",
+      "name": "Psychology Tracker",
+      "targetCollectionId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "target": "Psychology Tracker",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    },
+    {
+      "propertyId": "Jvg@",
+      "name": "Weekly Report",
+      "targetCollectionId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "target": "Weekly Report",
+      "cardinality": "0..1",
+      "storageKind": "nullable_foreign_key",
+      "resolved": true
+    },
+    {
+      "propertyId": "Vv_p",
+      "name": "LeaderBoard",
+      "targetCollectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "target": "LeaderBoard",
+      "cardinality": "0..N",
+      "storageKind": "junction",
+      "resolved": true
+    }
+  ]
+}

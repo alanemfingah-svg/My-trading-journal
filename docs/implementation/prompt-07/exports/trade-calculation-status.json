@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "prompt-07",
+  "netPnl": {
+    "propertyId": "}u<f",
+    "compatibility": "verified-subtraction-when-both-operands-exist",
+    "missingOperand": "unavailable"
+  },
+  "outcome": {
+    "propertyId": "[SUI",
+    "compatibility": "partial",
+    "verifiedBranch": "Maximum Profit"
+  },
+  "classification": {
+    "propertyId": "MB>A",
+    "values": {
+      "0": "Break-even",
+      "1": "Win",
+      "-1": "Loss",
+      "other": "Unclassified"
+    }
+  },
+  "otherTradeFormulas": "compiled and shown as partial",
+  "currency": "unknown; Notion dollar number format is display only"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "prompt-07",
+  "rules": [
+    {
+      "field": "trade",
+      "rule": "required title"
+    },
+    {
+      "field": "status",
+      "rule": "Open or Closed"
+    },
+    {
+      "field": "position",
+      "rule": "Buy, Sell, or empty"
+    },
+    {
+      "field": "decimals",
+      "rule": "canonical decimal or null; blank is null; zero stays zero"
+    },
+    {
+      "field": "entry_exit_date",
+      "rule": "YYYY-MM-DD start and optional end; end is not before start"
+    },
+    {
+      "field": "relations",
+      "rule": "target row must exist; junction ids are unique"
+    },
+    {
+      "field": "screenshots",
+      "rule": "stable uuid attachment ids; temporary addresses are rejected"
+    }
+  ]
+}

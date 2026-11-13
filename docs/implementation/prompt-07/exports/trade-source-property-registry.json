@@ -1,0 +1,366 @@
+{
+  "schemaVersion": "prompt-07",
+  "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+  "inspectedOn": "2026-11-13",
+  "count": 44,
+  "properties": [
+    {
+      "propertyId": "@@T~",
+      "name": "Psychology Tracker",
+      "type": "relation",
+      "section": "context",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "A:BQ",
+      "name": "#Hour",
+      "type": "formula",
+      "section": "performance",
+      "formula": true,
+      "options": null
+    },
+    {
+      "propertyId": "BTWG",
+      "name": "News Impact",
+      "type": "relation",
+      "section": "context",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "Byrj",
+      "name": "Position",
+      "type": "select",
+      "section": "execution",
+      "formula": false,
+      "options": [
+        "Buy",
+        "Sell"
+      ]
+    },
+    {
+      "propertyId": "DUhU",
+      "name": "Screenshots",
+      "type": "file",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "Dj<V",
+      "name": "Account",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "E=FZ",
+      "name": "#Day",
+      "type": "formula",
+      "section": "performance",
+      "formula": true,
+      "options": null
+    },
+    {
+      "propertyId": "G;>P",
+      "name": "Status",
+      "type": "status",
+      "section": "execution",
+      "formula": false,
+      "options": [
+        "Open",
+        "Closed"
+      ]
+    },
+    {
+      "propertyId": "GnHd",
+      "name": "Setup Grade",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "Jvg@",
+      "name": "Weekly Report",
+      "type": "relation",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "MB>A",
+      "name": "Actual RR achieved: W(+1), L(-1), BE(0)",
+      "type": "number",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "PQkl",
+      "name": "TP Management",
+      "type": "relation",
+      "section": "risk",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "PqI~",
+      "name": "Key Levels",
+      "type": "relation",
+      "section": "context",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "QzM=",
+      "name": "Confluences",
+      "type": "relation",
+      "section": "context",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "TV^>",
+      "name": "Created time",
+      "type": "created_time",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "Tcs_",
+      "name": "Order Type",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "UtLc",
+      "name": "Entry Performance",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "Vv_p",
+      "name": "LeaderBoard",
+      "type": "relation",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "XsFQ",
+      "name": "S/L Pips",
+      "type": "number",
+      "section": "risk",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "[SUI",
+      "name": "Outcome",
+      "type": "formula",
+      "section": "performance",
+      "formula": true,
+      "options": null
+    },
+    {
+      "propertyId": "\\D[_",
+      "name": "ID",
+      "type": "auto_increment_id",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "^g{[",
+      "name": "Mistakes",
+      "type": "relation",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "^{DJ",
+      "name": "Trade Mistakes STATS",
+      "type": "relation",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "`snr",
+      "name": "Market Conditions",
+      "type": "relation",
+      "section": "context",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "`}wz",
+      "name": "Entry TimeFrame",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "b^>n",
+      "name": "Fees",
+      "type": "number",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "f<cg",
+      "name": "#Duration in Minutes",
+      "type": "formula",
+      "section": "performance",
+      "formula": true,
+      "options": null
+    },
+    {
+      "propertyId": "i_~`",
+      "name": "#Year",
+      "type": "formula",
+      "section": "performance",
+      "formula": true,
+      "options": null
+    },
+    {
+      "propertyId": "jGck",
+      "name": "Type of Trade",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "jmBO",
+      "name": "Max RR reached",
+      "type": "number",
+      "section": "risk",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "ky{}",
+      "name": "% Risk",
+      "type": "number",
+      "section": "risk",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "lP{z",
+      "name": "Bias",
+      "type": "relation",
+      "section": "context",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "mufL",
+      "name": "SL Management",
+      "type": "relation",
+      "section": "risk",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "n]~]",
+      "name": "Entry / Exit Date",
+      "type": "date",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "paAz",
+      "name": "Symbol",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "peir",
+      "name": "Model",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "tN>j",
+      "name": "Session",
+      "type": "relation",
+      "section": "context",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "vb>f",
+      "name": "Backtest?",
+      "type": "formula",
+      "section": "performance",
+      "formula": true,
+      "options": null
+    },
+    {
+      "propertyId": "v}La",
+      "name": "Entry Signal",
+      "type": "relation",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "wAqT",
+      "name": "#Month",
+      "type": "formula",
+      "section": "performance",
+      "formula": true,
+      "options": null
+    },
+    {
+      "propertyId": "x?vM",
+      "name": "Gross PnL",
+      "type": "number",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "{:~j",
+      "name": "Bias Review",
+      "type": "relation",
+      "section": "performance",
+      "formula": false,
+      "options": null
+    },
+    {
+      "propertyId": "}u<f",
+      "name": "Net PnL",
+      "type": "formula",
+      "section": "performance",
+      "formula": true,
+      "options": null
+    },
+    {
+      "propertyId": "title",
+      "name": "Trade",
+      "type": "title",
+      "section": "execution",
+      "formula": false,
+      "options": null
+    }
+  ]
+}

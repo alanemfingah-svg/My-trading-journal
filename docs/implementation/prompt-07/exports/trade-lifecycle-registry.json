@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "prompt-07",
+  "create": {
+    "defaultStatus": "Open",
+    "defaultTitle": "Trade",
+    "allowsClosedOnCreate": true
+  },
+  "close": {
+    "action": "closeTrade",
+    "requiresConfirmation": true,
+    "remainsOpenOnFailure": true
+  },
+  "reopen": {
+    "offered": false,
+    "reason": "The source status options do not define a reopen behavior."
+  },
+  "delete": {
+    "cascades": false,
+    "refusedWhen": [
+      "after_action_report",
+      "lesson_learned",
+      "trade_timeline",
+      "decision_review"
+    ]
+  }
+}

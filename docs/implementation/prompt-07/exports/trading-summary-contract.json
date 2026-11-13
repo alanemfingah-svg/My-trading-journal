@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "prompt-07",
+  "counts": [
+    "open",
+    "closed",
+    "wins",
+    "losses",
+    "breakEven",
+    "unclassified"
+  ],
+  "consolidatedWinRate": "[OWNER-REQUESTED ANALYTICS EXTENSION]",
+  "monetaryAggregate": null,
+  "monetaryReason": "No verified trading-account currency exists."
+}

@@ -1,0 +1,2143 @@
+{
+  "schemaVersion": "prompt-07",
+  "count": 68,
+  "chartCount": 61,
+  "views": [
+    {
+      "id": "e0d32844-b64c-822d-aca6-08f51284e2fd",
+      "name": "Cumulative",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "6a2dc885-cbf0-4550-abed-c5369814c8d2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "is_group",
+                "value": "In progress"
+              },
+              "operator": "status_is_not"
+            },
+            "property": "G;>P"
+          }
+        },
+        {
+          "id": "20abf80a-8604-41f9-87aa-986296fa7c64",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "aa2c10ec-0c36-4828-91da-e27b2084d4f1",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "33832844-b64c-83aa-8791-8850f4eda57e",
+      "name": "Daily",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "6a2dc885-cbf0-4550-abed-c5369814c8d2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "is_group",
+                "value": "In progress"
+              },
+              "operator": "status_is_not"
+            },
+            "property": "G;>P"
+          }
+        },
+        {
+          "id": "20abf80a-8604-41f9-87aa-986296fa7c64",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "aa2c10ec-0c36-4828-91da-e27b2084d4f1",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "46032844-b64c-82cc-a325-8856b0358bd1",
+      "name": "Weekly",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "c046e216-46ac-4027-88fa-6e90db7eec57",
+          "filter": {
+            "filter": {
+              "value": [
+                {
+                  "type": "is_option",
+                  "value": "Open"
+                }
+              ],
+              "operator": "status_is_not"
+            },
+            "property": "G;>P"
+          }
+        },
+        {
+          "id": "18676d04-4078-4358-86b2-4f9f08948428",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "c41ccf65-87cb-4917-811f-369d1bae7787",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "53e32844-b64c-8329-bc8d-08abf4b33160",
+      "name": "Monthly",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "edb783ff-2bb1-453d-a677-9399dbed7ff2",
+          "filter": {
+            "filter": {
+              "value": [
+                {
+                  "type": "is_option",
+                  "value": "Open"
+                }
+              ],
+              "operator": "status_is_not"
+            },
+            "property": "G;>P"
+          }
+        },
+        {
+          "id": "c54a5b87-9b31-4cba-ba6c-d224bfe9726e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "e8135751-c7c5-449e-9161-205765710643",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "04d32844-b64c-83ea-a532-8854b8702c25",
+      "name": "R/R",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "c046e216-46ac-4027-88fa-6e90db7eec57",
+          "filter": {
+            "filter": {
+              "value": [
+                {
+                  "type": "is_option",
+                  "value": "Open"
+                }
+              ],
+              "operator": "status_is_not"
+            },
+            "property": "G;>P"
+          }
+        },
+        {
+          "id": "18676d04-4078-4358-86b2-4f9f08948428",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "c41ccf65-87cb-4917-811f-369d1bae7787",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "0f732844-b64c-8384-bac4-8828e2c95bfb",
+      "name": "Trades",
+      "type": "table",
+      "filters": [
+        {
+          "id": "0eb5c9a8-62ef-4c78-9df9-dd7a3526fdcd",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact",
+                "value": false
+              },
+              "operator": "checkbox_is"
+            },
+            "property": "vb>f"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "16f32844-b64c-82be-a2d8-0826fe4acf5c",
+      "name": "Open",
+      "type": "table",
+      "filters": [
+        {
+          "id": "ad97376b-bb1d-4270-b3f0-62466e4b36d7",
+          "filter": {
+            "filter": {
+              "value": [
+                {
+                  "type": "is_option",
+                  "value": "Open"
+                }
+              ],
+              "operator": "status_is"
+            },
+            "property": "G;>P"
+          }
+        },
+        {
+          "id": "1b7b1e17-6cd2-4281-871d-3ef178845822",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact",
+                "value": false
+              },
+              "operator": "checkbox_is"
+            },
+            "property": "vb>f"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "87f32844-b64c-832a-9e73-88741b9e7a26",
+      "name": "Gallery",
+      "type": "gallery",
+      "filters": [
+        {
+          "id": "494c1c45-68c3-4d64-8035-2f896c4ca963",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact",
+                "value": false
+              },
+              "operator": "checkbox_is"
+            },
+            "property": "vb>f"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "d3a32844-b64c-8247-a56a-08c63cce62e5",
+      "name": "Daily",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "5f932844-b64c-83c1-a8ae-88c12576aba4",
+      "name": "Weekly",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "6f032844-b64c-8363-b393-88bc8900dbdd",
+      "name": "Accounts",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "23b32844-b64c-8362-b7fc-8888a8ed7d32",
+      "name": "Models",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "07b32844-b64c-8399-850d-88e3dd206594",
+      "name": "Instruments",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "0b432844-b64c-820e-9c00-084022c9b6de",
+      "name": "Week Day",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "90a32844-b64c-8307-a8c3-88324c0d54c0",
+      "name": "Hours",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "20232844-b64c-8208-aee0-8866f43d03ac",
+      "name": "Type of Trade",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "6dc32844-b64c-8218-8d6b-08980868ea3a",
+      "name": "News Impact",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "7bd32844-b64c-837a-9d25-08ab2a4fdfc7",
+      "name": "Confluences",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "c7832844-b64c-8388-a772-08bc3b577c93",
+      "name": "Key Levels",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "e9132844-b64c-830f-9ae0-88ce4bfcc8f8",
+      "name": "Entry Signal",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "fef32844-b64c-832c-9fcc-88dc498eb062",
+      "name": "Sessions",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "aeb32844-b64c-82a8-b431-88c6e683a298",
+      "name": "Entry TF",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "72d32844-b64c-8384-9dad-08c9b75690dc",
+      "name": "Order Type",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "b3232844-b64c-8344-bbb9-88d7c24d71cf",
+      "name": "Market Conditions",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "a5332844-b64c-8338-b4ab-0806ac7e81e0",
+      "name": "SL Management",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "4f632844-b64c-8317-90fb-88b4a4a78e75",
+      "name": "TP Management",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "f9b637bd-4bbf-49f0-80d3-07414fbaac12",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "5f9785ae-f864-4377-8bd3-f3b6d357963b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "b8932844-b64c-8284-8af8-88b9318a99b0",
+      "name": "Positon",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "1a732844-b64c-8230-a4f9-084dfd46eabc",
+      "name": "Accounts",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "b8932844-b64c-83b1-8e98-88a51de76c31",
+      "name": "Models",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "dec32844-b64c-8264-83f2-08a1ca04de16",
+      "name": "Instruments",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "add32844-b64c-8367-a57f-8875b772e115",
+      "name": "Week Day",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "1ae32844-b64c-83c7-9d56-88f175ee0625",
+      "name": "Hours",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "4d732844-b64c-8288-aa2a-885212e8733f",
+      "name": "Type of Trade",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "7e432844-b64c-83a2-ba38-081493af13ed",
+      "name": "News Impact",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "19b32844-b64c-8212-b9ff-08d0ffb1fb89",
+      "name": "Sessions",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "73132844-b64c-8219-b349-0863d11e3b20",
+      "name": "Entry TF",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "c2232844-b64c-8350-a8b6-8869501b2198",
+      "name": "Confluences",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "61b32844-b64c-82a4-858d-0850559a125f",
+      "name": "Key Levels",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "b1632844-b64c-820c-8645-08b161a9ce6f",
+      "name": "Entry Signal",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "cbc32844-b64c-8348-ac7f-8852f72ef07c",
+      "name": "Order Type",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "81232844-b64c-8202-96a4-08f9d805a42b",
+      "name": "Market Conditions",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "75c73354-caa9-4dc4-9ee9-d12acae0904e",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "d2980d09-5ae7-4712-a129-700ea5a00929",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "dca32844-b64c-839a-9f84-0848ebc28798",
+      "name": "Accounts",
+      "type": "chart",
+      "filters": [],
+      "groupBy": null
+    },
+    {
+      "id": "15d32844-b64c-82f9-af1f-08911c647d19",
+      "name": "Models",
+      "type": "chart",
+      "filters": [],
+      "groupBy": null
+    },
+    {
+      "id": "2e832844-b64c-8203-aeaa-08c7ab070767",
+      "name": "Backtest",
+      "type": "table",
+      "filters": [
+        {
+          "id": "5429806f-4a04-4286-a2c5-d7c44aeca1f9",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact",
+                "value": true
+              },
+              "operator": "checkbox_is"
+            },
+            "property": "vb>f"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "a0f32844-b64c-8338-bf39-88a45ae7a40e",
+      "name": "Open",
+      "type": "table",
+      "filters": [
+        {
+          "id": "ad97376b-bb1d-4270-b3f0-62466e4b36d7",
+          "filter": {
+            "filter": {
+              "value": [
+                {
+                  "type": "is_option",
+                  "value": "Open"
+                }
+              ],
+              "operator": "status_is"
+            },
+            "property": "G;>P"
+          }
+        },
+        {
+          "id": "1b7b1e17-6cd2-4281-871d-3ef178845822",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact",
+                "value": true
+              },
+              "operator": "checkbox_is"
+            },
+            "property": "vb>f"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "69432844-b64c-8396-9110-882e1a26c2f3",
+      "name": "Backtest Gallery",
+      "type": "gallery",
+      "filters": [
+        {
+          "id": "f54a8b74-fa9a-48b2-a657-400c0f454232",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact",
+                "value": true
+              },
+              "operator": "checkbox_is"
+            },
+            "property": "vb>f"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "ee232844-b64c-83a5-9058-087ffb66716b",
+      "name": " ",
+      "type": "table",
+      "filters": [],
+      "groupBy": null
+    },
+    {
+      "id": "49532844-b64c-83de-90b3-88ecfe31abe3",
+      "name": "Cumulative P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "7ff293ff-f402-4c8b-a84a-704879e03d57",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "840cd90f-b2c1-466c-8baa-e0ba0a7bcd7b",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "39232844-b64c-83e9-bdd6-086b94e20f6a",
+      "name": "Daily P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "3ff28e8f-e608-40b6-85c7-6ee22e4e7ef6",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "7365af46-68e4-4b65-9f14-92998b850909",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "2ea32844-b64c-8261-a060-88f5873bf534",
+      "name": "Weekly P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "3ff28e8f-e608-40b6-85c7-6ee22e4e7ef6",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "7365af46-68e4-4b65-9f14-92998b850909",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "56d32844-b64c-83ba-86e9-08520c3083d6",
+      "name": "Monthly P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "3ff28e8f-e608-40b6-85c7-6ee22e4e7ef6",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "7365af46-68e4-4b65-9f14-92998b850909",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "45632844-b64c-833d-b92c-083224df34b9",
+      "name": "Position P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "4b932844-b64c-83b8-ad5b-88d5cdb299e1",
+      "name": "Account P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "d9632844-b64c-83d5-9bac-080f0774f7b9",
+      "name": "Model P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "73332844-b64c-828d-86f2-883634ac438d",
+      "name": "Instruments P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "40d32844-b64c-8293-a18d-08cd89b10e68",
+      "name": "Week Day P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "70732844-b64c-8362-8079-08b7041fffd4",
+      "name": "Hours P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "a6c32844-b64c-8354-838d-88c5563b61a6",
+      "name": "Type of Trade P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "21032844-b64c-832c-925f-88a606495ff0",
+      "name": "Entry-TF P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "e0d32844-b64c-8325-9cd0-08c8631474a7",
+      "name": "Session P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "62a32844-b64c-82b8-9487-8821f34a81c5",
+      "name": "Confluences P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "c8932844-b64c-828d-b77e-88ef3020f009",
+      "name": "Key Levels P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "c9032844-b64c-8275-9d70-08988e6961eb",
+      "name": "Entry-Signal P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "c9f32844-b64c-83c5-9710-089d2d36f518",
+      "name": "News-Impact P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "54b32844-b64c-837c-a6e8-0872740b347f",
+      "name": "Order-Type P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "fd632844-b64c-831d-b195-086322ade0b4",
+      "name": "Market Conditions P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "3b132844-b64c-8361-906e-88e088394693",
+      "name": "SL Management P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    },
+    {
+      "id": "84432844-b64c-8375-92a8-08ce12f880d8",
+      "name": "TP Management P/L",
+      "type": "chart",
+      "filters": [
+        {
+          "id": "589ad821-9a10-4a1d-a0dc-9b0e75ee77f2",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "Dj<V"
+          }
+        },
+        {
+          "id": "81cf380f-8689-47bf-a331-68c3b87be474",
+          "filter": {
+            "filter": {
+              "value": {
+                "type": "exact"
+              },
+              "operator": "relation_contains"
+            },
+            "property": "peir"
+          }
+        }
+      ],
+      "groupBy": null
+    }
+  ]
+}
