@@ -15,8 +15,6 @@ export class TradeError extends Error {
   }
 }
 
-const DATE = /^\d{4}-\d{2}-\d{2}$/;
-const TIME = /^\d{2}:\d{2}$/;
 const ATTACHMENT_ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
 export type TradeInput = {
@@ -87,14 +85,32 @@ export function encodeEntry(entry: TradeDateValue | null | undefined): string | 
   return JSON.stringify({ start, end, isDateTime: entry.isDateTime });
 }
 
+function calendarDate(value: string): boolean {
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+  if (!match) return false;
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  const parsed = new Date(Date.UTC(year, month - 1, day));
+  return parsed.getUTCFullYear() === year && parsed.getUTCMonth() === month - 1 && parsed.getUTCDate() === day;
+}
+
+function clockTime(value: string): boolean {
+  const match = /^(\d{2}):(\d{2})$/.exec(value);
+  if (!match) return false;
+  const hour = Number(match[1]);
+  const minute = Number(match[2]);
+  return hour >= 0 && hour <= 23 && minute >= 0 && minute <= 59;
+}
+
 function normalizeDate(value: string | null, isDateTime: boolean, field: string): string | null {
   if (!value) return null;
   const [date, time] = value.split("T");
-  if (!date || !DATE.test(date) || Number.isNaN(Date.parse(`${date}T00:00:00Z`))) {
+  if (!date || !calendarDate(date)) {
     throw new TradeError("The date is not a calendar date.", field);
   }
   if (!isDateTime) return date;
-  if (!time || !TIME.test(time)) throw new TradeError("The time is not HH:mm.", field);
+  if (!time || !clockTime(time)) throw new TradeError("The time is not HH:mm.", field);
   return `${date}T${time}`;
 }
 
@@ -208,6 +224,10 @@ async function writeReview(connection: SqlConnection, tradeId: string, review: T
     .filter((field) => review[field.column] !== undefined)
     .map((field) => [field.column, blank(review[field.column])] as const);
   if (assignments.length === 0) return;
+  if (assignments.every(([, value]) => value === null)) {
+    if (existing) await connection.run("DELETE FROM decision_review WHERE id = ?", [existing.id]);
+    return;
+  }
   if (!existing) {
     await connection.run(
       `INSERT INTO decision_review (id, trade_id, ${assignments.map(([column]) => quote(column)).join(", ")}) VALUES (?, ?, ${assignments.map(() => "?").join(", ")})`,
@@ -243,7 +263,7 @@ async function persist(connection: SqlConnection, id: string, input: TradeInput,
     if (mode === "update") {
       const current = await readTrade(connection, id);
       if (!current) throw new TradeError("The trade no longer exists.");
-      if (input.expectedFingerprint && input.expectedFingerprint !== current.fingerprint) {
+      if (!input.expectedFingerprint || input.expectedFingerprint !== current.fingerprint) {
         throw new TradeError("This trade was saved somewhere else. Reload it before saving again.");
       }
       if (current.status === "Closed" && input.status === "Open") throw new TradeError("Reopening is not a source behavior.");
@@ -296,7 +316,8 @@ export async function closeTrade(connection: SqlConnection, id: string, input: T
   const current = await readTrade(connection, id);
   if (!current) throw new TradeError("The trade no longer exists.");
   if (current.status !== "Open") throw new TradeError("Only an open trade can be closed.");
-  await persist(connection, id, { ...input, status: "Closed", expectedFingerprint: input.expectedFingerprint ?? current.fingerprint }, "update", now(), true);
+  const fingerprint = input.expectedFingerprint && input.expectedFingerprint.length > 0 ? input.expectedFingerprint : current.fingerprint;
+  await persist(connection, id, { ...input, status: "Closed", expectedFingerprint: fingerprint }, "update", now(), true);
 }
 
 export async function deleteTrade(connection: SqlConnection, id: string): Promise<void> {
@@ -350,6 +371,11 @@ export async function readTrade(connection: SqlConnection, id: string): Promise<
   );
   if (!row) return null;
   const relations: Record<string, readonly string[]> = {};
+  for (const field of tradeFields) {
+    if (field.kind !== "relation" || !field.column) continue;
+    const stored = row[field.column];
+    relations[field.propertyId] = stored == null || stored === "" ? [] : [String(stored)];
+  }
   for (const field of tradeFields.filter((item) => item.junction)) {
     relations[field.propertyId] = await linkedIds(connection, id, field.propertyId);
   }

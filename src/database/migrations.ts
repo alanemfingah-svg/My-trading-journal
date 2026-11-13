@@ -60,3 +60,44 @@ CREATE TABLE IF NOT EXISTS trade_screenshot_link (
 CREATE INDEX IF NOT EXISTS ix_trade_screenshot_link_trade
   ON trade_screenshot_link (trade_id);
 `;
+
+export const EVIDENCE_METADATA_MIGRATION_VERSION = "005_evidence_metadata";
+
+export const EVIDENCE_METADATA_MIGRATION_SQL = `
+CREATE TABLE IF NOT EXISTS attachment (
+  id TEXT PRIMARY KEY NOT NULL,
+  relative_path TEXT NOT NULL UNIQUE,
+  original_file_name TEXT,
+  mime_type TEXT NOT NULL,
+  byte_size INTEGER NOT NULL,
+  sha256 TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  capture_time TEXT,
+  image_width INTEGER,
+  image_height INTEGER
+);
+
+CREATE INDEX IF NOT EXISTS ix_attachment_sha256 ON attachment (sha256);
+
+ALTER TABLE trade_screenshot_link ADD COLUMN evidence_stage TEXT;
+ALTER TABLE trade_screenshot_link ADD COLUMN caption TEXT;
+
+CREATE TABLE IF NOT EXISTS annotation_document (
+  id TEXT PRIMARY KEY NOT NULL,
+  attachment_id TEXT NOT NULL REFERENCES attachment (id) ON DELETE RESTRICT,
+  document_json TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS attachment_derivative (
+  id TEXT PRIMARY KEY NOT NULL,
+  attachment_id TEXT NOT NULL REFERENCES attachment (id) ON DELETE RESTRICT,
+  kind TEXT NOT NULL,
+  relative_path TEXT NOT NULL,
+  mime_type TEXT NOT NULL,
+  byte_size INTEGER NOT NULL,
+  sha256 TEXT NOT NULL,
+  created_at TEXT NOT NULL
+);
+`;

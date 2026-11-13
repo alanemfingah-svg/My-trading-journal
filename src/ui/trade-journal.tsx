@@ -36,6 +36,7 @@ import {
   type TradingSummary,
 } from "../domain/trade-repository";
 import { DatabaseStatusBanner } from "./empty-state";
+import { EvidenceStrip } from "./trade-evidence";
 
 const saveGate = createSubmitGate();
 const sectionTitle: Record<JournalSection, string> = {
@@ -91,12 +92,13 @@ export function JournalHome() {
   const [query, setQuery] = useState("");
   const [view, setView] = useState<(typeof viewChoices)[number]["id"]>("all");
   const [rows, setRows] = useState<{ id: string; title: string; status: string | null }[]>([]);
+  const [page, setPage] = useState(0);
   const selected = viewChoices.find((item) => item.id === view) ?? viewChoices[0];
   const load = useCallback(async () => {
     const connection = getActiveJournal();
     if (!connection || !selected) return;
-    setRows(await listTrades(connection, { text: query, status: selected.status, backtest: selected.backtest, limit: 50 }));
-  }, [query, selected]);
+    setRows(await listTrades(connection, { text: query, status: selected.status, backtest: selected.backtest, limit: 50, offset: page * 50 }));
+  }, [page, query, selected]);
   useEffect(() => {
     // The list is loaded from the local database when the filter changes.
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -109,13 +111,15 @@ export function JournalHome() {
     <ScreenContainer>
       <DatabaseStatusBanner />
       <ScreenHeader title="Journal" subtitle="One trade record, read in four stages: Context, Execution, Risk Management, Performance Review." />
-      <SearchField accessibilityLabel="Search trades" onChangeText={setQuery} placeholder="Search title or symbol" value={query} />
-      <SegmentedSelector accessibilityLabel="Trade views" onChange={setView} options={viewChoices.map((item) => ({ id: item.id, label: item.label }))} value={view} />
+      <SearchField accessibilityLabel="Search trades" onChangeText={(value) => { setPage(0); setQuery(value); }} placeholder="Search title or symbol" value={query} />
+      <SegmentedSelector accessibilityLabel="Trade views" onChange={(next) => { setPage(0); setView(next); }} options={viewChoices.map((item) => ({ id: item.id, label: item.label }))} value={view} />
       <TradeSummaryCard />
       {rows.length === 0 ? <EmptyState title="No trades in this view" message="Saved local trades appear here. Nothing is invented." /> : null}
       {rows.map((row) => (
         <PressableRow key={row.id} label={row.title || "Untitled trade"} detail={row.status ?? "No status"} onPress={() => router.push(`/trade/${row.id}`)} />
       ))}
+      <SecondaryButton label="Previous page" accessibilityLabel="Previous trade page" onPress={() => setPage((current) => Math.max(0, current - 1))} />
+      {rows.length === 50 ? <SecondaryButton label="Next page" accessibilityLabel="Next trade page" onPress={() => setPage((current) => current + 1)} /> : null}
       <StatusIndicator label="61 Trades chart views stay in the source registry for later rendering. This screen does not draw them." />
       <SecondaryButton label="New Trade" accessibilityLabel="Create a trade" onPress={() => router.push("/trade/new")} />
     </ScreenContainer>
@@ -240,6 +244,7 @@ export function TradeScreen(props: { id?: string }) {
     const result = await saveGate(async () => {
       try {
         if (props.id) {
+          if (!draft.fingerprint) throw new TradeError("Reload the trade before saving.");
           await updateTrade(active, props.id, inputOf(status));
           return props.id;
         }
@@ -253,7 +258,8 @@ export function TradeScreen(props: { id?: string }) {
       setMessage("A save is already in progress.");
       return;
     }
-    if (result.value) router.replace(`/trade/${result.value}`);
+    if (result.value && result.value !== props.id) router.replace(`/trade/${result.value}`);
+    if (result.value && result.value === props.id) await load();
   }
 
   async function close() {
@@ -284,6 +290,7 @@ export function TradeScreen(props: { id?: string }) {
       {journalSections.map((section) => (
         <Surface key={section}>
           <HeadingText>{sectionTitle[section]}</HeadingText>
+          {props.id ? <EvidenceStrip tradeId={props.id} stage={section} /> : null}
           {section === "context" ? <SupportingText>Record what was known when the decision was made. Later review text does not replace this.</SupportingText> : null}
           {tradeFields.filter((field) => field.section === section && field.editable && field.kind !== "relation" && field.kind !== "file").map((field) => {
             if (field.kind === "title") {
@@ -378,6 +385,7 @@ export function TradeScreen(props: { id?: string }) {
           ))}
         </Surface>
       ))}
+      {props.id ? <EvidenceStrip tradeId={props.id} stage={null} /> : null}
       <PrimaryButton label="Save" onPress={() => void save(props.id ? undefined : draft.status)} />
       {props.id && draft.status === "Open" ? <SecondaryButton label="Close Trade" onPress={() => setConfirmClose(true)} /> : null}
       {confirmClose ? (

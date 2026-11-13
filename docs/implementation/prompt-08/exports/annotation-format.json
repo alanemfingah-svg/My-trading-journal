@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "prompt-08",
+  "format": "prompt-08-annotation-1",
+  "coordinates": "fraction of original image, 0 to 1",
+  "tools": [
+    "freehand",
+    "line",
+    "hline",
+    "vline",
+    "arrow",
+    "rect",
+    "ellipse",
+    "text",
+    "marker",
+    "highlight"
+  ]
+}
