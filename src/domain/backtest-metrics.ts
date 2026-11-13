@@ -25,6 +25,7 @@ export type BacktestSample = {
   readonly symbolId: string | null;
   readonly timeframeId: string | null;
   readonly sessionId: string | null;
+  readonly modelId?: string | null;
 };
 
 export type CalculatedPriceInput = {
@@ -128,16 +129,15 @@ export function profitFactor(samples: readonly BacktestSample[]): Availability {
 
 export function expectancy(samples: readonly BacktestSample[]): Availability {
   const closed = samples.filter((sample) => sample.closed);
-  if (closed.length === 0 || closed.some((sample) => sample.netPnl === null || !sample.currency)) {
-    return { status: "unavailable", reason: "Expectancy needs every closed Net PnL in one explicit currency." };
-  }
-  const rows = closed;
-  const currency = commonCurrency(rows.map((sample) => sample.currency));
-  if (currency === null || currency === "mixed") {
-    return { status: "unavailable", reason: "Expectancy needs closed Net PnL values in one currency." };
-  }
-  const total = rows.reduce((sum, row) => sum.plus(row.netPnl ?? "0"), new Decimal(0));
-  return { status: "available", value: canonicalize(total.div(rows.length)) };
+  const priced = closed.filter((sample) => sample.netPnl !== null && sample.currency);
+  if (priced.length === 0) return { status: "unavailable", reason: "Expectancy needs a closed Net PnL in an explicit currency." };
+  const currency = commonCurrency(priced.map((sample) => sample.currency));
+  if (currency === null || currency === "mixed") return { status: "unavailable", reason: "Expectancy is not averaged across currencies." };
+  const total = priced.reduce((sum, row) => sum.plus(row.netPnl ?? "0"), new Decimal(0));
+  const value = canonicalize(total.div(priced.length));
+  const excluded = closed.length - priced.length;
+  if (excluded > 0) return { status: "partial", value, included: priced.length, excluded, reason: "Some closed trades have no Net PnL or no currency." };
+  return { status: "available", value };
 }
 
 export function monetaryDrawdown(samples: readonly BacktestSample[], initialCapital: string | null, capitalCurrency: string | null): {
@@ -221,7 +221,64 @@ export function periodsOverlap(leftStart: string | null, leftEnd: string | null,
   return day(leftStart) <= day(rightEnd) && day(rightStart) <= day(leftEnd);
 }
 
-export function groupCount(samples: readonly BacktestSample[], key: "symbolId" | "timeframeId" | "sessionId"): Record<string, number> {
+export function averageSigned(samples: readonly BacktestSample[], sign: "gain" | "loss" | "fee"): Availability {
+  const closed = samples.filter((sample) => sample.closed);
+  if (closed.length === 0) return { status: "unavailable", reason: "There is no closed trade." };
+  const incomplete = closed.some((sample) => (sign === "fee" ? sample.fees === null : sample.netPnl === null) || !sample.currency);
+  if (incomplete) return { status: "unavailable", reason: "The average needs every closed value in one explicit currency." };
+  const rows = closed.filter((sample) => {
+    if (sign === "fee") return true;
+    const net = new Decimal(sample.netPnl ?? "0");
+    return sign === "gain" ? net.gt(0) : net.lt(0);
+  });
+  if (rows.length === 0) {
+    return { status: "unavailable", reason: sign === "gain" ? "There is no positive Net PnL." : sign === "loss" ? "There is no negative Net PnL." : "There is no fee." };
+  }
+  const currency = commonCurrency(rows.map((sample) => sample.currency));
+  if (currency === null || currency === "mixed") return { status: "unavailable", reason: "The amounts do not share one explicit currency." };
+  const total = rows.reduce((sum, sample) => sum.plus(sign === "fee" ? (sample.fees ?? "0") : (sample.netPnl ?? "0")), new Decimal(0));
+  return { status: "available", value: canonicalize(total.div(rows.length)) };
+}
+
+export type ExtremeTrade =
+  | { readonly status: "available" | "partial"; readonly id: string; readonly value: string; readonly currency: string; readonly excluded: number; readonly reason?: string }
+  | { readonly status: "unavailable"; readonly reason: string };
+
+export function extremeTrade(samples: readonly BacktestSample[], which: "best" | "worst"): ExtremeTrade {
+  const closed = samples.filter((sample) => sample.closed);
+  const rows = closed.filter((sample) => sample.netPnl !== null && sample.currency);
+  if (rows.length === 0) return { status: "unavailable", reason: "No closed trade has a Net PnL in an explicit currency." };
+  const currency = commonCurrency(rows.map((sample) => sample.currency));
+  if (currency === null || currency === "mixed") return { status: "unavailable", reason: "The amounts do not share one explicit currency." };
+  const sorted = rows.slice().sort((left, right) => new Decimal(left.netPnl ?? "0").comparedTo(right.netPnl ?? "0") || left.id.localeCompare(right.id));
+  const chosen = which === "best" ? sorted[sorted.length - 1] : sorted[0];
+  if (!chosen?.netPnl) return { status: "unavailable", reason: "No closed Net PnL is available." };
+  const excluded = closed.length - rows.length;
+  if (excluded > 0) {
+    return { status: "partial", id: chosen.id, value: chosen.netPnl, currency, excluded, reason: "Some closed trades have no Net PnL or no currency." };
+  }
+  return { status: "available", id: chosen.id, value: chosen.netPnl, currency, excluded: 0 };
+}
+
+export function cumulativeNet(samples: readonly BacktestSample[]): { readonly status: "available" | "partial"; readonly currency: string; readonly included: number; readonly excluded: number; readonly points: readonly { readonly id: string; readonly exitAt: string; readonly cumulative: string; readonly drawdown: string }[] } | { readonly status: "unavailable"; readonly reason: string } {
+  const closed = samples.filter((sample) => sample.closed);
+  const rows = closed.filter((sample) => sample.netPnl !== null && sample.exitAt && sample.currency);
+  if (rows.length === 0) return { status: "unavailable", reason: "Cumulative Net PnL needs a closed Net PnL, an exit time, and one explicit currency." };
+  const currency = commonCurrency(rows.map((sample) => sample.currency));
+  if (currency === null || currency === "mixed") return { status: "unavailable", reason: "Cumulative Net PnL is not drawn across currencies." };
+  const ordered = rows.slice().sort((left, right) => (left.exitAt ?? "").localeCompare(right.exitAt ?? "") || left.id.localeCompare(right.id));
+  let running = new Decimal(0);
+  let peak = new Decimal(0);
+  const points = ordered.map((row) => {
+    running = running.plus(row.netPnl ?? "0");
+    if (running.gt(peak)) peak = running;
+    return { id: row.id, exitAt: row.exitAt ?? "", cumulative: canonicalize(running), drawdown: canonicalize(peak.minus(running)) };
+  });
+  const excluded = closed.length - rows.length;
+  return { status: excluded > 0 ? "partial" : "available", currency, included: rows.length, excluded, points };
+}
+
+export function groupCount(samples: readonly BacktestSample[], key: "symbolId" | "timeframeId" | "sessionId" | "modelId"): Record<string, number> {
   const groups: Record<string, number> = {};
   for (const sample of samples) {
     const name = sample[key] ?? "unspecified";

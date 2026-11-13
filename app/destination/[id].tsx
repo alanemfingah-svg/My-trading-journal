@@ -12,6 +12,7 @@ import {
   ScreenHeader,
   SecondaryButton,
 } from "../../src/design-system/components";
+import { BiasReviewScreen, FinanceTrackerScreen } from "../../src/ui/analytics-panels";
 import { BacktestingHome } from "../../src/ui/backtesting";
 import { ConfigurationEditor } from "../../src/ui/configuration-editor";
 import { ConfigurationIndex } from "../../src/ui/configuration-index";
@@ -35,6 +36,8 @@ export default function DestinationScreen() {
   if (destination.id === "models") return <ConfigurationEditor table="models" />;
   if (destination.id === "system") return <ConfigurationIndex />;
   if (destination.id === "backtesting") return <BacktestingHome />;
+  if (destination.id === "finance-tracker") return <FinanceTrackerScreen />;
+  if (destination.id === "bias-review") return <BiasReviewScreen />;
   const blueprint = screenBlueprints[destination.id];
   const inactive = destination.id.startsWith("new-");
 

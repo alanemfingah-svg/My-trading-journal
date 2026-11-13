@@ -3,6 +3,7 @@ import type { SqlConnection, SqlValue } from "../database/types";
 import { publishJournalChange } from "./analytics-contract";
 import { executionClass, tradeFormulas, type ShownFormula, type TradeDateValue } from "./trade-calculations";
 import { consolidatedWinRate, type ClosedTrade, type ExecutionClass } from "../calculations/formula/metrics";
+import { classifyMarker } from "./backtest-metrics";
 import { TRADE_COLLECTION_ID, reviewFields, tradeFields, type ReviewColumn } from "./trade-layout";
 
 export class TradeError extends Error {
@@ -440,6 +441,12 @@ export type TradeListQuery = {
   readonly accountIds?: readonly string[];
   readonly accountType?: string;
   readonly backtest?: boolean;
+  readonly runLinked?: boolean;
+  readonly symbolId?: string;
+  readonly modelId?: string;
+  readonly sessionId?: string;
+  readonly runId?: string;
+  readonly markerClass?: "win" | "loss" | "break-even" | "unclassified" | "absent";
   readonly limit?: number;
   readonly offset?: number;
 };
@@ -459,13 +466,34 @@ export async function listTrades(connection: SqlConnection, query: TradeListQuer
     clauses.push("trading_accounts.type = ?");
     params.push(query.accountType);
   }
-  if (query.backtest === true) {
-    clauses.push("(trading_accounts.type = 'Backtest' OR EXISTS (SELECT 1 FROM backtest_trade_link WHERE backtest_trade_link.trade_id = trades.id))");
-  }
+  if (query.backtest === true) clauses.push("trading_accounts.type = 'Backtest'");
   if (query.backtest === false) {
     clauses.push("(trading_accounts.type IS NULL OR trading_accounts.type <> 'Backtest')");
     clauses.push("NOT EXISTS (SELECT 1 FROM backtest_trade_link WHERE backtest_trade_link.trade_id = trades.id)");
   }
+  if (query.runLinked === true) clauses.push("EXISTS (SELECT 1 FROM backtest_trade_link WHERE backtest_trade_link.trade_id = trades.id)");
+  if (query.runLinked === false) clauses.push("NOT EXISTS (SELECT 1 FROM backtest_trade_link WHERE backtest_trade_link.trade_id = trades.id)");
+  if (query.symbolId) {
+    clauses.push("trades.symbol = ?");
+    params.push(query.symbolId);
+  }
+  if (query.modelId) {
+    clauses.push("trades.model = ?");
+    params.push(query.modelId);
+  }
+  if (query.sessionId) {
+    clauses.push("trades.session = ?");
+    params.push(query.sessionId);
+  }
+  if (query.runId) {
+    clauses.push("EXISTS (SELECT 1 FROM backtest_trade_link WHERE backtest_trade_link.trade_id = trades.id AND backtest_trade_link.run_id = ?)");
+    params.push(query.runId);
+  }
+  if (query.markerClass === "win") clauses.push("trades.actual_rr_achieved_w_1_l_1_be_0 = '1'");
+  if (query.markerClass === "loss") clauses.push("trades.actual_rr_achieved_w_1_l_1_be_0 = '-1'");
+  if (query.markerClass === "break-even") clauses.push("trades.actual_rr_achieved_w_1_l_1_be_0 = '0'");
+  if (query.markerClass === "absent") clauses.push("trades.actual_rr_achieved_w_1_l_1_be_0 IS NULL");
+  if (query.markerClass === "unclassified") clauses.push("trades.actual_rr_achieved_w_1_l_1_be_0 IS NOT NULL AND trades.actual_rr_achieved_w_1_l_1_be_0 NOT IN ('1', '-1', '0')");
   if (query.text && query.text.trim()) {
     const needle = `%${query.text.trim().replace(/[\\%_]/g, (char) => `\\${char}`)}%`;
     clauses.push("(trades.trade LIKE ? ESCAPE '\\' OR symbols.name LIKE ? ESCAPE '\\')");
@@ -493,6 +521,7 @@ export type TradingSummary = {
   readonly losses: number;
   readonly breakEven: number;
   readonly unclassified: number;
+  readonly absent: number;
   readonly consolidatedWinRate: ReturnType<typeof consolidatedWinRate>;
   readonly monetaryAggregate: null;
   readonly monetaryReason: string;
@@ -520,17 +549,20 @@ export async function tradingSummary(connection: SqlConnection, filter: { accoun
     params,
   );
   const closedRows = rows.filter((row) => row.status === "Closed");
-  const samples: ClosedTrade[] = closedRows.map((row) => ({
-    id: row.id,
-    accountId: row.account ?? "",
-    accountType: row.type,
-    closed: true,
-    classification: executionClass(row.marker),
-    currency: null,
-    grossPnl: null,
-    fees: null,
-    netPnl: null,
-  }));
+  const marked = closedRows.map((row) => ({ row, marker: classifyMarker(row.marker) }));
+  const samples: ClosedTrade[] = marked
+    .filter((item) => item.marker !== "absent")
+    .map((item) => ({
+      id: item.row.id,
+      accountId: item.row.account ?? "",
+      accountType: item.row.type,
+      closed: true,
+      classification: item.marker as Exclude<ReturnType<typeof classifyMarker>, "absent">,
+      currency: null,
+      grossPnl: null,
+      fees: null,
+      netPnl: null,
+    }));
   return {
     closed: closedRows.length,
     open: rows.filter((row) => row.status === "Open").length,
@@ -538,6 +570,7 @@ export async function tradingSummary(connection: SqlConnection, filter: { accoun
     losses: samples.filter((row) => row.classification === "Loss").length,
     breakEven: samples.filter((row) => row.classification === "Break-even").length,
     unclassified: samples.filter((row) => row.classification === "Unclassified").length,
+    absent: marked.filter((item) => item.marker === "absent").length,
     consolidatedWinRate: consolidatedWinRate(samples),
     monetaryAggregate: null,
     monetaryReason: "No verified trading-account currency exists, so amounts are not added together.",

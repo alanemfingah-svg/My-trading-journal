@@ -1,4 +1,4 @@
-import { router } from "expo-router";
+import { router, useLocalSearchParams } from "expo-router";
 import { useCallback, useEffect, useState } from "react";
 import { TextInput } from "react-native";
 
@@ -36,6 +36,7 @@ import {
   type TradeRecord,
   type TradingSummary,
 } from "../domain/trade-repository";
+import { AnalyticsPanel } from "./analytics-panels";
 import { DatabaseStatusBanner } from "./empty-state";
 import { EvidenceStrip } from "./trade-evidence";
 
@@ -53,6 +54,7 @@ const viewChoices = [
   { id: "closed", label: "Closed", backtest: false as const, status: "Closed" as const },
   { id: "backtest", label: "Backtest", backtest: true as const },
   { id: "backtest-open", label: "Backtest Open", backtest: true as const, status: "Open" as const },
+  { id: "run", label: "Run", runLinked: true as const },
 ];
 
 export function TradeSummaryCard() {
@@ -78,7 +80,7 @@ export function TradeSummaryCard() {
   return (
     <Surface>
       <HeadingText>Trading summary</HeadingText>
-      <SupportingText>{`Open ${summary.open}. Closed ${summary.closed}. Wins ${summary.wins}. Losses ${summary.losses}. Break-even ${summary.breakEven}. Unclassified ${summary.unclassified}.`}</SupportingText>
+      <SupportingText>{`Open ${summary.open}. Closed ${summary.closed}. Wins ${summary.wins}. Losses ${summary.losses}. Break-even ${summary.breakEven}. Unclassified ${summary.unclassified}. Absent ${summary.absent}.`}</SupportingText>
       <SupportingText>
         {rate.percent === null
           ? "Consolidated Win Rate is unavailable because the denominator is zero. This is an application extension, not a source formula."
@@ -90,16 +92,50 @@ export function TradeSummaryCard() {
 }
 
 export function JournalHome() {
+  const params = useLocalSearchParams<{ population?: string; accountId?: string; modelId?: string; symbolId?: string; sessionId?: string; runId?: string; markerClass?: string }>();
   const [query, setQuery] = useState("");
   const [view, setView] = useState<(typeof viewChoices)[number]["id"]>("all");
+  const [accountId, setAccountId] = useState("");
+  const [modelId, setModelId] = useState("");
+  const [symbolId, setSymbolId] = useState("");
+  const [sessionId, setSessionId] = useState("");
+  const [runId, setRunId] = useState("");
+  const [markerClass, setMarkerClass] = useState<"" | "win" | "loss" | "break-even" | "unclassified" | "absent">("");
   const [rows, setRows] = useState<{ id: string; title: string; status: string | null }[]>([]);
   const [page, setPage] = useState(0);
   const selected = viewChoices.find((item) => item.id === view) ?? viewChoices[0];
+  useEffect(() => {
+    // Route filters from a chart are applied when this screen is already open.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    if (params.population === "run") setView("run");
+    else if (params.population === "source-backtest") setView("backtest");
+    else if (params.population === "live") setView("all");
+    setAccountId(params.accountId ?? "");
+    setModelId(params.modelId ?? "");
+    setSymbolId(params.symbolId ?? "");
+    setSessionId(params.sessionId ?? "");
+    setRunId(params.runId ?? "");
+    const marker = params.markerClass;
+    setMarkerClass(marker === "win" || marker === "loss" || marker === "break-even" || marker === "unclassified" || marker === "absent" ? marker : "");
+  }, [params.accountId, params.markerClass, params.modelId, params.population, params.runId, params.sessionId, params.symbolId]);
   const load = useCallback(async () => {
     const connection = getActiveJournal();
     if (!connection || !selected) return;
-    setRows(await listTrades(connection, { text: query, status: selected.status, backtest: selected.backtest, limit: 50, offset: page * 50 }));
-  }, [page, query, selected]);
+    setRows(await listTrades(connection, {
+      text: query,
+      status: selected.status,
+      backtest: "backtest" in selected ? selected.backtest : undefined,
+      runLinked: "runLinked" in selected ? selected.runLinked : undefined,
+      accountIds: accountId ? [accountId] : undefined,
+      modelId: modelId || undefined,
+      symbolId: symbolId || undefined,
+      sessionId: sessionId || undefined,
+      runId: runId || undefined,
+      markerClass: markerClass || undefined,
+      limit: 50,
+      offset: page * 50,
+    }));
+  }, [accountId, markerClass, modelId, page, query, runId, selected, sessionId, symbolId]);
   useEffect(() => {
     // The list is loaded from the local database when the filter changes.
     // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -115,13 +151,15 @@ export function JournalHome() {
       <SearchField accessibilityLabel="Search trades" onChangeText={(value) => { setPage(0); setQuery(value); }} placeholder="Search title or symbol" value={query} />
       <SegmentedSelector accessibilityLabel="Trade views" onChange={(next) => { setPage(0); setView(next); }} options={viewChoices.map((item) => ({ id: item.id, label: item.label }))} value={view} />
       <TradeSummaryCard />
+      <AnalyticsPanel title="Journal analytics" population={view === "run" ? "run" : view.startsWith("backtest") ? "source-backtest" : "live"} locked />
+      {accountId || modelId || symbolId || sessionId || runId || markerClass ? <InformationNotice>This list keeps the chart filters. Change the view to look at another population. The charts above do not use the title search.</InformationNotice> : null}
       {rows.length === 0 ? <EmptyState title="No trades in this view" message="Saved local trades appear here. Nothing is invented." /> : null}
       {rows.map((row) => (
         <PressableRow key={row.id} label={row.title || "Untitled trade"} detail={row.status ?? "No status"} onPress={() => router.push(`/trade/${row.id}`)} />
       ))}
       <SecondaryButton label="Previous page" accessibilityLabel="Previous trade page" onPress={() => setPage((current) => Math.max(0, current - 1))} />
       {rows.length === 50 ? <SecondaryButton label="Next page" accessibilityLabel="Next trade page" onPress={() => setPage((current) => current + 1)} /> : null}
-      <StatusIndicator label="61 Trades chart views stay in the source registry for later rendering. This screen does not draw them." />
+      <StatusIndicator label="Source charts stay in the Chart tab. This list remains paged by 50." />
       <SecondaryButton label="New Trade" accessibilityLabel="Create a trade" onPress={() => router.push("/trade/new")} />
     </ScreenContainer>
   );

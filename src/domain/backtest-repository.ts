@@ -7,8 +7,10 @@ import type { SqlConnection, SqlValue } from "../database/types";
 import { publishJournalChange } from "./analytics-contract";
 import {
   calculatedGross,
+  averageSigned,
   classCounts,
   expectancy,
+  extremeTrade,
   groupCount,
   monetaryDrawdown,
   netSum,
@@ -154,26 +156,29 @@ function capital(value: string | null | undefined): string | null {
 }
 
 function snapshotOf(input: StudyInput): string {
-  return JSON.stringify({
-    title: text(input.title),
-    objective: text(input.objective),
-    hypothesis: text(input.hypothesis),
-    modelId: input.modelId ?? null,
-    symbolId: input.symbolId ?? null,
-    timeframeId: input.timeframeId ?? null,
-    rulesText: text(input.rulesText),
+  const value: Record<string, string | null> = {
     eligibilityText: text(input.eligibilityText),
     exclusionText: text(input.exclusionText),
     executionText: text(input.executionText),
-    periodStart: input.periodStart ?? null,
+    hypothesis: text(input.hypothesis),
+    initialCapital: input.initialCapital ?? null,
+    modelId: input.modelId ?? null,
+    objective: text(input.objective),
     periodEnd: input.periodEnd ?? null,
-    timeZone: input.timeZone,
+    periodStart: input.periodStart ?? null,
     phase: input.phase,
     reportingCurrency: text(input.reportingCurrency),
-    initialCapital: input.initialCapital ?? null,
+    rulesText: text(input.rulesText),
     sampleTarget: text(input.sampleTarget),
     successCriteria: text(input.successCriteria),
-  });
+    symbolId: input.symbolId ?? null,
+    timeframeId: input.timeframeId ?? null,
+    timeZone: input.timeZone,
+    title: text(input.title),
+  };
+  const ordered: Record<string, string | null> = {};
+  for (const key of Object.keys(value).sort()) ordered[key] = value[key] ?? null;
+  return JSON.stringify(ordered);
 }
 
 async function reference(connection: SqlConnection, table: string, id: string | null | undefined): Promise<void> {
@@ -567,7 +572,7 @@ export async function loadRunSamples(connection: SqlConnection, runId: string): 
   const rows = await connection.all<Record<string, SqlValue>>(
     `SELECT trades.id AS id, trades.status AS status, trades.actual_rr_achieved_w_1_l_1_be_0 AS marker,
             trades.gross_pnl AS gross, trades.fees AS fees, trades.symbol AS symbol, trades.entry_timeframe AS timeframe,
-            trades.session AS session, backtest_trade_inputs.result_currency AS currency, trades.entry_exit_date AS entry
+            trades.session AS session, trades.model AS model, backtest_trade_inputs.result_currency AS currency, trades.entry_exit_date AS entry
      FROM backtest_trade_link
      JOIN trades ON trades.id = backtest_trade_link.trade_id
      LEFT JOIN backtest_trade_inputs ON backtest_trade_inputs.trade_id = trades.id
@@ -599,6 +604,7 @@ export async function loadRunSamples(connection: SqlConnection, runId: string): 
       symbolId: row.symbol === null ? null : String(row.symbol),
       timeframeId: row.timeframe === null ? null : String(row.timeframe),
       sessionId: row.session === null ? null : String(row.session),
+      modelId: row.model === null ? null : String(row.model),
     });
   }
   return {
@@ -625,11 +631,26 @@ export async function runReport(connection: SqlConnection, runId: string) {
     net: netSum(loaded.samples),
     profitFactor: profitFactor(loaded.samples),
     expectancy: expectancy(loaded.samples),
+    averageGain: averageSigned(loaded.samples, "gain"),
+    averageLoss: averageSigned(loaded.samples, "loss"),
+    averageFees: averageSigned(loaded.samples, "fee"),
+    bestTrade: extremeTrade(loaded.samples, "best"),
+    worstTrade: extremeTrade(loaded.samples, "worst"),
     drawdown,
     bySymbol: groupCount(loaded.samples, "symbolId"),
     byTimeframe: groupCount(loaded.samples, "timeframeId"),
     bySession: groupCount(loaded.samples, "sessionId"),
+    byModel: groupCount(loaded.samples, "modelId"),
     openTrades: loaded.samples.filter((sample) => !sample.closed).length,
+    tradeTimeline: loaded.samples
+      .filter((sample) => sample.closed && sample.exitAt)
+      .slice()
+      .sort((left, right) => (left.exitAt ?? "").localeCompare(right.exitAt ?? "") || left.id.localeCompare(right.id))
+      .map((sample) => ({ id: sample.id, exitAt: sample.exitAt, netPnl: sample.netPnl, currency: sample.currency })),
+    observationTimeline: await connection.all<{ id: string; observedAt: string; decision: string }>(
+      "SELECT id, observed_at AS observedAt, decision FROM backtest_observation WHERE run_id = ? ORDER BY sort_key",
+      [runId],
+    ),
     comparableNote: "Runs differ when their snapshot, instrument, timeframe, currency, period, or phase differ.",
   };
 }

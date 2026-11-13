@@ -25,6 +25,7 @@ import {
   updateConfiguration,
   type ConfigurationValues,
 } from "../domain/configuration-repository";
+import { AnalyticsPanel } from "./analytics-panels";
 import { DatabaseStatusBanner } from "./empty-state";
 
 type Field = NonNullable<ReturnType<typeof configurationTable>>["fields"][number];
@@ -108,6 +109,10 @@ export function ConfigurationEditor(props: { table: string }) {
   return (
     <ScreenContainer edges={["top", "bottom", "left", "right"]}>
       <ScreenHeader title={spec.sourceName} subtitle="Records stay on this device. Calculated fields are not filled in here." />
+      {spec.table === "trading_accounts" ? <AnalyticsPanel title={editing ? "Selected account" : "All accounts until one is selected"} accountId={editing ?? undefined} /> : null}
+      {spec.table === "models" ? <AnalyticsPanel title={editing ? "Selected model" : "All models until one is selected"} modelId={editing ?? undefined} /> : null}
+      {spec.table === "symbols" ? <AnalyticsPanel title={editing ? "Selected symbol" : "All symbols until one is selected"} symbolId={editing ?? undefined} /> : null}
+      {spec.table === "market_sessions" ? <AnalyticsPanel title={editing ? "Selected session" : "All sessions until one is selected"} sessionId={editing ?? undefined} /> : null}
       <SearchField accessibilityLabel={`Search ${spec.sourceName}`} onChangeText={setQuery} placeholder="Search records" value={query} />
       {visible.length === 0 ? <EmptyState title={`No ${spec.sourceName} yet`} message="Create a record when you are ready. Nothing has been seeded." /> : null}
       {visible.map((record) => (
