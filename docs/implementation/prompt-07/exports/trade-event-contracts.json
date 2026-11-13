@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "prompt-07",
+  "event": "record.created | record.updated | record.deleted",
+  "table": "trades",
+  "effects": [
+    "journal list refresh",
+    "summary refresh",
+    "formula_result_cache cleared"
+  ]
+}

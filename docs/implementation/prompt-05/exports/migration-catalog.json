@@ -13,6 +13,10 @@
     {
       "version": "003_formula_cache",
       "createsBusinessTables": false
+    },
+    {
+      "version": "004_trade_evidence",
+      "createsBusinessTables": false
     }
   ]
 }

@@ -17,6 +17,7 @@ import { quickActions, type DestinationId } from "../../src/navigation/destinati
 import { hrefForDestination } from "../../src/navigation/href";
 import { screenBlueprints } from "../../src/navigation/screen-blueprints";
 import { DatabaseStatusBanner } from "../../src/ui/empty-state";
+import { TradeSummaryCard } from "../../src/ui/trade-journal";
 
 export default function DashboardScreen() {
   const blueprint = screenBlueprints.dashboard;
@@ -44,8 +45,9 @@ export default function DashboardScreen() {
       {blueprint.sections.map((section) =>
         section.title === "Trading summary" ? (
           <SectionCard key={section.title} title={section.title}>
-            <FinancialValueText accessibilityLabel="No financial result is recorded" tone="unset">
-              No figure
+            <TradeSummaryCard />
+            <FinancialValueText accessibilityLabel="No combined financial result is recorded" tone="unset">
+              No combined amount
             </FinancialValueText>
             <SupportingText>{section.message}</SupportingText>
           </SectionCard>

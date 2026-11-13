@@ -1,0 +1,417 @@
+import { router } from "expo-router";
+import { useCallback, useEffect, useState } from "react";
+import { TextInput } from "react-native";
+
+import { getActiveJournal } from "../database/active-journal";
+import {
+  DisabledActionState,
+  EmptyState,
+  InformationNotice,
+  PressableRow,
+  PrimaryButton,
+  ScreenContainer,
+  ScreenHeader,
+  SearchField,
+  SecondaryButton,
+  SegmentedSelector,
+  StatusIndicator,
+  Surface,
+} from "../design-system/components";
+import { useTheme } from "../design-system/theme";
+import { BodyText, HeadingText, MetadataText, SupportingText } from "../design-system/text";
+import { subscribeJournalChanges } from "../domain/analytics-contract";
+import { journalSections, reviewFields, tradeFields, type JournalSection } from "../domain/trade-layout";
+import {
+  TradeError,
+  closeTrade,
+  createSubmitGate,
+  createTrade,
+  listRelationChoices,
+  listTrades,
+  readTrade,
+  tradingSummary,
+  updateTrade,
+  type TradeInput,
+  type TradeRecord,
+  type TradingSummary,
+} from "../domain/trade-repository";
+import { DatabaseStatusBanner } from "./empty-state";
+
+const saveGate = createSubmitGate();
+const sectionTitle: Record<JournalSection, string> = {
+  context: "1. Context",
+  execution: "2. Execution",
+  risk: "3. Risk Management",
+  performance: "4. Performance Review",
+};
+
+const viewChoices = [
+  { id: "all", label: "Trades", backtest: false as const },
+  { id: "open", label: "Open", backtest: false as const, status: "Open" as const },
+  { id: "closed", label: "Closed", backtest: false as const, status: "Closed" as const },
+  { id: "backtest", label: "Backtest", backtest: true as const },
+  { id: "backtest-open", label: "Backtest Open", backtest: true as const, status: "Open" as const },
+];
+
+export function TradeSummaryCard() {
+  const [summary, setSummary] = useState<TradingSummary | null>(null);
+  const load = useCallback(async () => {
+    const connection = getActiveJournal();
+    if (!connection) {
+      setSummary(null);
+      return;
+    }
+    setSummary(await tradingSummary(connection));
+  }, []);
+  useEffect(() => {
+    // The summary is loaded from the local database when the screen opens.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    void load();
+    return subscribeJournalChanges(() => {
+      void load();
+    });
+  }, [load]);
+  if (!summary) return <InformationNotice>Trading totals appear after the private database is open. No sample results are shown.</InformationNotice>;
+  const rate = summary.consolidatedWinRate;
+  return (
+    <Surface>
+      <HeadingText>Trading summary</HeadingText>
+      <SupportingText>{`Open ${summary.open}. Closed ${summary.closed}. Wins ${summary.wins}. Losses ${summary.losses}. Break-even ${summary.breakEven}. Unclassified ${summary.unclassified}.`}</SupportingText>
+      <SupportingText>
+        {rate.percent === null
+          ? "Consolidated Win Rate is unavailable because the denominator is zero. This is an application extension, not a source formula."
+          : `Consolidated Win Rate ${rate.percent}% from ${rate.wins} wins and ${rate.denominator} classified results. Break-even excluded: ${rate.breakEven}.`}
+      </SupportingText>
+      <SupportingText>{summary.monetaryReason}</SupportingText>
+    </Surface>
+  );
+}
+
+export function JournalHome() {
+  const [query, setQuery] = useState("");
+  const [view, setView] = useState<(typeof viewChoices)[number]["id"]>("all");
+  const [rows, setRows] = useState<{ id: string; title: string; status: string | null }[]>([]);
+  const selected = viewChoices.find((item) => item.id === view) ?? viewChoices[0];
+  const load = useCallback(async () => {
+    const connection = getActiveJournal();
+    if (!connection || !selected) return;
+    setRows(await listTrades(connection, { text: query, status: selected.status, backtest: selected.backtest, limit: 50 }));
+  }, [query, selected]);
+  useEffect(() => {
+    // The list is loaded from the local database when the filter changes.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    void load();
+    return subscribeJournalChanges(() => {
+      void load();
+    });
+  }, [load]);
+  return (
+    <ScreenContainer>
+      <DatabaseStatusBanner />
+      <ScreenHeader title="Journal" subtitle="One trade record, read in four stages: Context, Execution, Risk Management, Performance Review." />
+      <SearchField accessibilityLabel="Search trades" onChangeText={setQuery} placeholder="Search title or symbol" value={query} />
+      <SegmentedSelector accessibilityLabel="Trade views" onChange={setView} options={viewChoices.map((item) => ({ id: item.id, label: item.label }))} value={view} />
+      <TradeSummaryCard />
+      {rows.length === 0 ? <EmptyState title="No trades in this view" message="Saved local trades appear here. Nothing is invented." /> : null}
+      {rows.map((row) => (
+        <PressableRow key={row.id} label={row.title || "Untitled trade"} detail={row.status ?? "No status"} onPress={() => router.push(`/trade/${row.id}`)} />
+      ))}
+      <StatusIndicator label="61 Trades chart views stay in the source registry for later rendering. This screen does not draw them." />
+      <SecondaryButton label="New Trade" accessibilityLabel="Create a trade" onPress={() => router.push("/trade/new")} />
+    </ScreenContainer>
+  );
+}
+
+type Draft = {
+  title: string;
+  status: "Open" | "Closed";
+  position: "" | "Buy" | "Sell";
+  accountId: string;
+  symbolId: string;
+  modelId: string;
+  start: string;
+  end: string;
+  decimals: Record<string, string>;
+  relations: Record<string, string[]>;
+  review: Record<string, string>;
+  fingerprint: string;
+};
+
+const emptyDraft = (): Draft => ({
+  title: "Trade",
+  status: "Open",
+  position: "",
+  accountId: "",
+  symbolId: "",
+  modelId: "",
+  start: "",
+  end: "",
+  decimals: {},
+  relations: {},
+  review: {},
+  fingerprint: "",
+});
+
+function draftFrom(trade: TradeRecord): Draft {
+  return {
+    title: trade.title,
+    status: trade.status === "Closed" ? "Closed" : "Open",
+    position: trade.position === "Buy" || trade.position === "Sell" ? trade.position : "",
+    accountId: trade.accountId ?? "",
+    symbolId: trade.symbolId ?? "",
+    modelId: trade.modelId ?? "",
+    start: trade.entry?.start ?? "",
+    end: trade.entry?.end ?? "",
+    decimals: Object.fromEntries(Object.entries(trade.decimals).map(([key, value]) => [key, value ?? ""])),
+    relations: Object.fromEntries(Object.entries(trade.relations).map(([key, value]) => [key, [...value]])),
+    review: Object.fromEntries(Object.entries(trade.review).map(([key, value]) => [key, value ?? ""])),
+    fingerprint: trade.fingerprint,
+  };
+}
+
+export function TradeScreen(props: { id?: string }) {
+  const connection = getActiveJournal();
+  const [draft, setDraft] = useState<Draft>(emptyDraft);
+  const [choices, setChoices] = useState<Record<string, { id: string; label: string | null }[]>>({});
+  const [formulas, setFormulas] = useState<TradeRecord["formulas"]>([]);
+  const [classification, setClassification] = useState<string>("Unclassified");
+  const [message, setMessage] = useState<string | null>(null);
+  const [confirmClose, setConfirmClose] = useState(false);
+
+  const load = useCallback(async () => {
+    const active = getActiveJournal();
+    if (!active) return;
+    const next: Record<string, { id: string; label: string | null }[]> = {};
+    for (const field of tradeFields.filter((item) => item.kind === "relation")) {
+      next[field.propertyId] = await listRelationChoices(active, field.propertyId);
+    }
+    setChoices(next);
+    if (!props.id) return;
+    const trade = await readTrade(active, props.id);
+    if (!trade) {
+      setMessage("This trade is not in the local journal.");
+      return;
+    }
+    setDraft(draftFrom(trade));
+    setFormulas(trade.formulas);
+    setClassification(trade.classification);
+  }, [props.id]);
+
+  useEffect(() => {
+    // The trade and its relation choices are loaded when the screen opens.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    void load();
+  }, [load]);
+
+  if (!connection) {
+    return (
+      <ScreenContainer edges={["top", "bottom", "left", "right"]}>
+        <ScreenHeader title="Trade" subtitle="The four stages stay in order when the database is available." />
+        <DatabaseStatusBanner />
+        <DisabledActionState label="Save" reason="Nothing was saved. This preview does not bypass secure storage or SQLCipher." />
+      </ScreenContainer>
+    );
+  }
+
+  function inputOf(status?: "Open" | "Closed"): TradeInput {
+    return {
+      title: draft.title,
+      status,
+      position: draft.position === "" ? null : draft.position,
+      accountId: draft.accountId || null,
+      symbolId: draft.symbolId || null,
+      modelId: draft.modelId || null,
+      entry: draft.start || draft.end ? { start: draft.start || null, end: draft.end || null, isDateTime: false } : null,
+      decimals: Object.fromEntries(Object.entries(draft.decimals).map(([key, value]) => [key, value.trim() === "" ? null : value])),
+      relations: {
+        ...draft.relations,
+        "Dj<V": draft.accountId || null,
+        paAz: draft.symbolId || null,
+        peir: draft.modelId || null,
+      },
+      review: draft.review,
+      expectedFingerprint: props.id ? draft.fingerprint : undefined,
+    };
+  }
+
+  async function save(status?: "Open" | "Closed") {
+    const active = getActiveJournal();
+    if (!active) return;
+    const result = await saveGate(async () => {
+      try {
+        if (props.id) {
+          await updateTrade(active, props.id, inputOf(status));
+          return props.id;
+        }
+        return await createTrade(active, inputOf(status ?? draft.status));
+      } catch (error) {
+        setMessage(error instanceof TradeError ? error.message : "The trade could not be saved.");
+        return null;
+      }
+    });
+    if (!result.accepted) {
+      setMessage("A save is already in progress.");
+      return;
+    }
+    if (result.value) router.replace(`/trade/${result.value}`);
+  }
+
+  async function close() {
+    const active = getActiveJournal();
+    if (!active || !props.id) return;
+    try {
+      await closeTrade(active, props.id, { ...inputOf("Closed"), confirmed: true });
+      setConfirmClose(false);
+      await load();
+      setMessage("The trade is closed. The review can be completed afterwards.");
+    } catch (error) {
+      setMessage(error instanceof TradeError ? error.message : "The trade stayed open.");
+    }
+  }
+
+  function toggle(propertyId: string, id: string, single: boolean) {
+    setDraft((current) => {
+      const existing = current.relations[propertyId] ?? [];
+      const next = single ? (existing[0] === id ? [] : [id]) : existing.includes(id) ? existing.filter((item) => item !== id) : [...existing, id];
+      return { ...current, relations: { ...current.relations, [propertyId]: next } };
+    });
+  }
+
+  return (
+    <ScreenContainer edges={["top", "bottom", "left", "right"]}>
+      <ScreenHeader title={props.id ? draft.title || "Trade" : "New trade"} subtitle="Context, then Execution, then Risk Management, then Performance Review." />
+      {message ? <InformationNotice>{message}</InformationNotice> : null}
+      {journalSections.map((section) => (
+        <Surface key={section}>
+          <HeadingText>{sectionTitle[section]}</HeadingText>
+          {section === "context" ? <SupportingText>Record what was known when the decision was made. Later review text does not replace this.</SupportingText> : null}
+          {tradeFields.filter((field) => field.section === section && field.editable && field.kind !== "relation" && field.kind !== "file").map((field) => {
+            if (field.kind === "title") {
+              return <LabeledInput key={field.propertyId} label={field.name} value={draft.title} onChangeText={(title) => setDraft({ ...draft, title })} />;
+            }
+            if (field.kind === "status") {
+              return props.id ? (
+                <SupportingText key={field.propertyId}>{`Status: ${draft.status}. Closing uses the Close Trade action.`}</SupportingText>
+              ) : (
+                <SegmentedSelector
+                  key={field.propertyId}
+                  accessibilityLabel="Status"
+                  onChange={(status) => setDraft({ ...draft, status })}
+                  options={[{ id: "Open" as const, label: "Open" }, { id: "Closed" as const, label: "Closed" }]}
+                  value={draft.status}
+                />
+              );
+            }
+            if (field.kind === "select") {
+              return (
+                <SegmentedSelector
+                  key={field.propertyId}
+                  accessibilityLabel={field.name}
+                  onChange={(position) => setDraft({ ...draft, position })}
+                  options={[{ id: "" as const, label: "Unset" }, { id: "Buy" as const, label: "Buy" }, { id: "Sell" as const, label: "Sell" }]}
+                  value={draft.position}
+                />
+              );
+            }
+            if (field.kind === "date-range") {
+              return (
+                <Surface key={field.propertyId}>
+                  <LabeledInput label="Entry date" value={draft.start} onChangeText={(start) => setDraft({ ...draft, start })} />
+                  <LabeledInput label="Exit date" value={draft.end} onChangeText={(end) => setDraft({ ...draft, end })} />
+                  <SupportingText>Leave the exit empty while the trade is open. Dates stay calendar dates. No entry or exit price exists in the source.</SupportingText>
+                </Surface>
+              );
+            }
+            if (field.kind === "decimal" && field.column) {
+              const column = field.column;
+              return (
+                <LabeledInput
+                  key={field.propertyId}
+                  label={field.name}
+                  value={draft.decimals[column] ?? ""}
+                  keyboard="decimal-pad"
+                  onChangeText={(value) => setDraft({ ...draft, decimals: { ...draft.decimals, [column]: value } })}
+                />
+              );
+            }
+            return null;
+          })}
+          {tradeFields.filter((field) => field.section === section && field.kind === "relation").map((field) => (
+            <Surface key={field.propertyId}>
+              <BodyText>{field.name}</BodyText>
+              {(choices[field.propertyId] ?? []).length === 0 ? <SupportingText>No local records yet.</SupportingText> : null}
+              {(choices[field.propertyId] ?? []).map((choice) => {
+                const selected = (draft.relations[field.propertyId] ?? []).includes(choice.id) || (field.column === "account" && draft.accountId === choice.id) || (field.column === "symbol" && draft.symbolId === choice.id) || (field.column === "model" && draft.modelId === choice.id);
+                return (
+                  <PressableRow
+                    key={choice.id}
+                    label={choice.label || choice.id}
+                    detail={selected ? "Selected" : "Not selected"}
+                    onPress={() => {
+                      if (field.column === "account") setDraft({ ...draft, accountId: draft.accountId === choice.id ? "" : choice.id });
+                      else if (field.column === "symbol") setDraft({ ...draft, symbolId: draft.symbolId === choice.id ? "" : choice.id });
+                      else if (field.column === "model") setDraft({ ...draft, modelId: draft.modelId === choice.id ? "" : choice.id });
+                      else toggle(field.propertyId, choice.id, !field.junction);
+                    }}
+                  />
+                );
+              })}
+            </Surface>
+          ))}
+          {section === "performance" ? (
+            <Surface>
+              <BodyText>Calculated fields</BodyText>
+              <SupportingText>{`Classification from the manual marker: ${classification}. It is not taken from Net PnL.`}</SupportingText>
+              {formulas.map((formula) => (
+                <SupportingText key={formula.propertyId}>{`${formula.name}: ${formula.display ?? "unavailable"} (${formula.compatibility}${formula.errorCategory ? `, ${formula.errorCategory}` : ""})`}</SupportingText>
+              ))}
+              <SupportingText>Screenshots use stable attachment ids. The gallery and annotation flow remains the next prompt.</SupportingText>
+            </Surface>
+          ) : null}
+          {reviewFields.filter((field) => (section === "context" ? field.group === "context" : section === "performance" && field.group === "performance")).map((field) => (
+            <LabeledInput
+              key={field.column}
+              label={`${field.label} [extension]`}
+              value={draft.review[field.column] ?? ""}
+              onChangeText={(value) => setDraft({ ...draft, review: { ...draft.review, [field.column]: value } })}
+            />
+          ))}
+        </Surface>
+      ))}
+      <PrimaryButton label="Save" onPress={() => void save(props.id ? undefined : draft.status)} />
+      {props.id && draft.status === "Open" ? <SecondaryButton label="Close Trade" onPress={() => setConfirmClose(true)} /> : null}
+      {confirmClose ? (
+        <Surface>
+          <BodyText>Close this trade? Entry and risk values stay. A review is not created automatically.</BodyText>
+          <PrimaryButton label="Confirm close" onPress={() => void close()} />
+          <SecondaryButton label="Cancel" onPress={() => setConfirmClose(false)} />
+        </Surface>
+      ) : null}
+      <SecondaryButton label="Back to journal" onPress={() => router.push("/journal")} />
+      <MetadataText>Source collection ae732844-b64c-83ac-bc3d-877f1583856a</MetadataText>
+    </ScreenContainer>
+  );
+}
+
+function LabeledInput(props: { label: string; value: string; onChangeText: (value: string) => void; keyboard?: "decimal-pad" | "default" }) {
+  const theme = useTheme();
+  return (
+    <TextInput
+      accessibilityLabel={props.label}
+      keyboardType={props.keyboard ?? "default"}
+      onChangeText={props.onChangeText}
+      placeholder={props.label}
+      placeholderTextColor={theme.color.disabled}
+      value={props.value}
+      style={{
+        backgroundColor: theme.color.background,
+        borderColor: theme.color.border,
+        borderRadius: theme.radius.sm,
+        borderWidth: 1,
+        color: theme.color.text,
+        minHeight: theme.touch,
+        paddingHorizontal: theme.space.sm,
+      }}
+    />
+  );
+}

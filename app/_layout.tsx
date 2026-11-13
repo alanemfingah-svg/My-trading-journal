@@ -21,6 +21,8 @@ function RootStack() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="destination/[id]" />
         <Stack.Screen name="configure/[table]" />
+        <Stack.Screen name="trade/new" />
+        <Stack.Screen name="trade/[id]" />
       </Stack>
     </AppRoot>
   );

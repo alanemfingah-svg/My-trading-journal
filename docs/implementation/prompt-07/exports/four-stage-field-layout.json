@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "prompt-07",
+  "order": [
+    "context",
+    "execution",
+    "risk",
+    "performance"
+  ],
+  "fields": [
+    {
+      "propertyId": "lP{z",
+      "section": "context"
+    },
+    {
+      "propertyId": "tN>j",
+      "section": "context"
+    },
+    {
+      "propertyId": "BTWG",
+      "section": "context"
+    },
+    {
+      "propertyId": "`snr",
+      "section": "context"
+    },
+    {
+      "propertyId": "QzM=",
+      "section": "context"
+    },
+    {
+      "propertyId": "PqI~",
+      "section": "context"
+    },
+    {
+      "propertyId": "@@T~",
+      "section": "context"
+    },
+    {
+      "propertyId": "title",
+      "section": "execution"
+    },
+    {
+      "propertyId": "G;>P",
+      "section": "execution"
+    },
+    {
+      "propertyId": "Dj<V",
+      "section": "execution"
+    },
+    {
+      "propertyId": "paAz",
+      "section": "execution"
+    },
+    {
+      "propertyId": "peir",
+      "section": "execution"
+    },
+    {
+      "propertyId": "Byrj",
+      "section": "execution"
+    },
+    {
+      "propertyId": "n]~]",
+      "section": "execution"
+    },
+    {
+      "propertyId": "Tcs_",
+      "section": "execution"
+    },
+    {
+      "propertyId": "`}wz",
+      "section": "execution"
+    },
+    {
+      "propertyId": "v}La",
+      "section": "execution"
+    },
+    {
+      "propertyId": "UtLc",
+      "section": "execution"
+    },
+    {
+      "propertyId": "jGck",
+      "section": "execution"
+    },
+    {
+      "propertyId": "GnHd",
+      "section": "execution"
+    },
+    {
+      "propertyId": "TV^>",
+      "section": "execution"
+    },
+    {
+      "propertyId": "\\D[_",
+      "section": "execution"
+    },
+    {
+      "propertyId": "ky{}",
+      "section": "risk"
+    },
+    {
+      "propertyId": "XsFQ",
+      "section": "risk"
+    },
+    {
+      "propertyId": "mufL",
+      "section": "risk"
+    },
+    {
+      "propertyId": "PQkl",
+      "section": "risk"
+    },
+    {
+      "propertyId": "jmBO",
+      "section": "risk"
+    },
+    {
+      "propertyId": "x?vM",
+      "section": "performance"
+    },
+    {
+      "propertyId": "b^>n",
+      "section": "performance"
+    },
+    {
+      "propertyId": "}u<f",
+      "section": "performance"
+    },
+    {
+      "propertyId": "MB>A",
+      "section": "performance"
+    },
+    {
+      "propertyId": "[SUI",
+      "section": "performance"
+    },
+    {
+      "propertyId": "f<cg",
+      "section": "performance"
+    },
+    {
+      "propertyId": "E=FZ",
+      "section": "performance"
+    },
+    {
+      "propertyId": "wAqT",
+      "section": "performance"
+    },
+    {
+      "propertyId": "i_~`",
+      "section": "performance"
+    },
+    {
+      "propertyId": "A:BQ",
+      "section": "performance"
+    },
+    {
+      "propertyId": "vb>f",
+      "section": "performance"
+    },
+    {
+      "propertyId": "^g{[",
+      "section": "performance"
+    },
+    {
+      "propertyId": "^{DJ",
+      "section": "performance"
+    },
+    {
+      "propertyId": "{:~j",
+      "section": "performance"
+    },
+    {
+      "propertyId": "Vv_p",
+      "section": "performance"
+    },
+    {
+      "propertyId": "Jvg@",
+      "section": "performance"
+    },
+    {
+      "propertyId": "DUhU",
+      "section": "performance"
+    }
+  ]
+}

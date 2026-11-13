@@ -46,3 +46,17 @@ CREATE TABLE IF NOT EXISTS formula_result_cache (
 CREATE INDEX IF NOT EXISTS ix_formula_cache_property
   ON formula_result_cache (collection_id, property_id);
 `;
+
+export const TRADE_EVIDENCE_MIGRATION_VERSION = "004_trade_evidence";
+
+export const TRADE_EVIDENCE_MIGRATION_SQL = `
+CREATE TABLE IF NOT EXISTS trade_screenshot_link (
+  trade_id TEXT NOT NULL REFERENCES trades (id) ON DELETE RESTRICT,
+  attachment_id TEXT NOT NULL,
+  position INTEGER NOT NULL,
+  PRIMARY KEY (trade_id, attachment_id)
+);
+
+CREATE INDEX IF NOT EXISTS ix_trade_screenshot_link_trade
+  ON trade_screenshot_link (trade_id);
+`;
