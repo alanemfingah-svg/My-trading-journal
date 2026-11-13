@@ -7,6 +7,7 @@ import {
   DisabledActionState,
   EmptyState,
   InformationNotice,
+  InlineNotice,
   PressableRow,
   PrimaryButton,
   ScreenContainer,
@@ -181,6 +182,7 @@ export function TradeScreen(props: { id?: string }) {
   const [classification, setClassification] = useState<string>("Unclassified");
   const [message, setMessage] = useState<string | null>(null);
   const [confirmClose, setConfirmClose] = useState(false);
+  const [backtestRun, setBacktestRun] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     const active = getActiveJournal();
@@ -199,6 +201,8 @@ export function TradeScreen(props: { id?: string }) {
     setDraft(draftFrom(trade));
     setFormulas(trade.formulas);
     setClassification(trade.classification);
+    const link = await active.get<{ run_id: string }>("SELECT run_id FROM backtest_trade_link WHERE trade_id = ?", [props.id]);
+    setBacktestRun(link?.run_id ?? null);
   }, [props.id]);
 
   useEffect(() => {
@@ -286,6 +290,7 @@ export function TradeScreen(props: { id?: string }) {
   return (
     <ScreenContainer edges={["top", "bottom", "left", "right"]}>
       <ScreenHeader title={props.id ? draft.title || "Trade" : "New trade"} subtitle="Context, then Execution, then Risk Management, then Performance Review." />
+      {backtestRun ? <InlineNotice>This trade belongs to backtest run {backtestRun}. A screenshot is optional.</InlineNotice> : null}
       {message ? <InformationNotice>{message}</InformationNotice> : null}
       {journalSections.map((section) => (
         <Surface key={section}>

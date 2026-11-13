@@ -58,7 +58,7 @@ export const screenBlueprints: Record<DestinationId, ScreenBlueprint> = {
     id: "backtesting",
     subtitle: "Backtesting stays its own destination. The source label is Backtesing.",
     emptyTitle: "No backtests recorded",
-    emptyMessage: "Historical tests will live here, separate from live journal trades. No sample test has been generated.",
+    emptyMessage: "A study, a frozen run, and taken or skipped opportunities live here. No sample test is created.",
     sections: [],
   },
   "bias-review": {
