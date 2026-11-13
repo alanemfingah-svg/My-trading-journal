@@ -14,6 +14,10 @@ Le chiffrement authentifié des pièces jointes est implémenté et testé. `~DI
 
 Le catalogue couvre les neuf fournisseurs. TradingView passe par une WebView limitée aux hôtes officiels. Barchart, ForexFactory, Excalidraw et Escape restent des liens externes. Treasury utilise l'API publique Fiscal Data, avec un cache daté. Aucun mot de passe Myfxbook, aucun scraping, aucune donnée de journal envoyée.
 
+## CI
+
+Les deux jobs `verify` du commit `241c9185e5942019cd21511ee68f35ac54b4d683` sont réussis. Le journal du job 132139738841 indique 21 fichiers et 86 tests.
+
 ## Verdict
 
 COMPLET AVEC LIMITES SOURCE CARACTÉRISÉES
