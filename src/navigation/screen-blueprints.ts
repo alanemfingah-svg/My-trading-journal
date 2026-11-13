@@ -147,7 +147,7 @@ export const screenBlueprints: Record<DestinationId, ScreenBlueprint> = {
     id: "resources",
     subtitle: "These names were verified. Links are not opened automatically.",
     emptyTitle: "Reference tools",
-    emptyMessage: "Opening a resource will be a deliberate action in a later version.",
+    emptyMessage: "Choose a provider card. Widgets need a connection. External sites open only when you ask.",
     sections: referenceTools.map((title) => ({ title, message: "Name preserved. No page is loaded from here." })),
   },
   "finance-tracker": {

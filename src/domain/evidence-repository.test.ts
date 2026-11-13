@@ -37,6 +37,8 @@ function png(marker: number): Uint8Array {
   return bytes;
 }
 
+const key = new Uint8Array(32).fill(7);
+
 describe("trade evidence", () => {
   it("stores original bytes, links several images, and keeps the file after unlinking", async () => {
     const connection = openNodeMemoryDatabase();
@@ -45,20 +47,20 @@ describe("trade evidence", () => {
     const trade = await createTrade(connection, { title: "Trade" });
     const other = await createTrade(connection, { title: "Other" });
     const first = png(1);
-    const imported = await importEvidence({ connection, directory: store, tradeId: trade, files: [
+    const imported = await importEvidence({ connection, directory: store, tradeId: trade, key, files: [
       { bytes: first, originalFileName: "chart.png", claimedMimeType: "image/png" },
       { bytes: png(2), originalFileName: "chart.png", claimedMimeType: "image/png" },
       { bytes: Uint8Array.from([1, 2, 3]), originalFileName: "chart.png", claimedMimeType: "image/png" },
     ], stage: "execution" });
     expect(imported.map((item) => item.state)).toEqual(["attached", "attached", "failed"]);
-    const again = await importEvidence({ connection, directory: store, tradeId: other, files: [{ bytes: first, originalFileName: "chart.png", claimedMimeType: "image/png" }] });
+    const again = await importEvidence({ connection, directory: store, tradeId: other, key, files: [{ bytes: first, originalFileName: "chart.png", claimedMimeType: "image/png" }] });
     expect(again[0]?.duplicate).toBe(true);
     const rows = await listEvidence(connection, trade);
     expect(rows).toHaveLength(2);
     expect(rows[0]?.stage).toBe("execution");
     expect(rows[0]?.width).toBe(1);
     expect(new Set(rows.map((row) => row.attachmentId)).size).toBe(2);
-    const original = await readOriginalBytes({ connection, directory: store, attachmentId: rows[0]!.attachmentId });
+    const original = await readOriginalBytes({ connection, directory: store, attachmentId: rows[0]!.attachmentId, key });
     expect(original.ok && original.sha256).toBe(rows[0]?.sha256);
     const before = original.ok ? original.bytes : null;
     const history = annotationHistory(emptyAnnotation(rows[0]!.attachmentId, 1, 1));
@@ -66,7 +68,7 @@ describe("trade evidence", () => {
     expect(history.undo()).toBe(true);
     expect(history.redo()).toBe(true);
     await saveAnnotation(connection, history.current());
-    const after = await readOriginalBytes({ connection, directory: store, attachmentId: rows[0]!.attachmentId });
+    const after = await readOriginalBytes({ connection, directory: store, attachmentId: rows[0]!.attachmentId, key });
     expect(after.ok && before && after.bytes).toEqual(before);
     await unlinkEvidence(connection, trade, rows[0]!.attachmentId);
     expect(await listEvidence(connection, trade)).toHaveLength(1);
@@ -89,7 +91,7 @@ describe("trade evidence", () => {
     const jpeg = new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 0, 1]);
     const webp = new Uint8Array(12);
     webp.set([0x52, 0x49, 0x46, 0x46, 0, 0, 0, 0, 0x57, 0x45, 0x42, 0x50]);
-    const imported = await importEvidence({ connection, directory: store, tradeId: trade, files: [
+    const imported = await importEvidence({ connection, directory: store, tradeId: trade, key, files: [
       { bytes: jpeg, originalFileName: "a.jpg", claimedMimeType: "image/jpeg" },
       { bytes: webp, originalFileName: "b.webp", claimedMimeType: "image/webp" },
     ] });
@@ -104,6 +106,7 @@ describe("trade evidence", () => {
       connection,
       directory: store,
       tradeId: trade,
+      key,
       files: Array.from({ length: 20 }, (_, index) => ({ bytes: png(index + 3), originalFileName: `n${index}.png`, claimedMimeType: "image/png" as const })),
     });
     expect(performance.now() - started).toBeLessThan(10000);

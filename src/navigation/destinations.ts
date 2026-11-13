@@ -198,10 +198,10 @@ export const destinations = [
     group: "secondary",
     location: "menu",
     icon: "resources",
-    implementationStatus: "shell",
+    implementationStatus: "ready",
     verifiedInNotion: true,
     evidence: "notion-ui",
-    summary: "Reference tools, without opening them automatically.",
+    summary: "Official market widgets, public Treasury data, and external research links.",
   },
   {
     id: "finance-tracker",
