@@ -1,9 +1,13 @@
+import { isSealedAttachment, openAttachment, sealAttachment } from "./attachment-cipher";
+
 export type AttachmentFailureCode =
   | "missing-source"
   | "invalid-content"
   | "interrupted-copy"
   | "missing-file"
-  | "hash-mismatch";
+  | "hash-mismatch"
+  | "authentication-failed"
+  | "invalid-key";
 
 export type AttachmentRecord = {
   readonly id: string;
@@ -51,6 +55,7 @@ export async function importAttachment(input: {
   directory: AttachmentDirectory;
   createId: () => string;
   sha256: (bytes: Uint8Array) => Promise<string>;
+  key: Uint8Array;
   now?: () => string;
 }): Promise<AttachmentResult> {
   let bytes: Uint8Array | null;
@@ -93,16 +98,36 @@ export async function importAttachment(input: {
     createdAt: (input.now ?? (() => new Date().toISOString()))(),
   };
 
+  let container: Uint8Array;
   try {
-    await input.directory.write(partialPath, bytes);
+    container = sealAttachment({ plaintext: bytes, key: input.key, attachmentId: id });
+  } catch {
+    return { ok: false, code: "invalid-key", message: "The attachment key is not a 32-byte AES-256 key." };
+  }
+  const containerSha256 = await input.sha256(container);
+
+  try {
+    await input.directory.write(partialPath, container);
     const copied = await input.directory.read(partialPath);
-    if (copied === null || (await input.sha256(copied)) !== sha256) {
-      throw new Error("The copied image did not match the source hash.");
+    const opened = copied === null ? null : openAttachment({ container: copied, key: input.key, attachmentId: id });
+    if (copied === null || opened === null || !opened.ok || (await input.sha256(opened.plaintext)) !== sha256) {
+      throw new Error("The sealed image did not open to the source hash.");
     }
     await input.directory.move(partialPath, relativePath);
-    await input.directory.write(metadataPath, textBytes(JSON.stringify(record)));
-    const stored = await input.directory.read(relativePath);
-    if (stored === null) {
+    await input.directory.write(metadataPath, textBytes(JSON.stringify({
+      ...record,
+      contentSha256: sha256,
+      containerSha256,
+      encryption: "aes-256-gcm",
+      formatVersion: 1,
+    })));
+    const stored = await readAttachmentPlaintext({
+      record,
+      directory: input.directory,
+      key: input.key,
+      sha256: input.sha256,
+    });
+    if (!stored.ok) {
       throw new Error("The stored image disappeared after the copy.");
     }
   } catch {
@@ -133,23 +158,79 @@ async function removeQuietly(
 export async function readStoredAttachment(input: {
   record: AttachmentRecord;
   directory: AttachmentDirectory;
+  key: Uint8Array;
   sha256: (bytes: Uint8Array) => Promise<string>;
 }): Promise<AttachmentResult> {
-  const bytes = await input.directory.read(input.record.relativePath);
-  if (bytes === null) {
+  const opened = await readAttachmentPlaintext(input);
+  if (!opened.ok) {
+    return opened;
+  }
+  return { ok: true, record: input.record };
+}
+
+export async function readAttachmentPlaintext(input: {
+  record: Pick<AttachmentRecord, "id" | "relativePath" | "sha256">;
+  directory: AttachmentDirectory;
+  key: Uint8Array;
+  sha256: (bytes: Uint8Array) => Promise<string>;
+}): Promise<{ ok: true; bytes: Uint8Array } | { ok: false; code: AttachmentFailureCode; message: string }> {
+  const stored = await input.directory.read(input.record.relativePath);
+  if (stored === null) {
+    return { ok: false, code: "missing-file", message: "The stored image is missing." };
+  }
+  const opened = openAttachment({ container: stored, key: input.key, attachmentId: input.record.id });
+  if (!opened.ok) {
     return {
       ok: false,
-      code: "missing-file",
-      message: "The stored image is missing.",
+      code: opened.code === "invalid-key" ? "invalid-key" : "authentication-failed",
+      message: "The stored image could not be authenticated.",
     };
   }
-  const sha256 = await input.sha256(bytes);
-  if (sha256 !== input.record.sha256) {
-    return {
-      ok: false,
-      code: "hash-mismatch",
-      message: "The stored image does not match its recorded hash.",
-    };
+  if ((await input.sha256(opened.plaintext)) !== input.record.sha256) {
+    return { ok: false, code: "hash-mismatch", message: "The stored image does not match its recorded hash." };
+  }
+  return { ok: true, bytes: opened.plaintext };
+}
+
+export async function migratePlaintextAttachment(input: {
+  record: AttachmentRecord;
+  directory: AttachmentDirectory;
+  key: Uint8Array;
+  sha256: (bytes: Uint8Array) => Promise<string>;
+}): Promise<AttachmentResult> {
+  const stored = await input.directory.read(input.record.relativePath);
+  if (stored === null) {
+    return { ok: false, code: "missing-file", message: "The stored image is missing." };
+  }
+  if (isSealedAttachment(stored)) {
+    const opened = await readAttachmentPlaintext(input);
+    return opened.ok ? { ok: true, record: input.record } : opened;
+  }
+  if ((await input.sha256(stored)) !== input.record.sha256) {
+    return { ok: false, code: "hash-mismatch", message: "The plaintext image does not match its recorded hash." };
+  }
+  const partialPath = `${input.record.relativePath}.migrating`;
+  let container: Uint8Array;
+  try {
+    container = sealAttachment({ plaintext: stored, key: input.key, attachmentId: input.record.id });
+  } catch {
+    return { ok: false, code: "invalid-key", message: "The attachment key is not a 32-byte AES-256 key." };
+  }
+  try {
+    await input.directory.write(partialPath, container);
+    const copied = await input.directory.read(partialPath);
+    const opened = copied === null ? null : openAttachment({ container: copied, key: input.key, attachmentId: input.record.id });
+    if (copied === null || opened === null || !opened.ok || (await input.sha256(opened.plaintext)) !== input.record.sha256) {
+      throw new Error("The migrated image did not match the original.");
+    }
+    await input.directory.move(partialPath, input.record.relativePath);
+    const confirmed = await readAttachmentPlaintext(input);
+    if (!confirmed.ok) {
+      throw new Error("The migrated image could not be read.");
+    }
+  } catch {
+    await removeQuietly(input.directory, partialPath);
+    return { ok: false, code: "interrupted-copy", message: "The plaintext image was left unchanged because sealing did not finish." };
   }
   return { ok: true, record: input.record };
 }

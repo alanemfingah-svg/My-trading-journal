@@ -55,6 +55,7 @@ export async function importAndroidImage(input: {
   originalFileName: string | null;
   createId: () => string;
   sha256: (bytes: Uint8Array) => Promise<string>;
+  key: Uint8Array;
 }): Promise<AttachmentResult> {
   const source: AttachmentSource = {
     async read() {
@@ -72,5 +73,6 @@ export async function importAndroidImage(input: {
     directory: createPrivateAttachmentDirectory(),
     createId: input.createId,
     sha256: input.sha256,
+    key: input.key,
   });
 }

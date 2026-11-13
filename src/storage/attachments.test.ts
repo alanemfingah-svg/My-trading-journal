@@ -43,6 +43,7 @@ function memoryDirectory(failMove = false): AttachmentDirectory & {
 }
 
 const png = new Uint8Array([1, 2, 3, 4]);
+const key = new Uint8Array(32).fill(9);
 
 describe("attachments", () => {
   it("copies bytes into a private relative path and keeps them after the source is gone", async () => {
@@ -59,6 +60,7 @@ describe("attachments", () => {
       directory,
       createId: () => "attachment-1",
       sha256,
+      key,
       now: () => "2026-11-12T00:00:00.000Z",
     });
     available = false;
@@ -72,6 +74,7 @@ describe("attachments", () => {
       record: result.record,
       directory,
       sha256,
+      key,
     });
     expect(stored.ok).toBe(true);
   });
@@ -84,6 +87,7 @@ describe("attachments", () => {
       directory: memoryDirectory(),
       createId: () => "missing",
       sha256,
+      key,
     });
     expect(missing).toMatchObject({ ok: false, code: "missing-source" });
 
@@ -94,6 +98,7 @@ describe("attachments", () => {
       directory: memoryDirectory(),
       createId: () => "invalid",
       sha256,
+      key,
     });
     expect(invalid).toMatchObject({ ok: false, code: "invalid-content" });
 
@@ -105,6 +110,7 @@ describe("attachments", () => {
       directory,
       createId: () => "partial",
       sha256,
+      key,
     });
     expect(interrupted).toMatchObject({ ok: false, code: "interrupted-copy" });
     expect(directory.files.size).toBe(0);

@@ -14,6 +14,7 @@ import {
 } from "../../src/design-system/components";
 import { BiasReviewScreen, FinanceTrackerScreen } from "../../src/ui/analytics-panels";
 import { BacktestingHome } from "../../src/ui/backtesting";
+import { MarketIntelligenceScreen } from "../../src/ui/market-intelligence";
 import { ConfigurationEditor } from "../../src/ui/configuration-editor";
 import { ConfigurationIndex } from "../../src/ui/configuration-index";
 import { destinationById } from "../../src/navigation/destinations";
@@ -37,6 +38,7 @@ export default function DestinationScreen() {
   if (destination.id === "system") return <ConfigurationIndex />;
   if (destination.id === "backtesting") return <BacktestingHome />;
   if (destination.id === "finance-tracker") return <FinanceTrackerScreen />;
+  if (destination.id === "resources") return <MarketIntelligenceScreen />;
   if (destination.id === "bias-review") return <BiasReviewScreen />;
   const blueprint = screenBlueprints[destination.id];
   const inactive = destination.id.startsWith("new-");

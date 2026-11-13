@@ -92,7 +92,14 @@ export function mapSourceChart(view: SourceView): ChartSourceSpec {
     return { ...base, reason: "The source value is the %Win Rate formula =mCk. Its Notion percent formatting is not verified, so this chart is not drawn from that formula." };
   }
   if (filters.length > 0) {
-    return { ...base, reason: "The source filters are preserved. They include a relation or status operator without a verified target, so they are not applied and the chart is not drawn as a different population." };
+    const detail = filters.map((entry) => {
+      const filter = entry as { filter?: { filter?: { operator?: string; value?: { type?: string } }; property?: string } };
+      const operator = filter.filter?.filter?.operator ?? "unknown-operator";
+      const property = filter.filter?.property ?? "unknown-property";
+      const valueType = filter.filter?.filter?.value?.type ?? "no-value";
+      return `${property} ${operator} (${valueType})`;
+    }).join("; ");
+    return { ...base, reason: `${view.name ?? view.id} keeps its source filters and does not apply them. No verified target page id is present: ${detail}.` };
   }
   if (view.database !== "Trades") {
     return { ...base, reason: "This chart is not on the Trades collection. No rows were invented for its database." };

@@ -9,6 +9,7 @@ import { BodyText, SupportingText } from "../design-system/text";
 import { annotationHistory, annotationTools, createMark, emptyAnnotation, zoomScale, type AnnotationTool } from "../domain/annotation";
 import { evidenceStages, importEvidence, listEvidence, readAnnotation, readOriginalBytes, saveAnnotation, unlinkEvidence, updateEvidence, type EvidenceItem, type EvidenceStage } from "../domain/evidence-repository";
 import { pickTradeScreenshots } from "../storage/android-picker";
+import { loadAttachmentKey } from "../storage/attachment-key";
 import { createPrivateAttachmentDirectory } from "../storage/expo-attachments";
 
 function dataUri(mimeType: string, bytes: Uint8Array): string | null {
@@ -68,7 +69,8 @@ export function EvidenceStrip(props: { tradeId: string; stage: EvidenceStage | n
         }
         files.push({ bytes, originalFileName: image.fileName, claimedMimeType: image.mimeType });
       }
-      const results = await importEvidence({ connection, directory: createPrivateAttachmentDirectory(), tradeId: props.tradeId, files, stage: props.stage });
+      const key = await loadAttachmentKey();
+      const results = await importEvidence({ connection, directory: createPrivateAttachmentDirectory(), tradeId: props.tradeId, files, key, stage: props.stage });
       const attached = results.filter((item) => item.state === "attached").length;
       const failed = results.filter((item) => item.state === "failed").length;
       setMessage(`${attached} attached. ${failed} failed.`);
@@ -83,7 +85,8 @@ export function EvidenceStrip(props: { tradeId: string; stage: EvidenceStage | n
   async function open(item: EvidenceItem) {
     const connection = getActiveJournal();
     if (!connection) return;
-    const original = await readOriginalBytes({ connection, directory: createPrivateAttachmentDirectory(), attachmentId: item.attachmentId });
+    const key = await loadAttachmentKey();
+    const original = await readOriginalBytes({ connection, directory: createPrivateAttachmentDirectory(), attachmentId: item.attachmentId, key });
     if (!original.ok) {
       setMessage(original.message);
       setUri(null);

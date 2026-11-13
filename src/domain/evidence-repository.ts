@@ -2,7 +2,7 @@ import { sha256 } from "@noble/hashes/sha2.js";
 import { bytesToHex } from "@noble/hashes/utils.js";
 
 import type { SqlConnection } from "../database/types";
-import { importAttachment, type AttachmentDirectory } from "../storage/attachments";
+import { importAttachment, readAttachmentPlaintext, type AttachmentDirectory } from "../storage/attachments";
 import { MAX_IMAGE_BYTES, MAX_IMAGES_PER_IMPORT, imageKind, imageSize, mimeForKind } from "../storage/image-signature";
 import { ANNOTATION_FORMAT, parseAnnotation, type AnnotationDocument } from "./annotation";
 import { publishJournalChange } from "./analytics-contract";
@@ -65,6 +65,7 @@ export async function importEvidence(input: {
   directory: AttachmentDirectory;
   tradeId: string;
   files: readonly ImportFile[];
+  key: Uint8Array;
   stage?: EvidenceStage | null;
   cancelled?: () => boolean;
   now?: () => string;
@@ -100,14 +101,20 @@ export async function importEvidence(input: {
         directory: input.directory,
         createId: () => crypto.randomUUID(),
         sha256: hashBytes,
+        key: input.key,
         now: input.now,
       });
       if (!imported.ok) {
         results.push({ fileName: file.originalFileName, state: "failed", attachmentId: null, message: imported.message, duplicate: false });
         continue;
       }
-      const verified = await input.directory.read(imported.record.relativePath);
-      if (verified === null || (await hashBytes(verified)) !== imported.record.sha256) {
+      const verified = await readAttachmentPlaintext({
+        record: imported.record,
+        directory: input.directory,
+        key: input.key,
+        sha256: hashBytes,
+      });
+      if (!verified.ok) {
         await input.directory.remove(imported.record.relativePath);
         results.push({ fileName: file.originalFileName, state: "failed", attachmentId: null, message: "The stored bytes do not match the hash.", duplicate: false });
         continue;
@@ -263,14 +270,17 @@ export async function readAnnotation(connection: SqlConnection, attachmentId: st
   return row ? parseAnnotation(row.document_json, attachmentId) : null;
 }
 
-export async function readOriginalBytes(input: { connection: SqlConnection; directory: AttachmentDirectory; attachmentId: string }): Promise<{ ok: true; bytes: Uint8Array; sha256: string } | { ok: false; message: string }> {
-  const row = await input.connection.get<{ relative_path: string; sha256: string }>("SELECT relative_path, sha256 FROM attachment WHERE id = ?", [input.attachmentId]);
+export async function readOriginalBytes(input: { connection: SqlConnection; directory: AttachmentDirectory; attachmentId: string; key: Uint8Array }): Promise<{ ok: true; bytes: Uint8Array; sha256: string } | { ok: false; message: string }> {
+  const row = await input.connection.get<{ id: string; relative_path: string; sha256: string }>("SELECT id, relative_path, sha256 FROM attachment WHERE id = ?", [input.attachmentId]);
   if (!row) return { ok: false, message: "This attachment is not recorded." };
-  const bytes = await input.directory.read(row.relative_path);
-  if (bytes === null) return { ok: false, message: "The image file is missing. The trade is unchanged." };
-  const digest = await hashBytes(bytes);
-  if (digest !== row.sha256) return { ok: false, message: "The image file does not match its recorded hash. The trade is unchanged." };
-  return { ok: true, bytes, sha256: digest };
+  const opened = await readAttachmentPlaintext({
+    record: { id: row.id, relativePath: row.relative_path, sha256: row.sha256 },
+    directory: input.directory,
+    key: input.key,
+    sha256: hashBytes,
+  });
+  if (!opened.ok) return { ok: false, message: opened.code === "missing-file" ? "The image file is missing. The trade is unchanged." : "The image file does not match its recorded hash. The trade is unchanged." };
+  return { ok: true, bytes: opened.bytes, sha256: row.sha256 };
 }
 
 export async function evidenceBackupEntries(connection: SqlConnection) {
