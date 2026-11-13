@@ -1,0 +1,688 @@
+{
+  "automationCount": 16,
+  "actionCount": 24,
+  "databaseButtons": [
+    {
+      "database": "Accounts",
+      "property": "Save Yearly Report",
+      "automationId": "0ed32844-b64c-83f6-b5de-195d474eba3d"
+    },
+    {
+      "database": "Accounts",
+      "property": "Save Monthly Report",
+      "automationId": "7e332844-b64c-82f9-bc68-198b8f329a41"
+    },
+    {
+      "database": "Accounts",
+      "property": "Save Today Report",
+      "automationId": "6bb32844-b64c-8266-a846-99f81f2b55ed"
+    },
+    {
+      "database": "Accounts",
+      "property": "Withdrawal",
+      "automationId": "7d132844-b64c-82c4-922e-193c76121789"
+    },
+    {
+      "database": "Accounts",
+      "property": "Deposit",
+      "automationId": "b2732844-b64c-8275-a3e4-99676844461a"
+    },
+    {
+      "database": "Daily Reports",
+      "property": "Daily Reports",
+      "automationId": "b4d32844-b64c-8268-bfb7-19af278a478e"
+    },
+    {
+      "database": "Monthly Reports",
+      "property": "Monthly Reports",
+      "automationId": "81232844-b64c-83c5-95da-1954b8dfc698"
+    },
+    {
+      "database": "Yearly Reports",
+      "property": "Yearly Reports",
+      "automationId": "73932844-b64c-83de-a677-197ff28f2a94"
+    },
+    {
+      "database": "Habits",
+      "property": "Done",
+      "automationId": "d5b32844-b64c-82ad-a9a5-998d76477ea8"
+    },
+    {
+      "database": "Habits",
+      "property": "!Done",
+      "automationId": "fe332844-b64c-8392-bf61-994d81e633d2"
+    }
+  ],
+  "pageButtons": [
+    {
+      "blockId": "25432844-b64c-8203-b78d-013357578388",
+      "automationId": "be332844-b64c-8299-9a4b-19392f1ad494"
+    },
+    {
+      "blockId": "c8432844-b64c-836c-a2cf-017116440eaa",
+      "automationId": "91c32844-b64c-8212-b066-998f88bca1c5"
+    },
+    {
+      "blockId": "10332844-b64c-83e7-b46f-01340bbad5ff",
+      "automationId": "64532844-b64c-83b4-9e7d-19b6f2ad74e0"
+    },
+    {
+      "blockId": "0cc32844-b64c-8386-a6de-819dd358736b",
+      "automationId": "59e32844-b64c-82c5-9749-9958e3f85c6a"
+    },
+    {
+      "blockId": "69032844-b64c-839a-b3b3-01246cdedbed",
+      "automationId": "7ea32844-b64c-82e8-b4ba-1972fd5246a2"
+    },
+    {
+      "blockId": "adc32844-b64c-830b-8d29-01fba9914acc",
+      "automationId": "acf32844-b64c-83d8-9f13-19ed4bc9c9f5"
+    }
+  ],
+  "automations": [
+    {
+      "id": "be332844-b64c-8299-9a4b-19392f1ad494",
+      "name": "Accounts",
+      "parentId": "25432844-b64c-8203-b78d-013357578388",
+      "parentName": "25432844-b64c-8203-b78d-013357578388",
+      "buttonProperty": null,
+      "trigger": {
+        "id": "1d709fc5-530c-4cca-9190-aa6d88e53bc6",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "38a32844-b64c-825b-aaa2-1a448e6d87a0",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Open the existing target page. Do not create a record."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "91c32844-b64c-8212-b066-998f88bca1c5",
+      "name": "Models",
+      "parentId": "c8432844-b64c-836c-a2cf-017116440eaa",
+      "parentName": "c8432844-b64c-836c-a2cf-017116440eaa",
+      "buttonProperty": null,
+      "trigger": {
+        "id": "1dc29bf1-c28d-47e5-ab45-818d6e1dabb9",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "32a32844-b64c-8248-9d43-9ade07e6b043",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Open the existing target page. Do not create a record."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "64532844-b64c-83b4-9e7d-19b6f2ad74e0",
+      "name": "New Trade",
+      "parentId": "10332844-b64c-83e7-b46f-01340bbad5ff",
+      "parentName": "10332844-b64c-83e7-b46f-01340bbad5ff",
+      "buttonProperty": null,
+      "trigger": {
+        "id": "6bee167c-f36d-45ad-8061-0674b54aa343",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "65032844-b64c-827a-afd5-1a87f781a737",
+          "type": "create_page",
+          "target": "Trades",
+          "expressions": []
+        },
+        {
+          "order": 2,
+          "id": "aae32844-b64c-8224-bb15-1ae998eeabdf",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Create one record, then open it. Title default comes from the action, not from a guessed template."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "59e32844-b64c-82c5-9749-9958e3f85c6a",
+      "name": "New Task",
+      "parentId": "0cc32844-b64c-8386-a6de-819dd358736b",
+      "parentName": "0cc32844-b64c-8386-a6de-819dd358736b",
+      "buttonProperty": null,
+      "trigger": {
+        "id": "88813ba3-7764-43ae-ac56-f6585f04610a",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "c9032844-b64c-837a-b2b1-9aef63445cf8",
+          "type": "create_page",
+          "target": "Tasks DataBase",
+          "expressions": []
+        },
+        {
+          "order": 2,
+          "id": "bb732844-b64c-8257-b647-9a82407f5817",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Create one record, then open it. Title default comes from the action, not from a guessed template."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "7ea32844-b64c-82e8-b4ba-1972fd5246a2",
+      "name": "New Goal",
+      "parentId": "69032844-b64c-839a-b3b3-01246cdedbed",
+      "parentName": "69032844-b64c-839a-b3b3-01246cdedbed",
+      "buttonProperty": null,
+      "trigger": {
+        "id": "4b189100-b156-43c9-8186-c48c9f65389c",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "9a132844-b64c-823e-8e86-9abbe07e488c",
+          "type": "create_page",
+          "target": "Goals Tracker",
+          "expressions": []
+        },
+        {
+          "order": 2,
+          "id": "40d32844-b64c-8392-a6e2-9a63e3b735a6",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Create one record, then open it. Title default comes from the action, not from a guessed template."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "acf32844-b64c-83d8-9f13-19ed4bc9c9f5",
+      "name": "New Note",
+      "parentId": "adc32844-b64c-830b-8d29-01fba9914acc",
+      "parentName": "adc32844-b64c-830b-8d29-01fba9914acc",
+      "buttonProperty": null,
+      "trigger": {
+        "id": "322d558a-e2c3-45b6-a693-2ccfd5e2acdb",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "a1032844-b64c-83d0-95c0-9a0277f03248",
+          "type": "create_page",
+          "target": "Notes",
+          "expressions": []
+        },
+        {
+          "order": 2,
+          "id": "89f32844-b64c-82ea-9a02-1a7cc4275b49",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Create one record, then open it. Title default comes from the action, not from a guessed template."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "0ed32844-b64c-83f6-b5de-195d474eba3d",
+      "name": "Save Report",
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "buttonProperty": "Accounts / Save Yearly Report",
+      "trigger": {
+        "id": "337d4be3-1562-4b23-a5ed-c3458b51baca",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "44d32844-b64c-828d-b84a-9a8243dd6ccb",
+          "type": "create_page",
+          "target": "Yearly Reports",
+          "expressions": [
+            "ifs(\n\tbutton page.Yearly Reports.filter(\n\tcurrent.Report Created Time.formatDate(\"YYYY\") == \n\t\ttoday().formatDate(\"YYYY\")).length() == 0, [button page])"
+          ]
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Create the report only when the source period filter finds no existing report for this account. An empty formula result must not insert a blank report."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "7e332844-b64c-82f9-bc68-198b8f329a41",
+      "name": "Save Report",
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "buttonProperty": "Accounts / Save Monthly Report",
+      "trigger": {
+        "id": "a38bbc83-7c86-4180-8d94-517660c243b0",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "d9f32844-b64c-8232-b448-9a025a739126",
+          "type": "create_page",
+          "target": "Monthly Reports",
+          "expressions": [
+            "ifs(\n\tbutton page.Monthly Report.filter(\n\tcurrent.Report Created Time.formatDate(\"YYYY-MM\") == \n\t\ttoday().formatDate(\"YYYY-MM\")).length() == 0, [button page])"
+          ]
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Create the report only when the source period filter finds no existing report for this account. An empty formula result must not insert a blank report."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "6bb32844-b64c-8266-a846-99f81f2b55ed",
+      "name": "Save Report",
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "buttonProperty": "Accounts / Save Today Report",
+      "trigger": {
+        "id": "a38bbc83-7c86-4180-8d94-517660c243b0",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "94e32844-b64c-82ea-b628-1a57f6cc76b6",
+          "type": "create_page",
+          "target": "Daily Reports",
+          "expressions": [
+            "ifs(\n\tbutton page.Daily Report.filter(\n\tcurrent.Report Date.formatDate(\"MMMM D, Y\") == \n\t\ttoday().formatDate(\"MMMM D, Y\")).length() == 0, [button page])"
+          ]
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Create the report only when the source period filter finds no existing report for this account. An empty formula result must not insert a blank report."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "7d132844-b64c-82c4-922e-193c76121789",
+      "name": null,
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "buttonProperty": "Accounts / Withdrawal",
+      "trigger": {
+        "id": "7858d158-3776-4531-a290-3db0f040aa6d",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "1f532844-b64c-833d-97c9-1a34e5bf4127",
+          "type": "modal_confirmation",
+          "target": null,
+          "expressions": [
+            "if(\n\tbutton page.Withdrawal Amount > button page.!Current Balance,\n\t\"⚠️ withdrawal Amount \" + \"< \" + button page.Withdrawal Amount.formatNumber(\"usd\") + \" >\" + \" greater than Account Balance \\n Click 'Cancel'\",\n\tif(\n\tbutton page.Withdrawal Amount.empty() or button page.Withdrawal Amount <= 0,\n\t\"⚠️ Invalid withdrawal amount. Please enter a value greater than $0. \\n Click 'Cancel'\",\n\t\"Do you want withdraw < \" + button page.Withdrawal Amount + \" > \\n from < \" + button page.account + \" >\"\n)\n)"
+          ]
+        },
+        {
+          "order": 2,
+          "id": "d5532844-b64c-8372-8b80-1a1f27341c4b",
+          "type": "create_page",
+          "target": "Transactions / Database",
+          "expressions": [
+            "if(\n\tbutton page.Withdrawal Amount > button page.!Current Balance or \n\tbutton page.Withdrawal Amount <= 0,\n\t\"\".toNumber(),\n\tbutton page.Withdrawal Amount * -1\n)",
+            "now()"
+          ]
+        },
+        {
+          "order": 3,
+          "id": "08632844-b64c-8256-8607-1ae9b3881711",
+          "type": "update_pages",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": true,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Confirm. Reject an empty, non-positive, or over-balance amount before insert. The source create formula writes the amount as a negative number and uses now(). Then clear the input. Do not leave a withdrawal row if the write fails."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "b2732844-b64c-8275-a3e4-99676844461a",
+      "name": null,
+      "parentId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentName": "Accounts",
+      "buttonProperty": "Accounts / Deposit",
+      "trigger": {
+        "id": "7858d158-3776-4531-a290-3db0f040aa6d",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "e3d32844-b64c-8257-9a37-1acda03f64f3",
+          "type": "modal_confirmation",
+          "target": null,
+          "expressions": [
+            "if(\n\tbutton page.Deposit Amount.empty() or button page.Deposit Amount <= 0,\n\t\"⚠️ Invalid Deposit amount. Please enter a value greater than $0. \\n Click 'Cancel'\",\n\t\"Do you want Deposit < \" + button page.Deposit Amount.formatNumber(\"usd\") + \" > \\n to < \" + button page.account + \" >\"\n)"
+          ]
+        },
+        {
+          "order": 2,
+          "id": "11432844-b64c-8365-ad31-9a5fc87ef2ff",
+          "type": "create_page",
+          "target": "Transactions / Database",
+          "expressions": [
+            "if(\n\tbutton page.Deposit Amount <= 0,\n\t\"\".toNumber(),\n\tbutton page.Deposit Amount\n)",
+            "now()"
+          ]
+        },
+        {
+          "order": 3,
+          "id": "b5532844-b64c-82ba-beb2-1ae1e314ac28",
+          "type": "update_pages",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": true,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Confirm. Reject an empty or non-positive amount before insert. Insert one positive transaction dated now, linked to the account, then clear the amount input. Do not update a balance column independently of the transaction; balance formulas read the transactions."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "b4d32844-b64c-8268-bfb7-19af278a478e",
+      "name": null,
+      "parentId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "parentName": "Daily Reports",
+      "buttonProperty": "Daily Reports / Daily Reports",
+      "trigger": {
+        "id": "6043924f-c760-463b-98cc-3b3dadc5bc5c",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "7d732844-b64c-82e5-b8cf-9a5dd0c5a5eb",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Open the existing target page. Do not create a record."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "81232844-b64c-83c5-95da-1954b8dfc698",
+      "name": null,
+      "parentId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "parentName": "Monthly Reports",
+      "buttonProperty": "Monthly Reports / Monthly Reports",
+      "trigger": {
+        "id": "06c01ed5-c310-4fac-b002-a785319459aa",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "1f632844-b64c-83a0-8d32-9a86f1b64ab6",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Open the existing target page. Do not create a record."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "73932844-b64c-83de-a677-197ff28f2a94",
+      "name": null,
+      "parentId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "parentName": "Yearly Reports",
+      "buttonProperty": "Yearly Reports / Yearly Reports",
+      "trigger": {
+        "id": "6723ca95-3b88-448c-9947-183a1dc4d5d6",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "ae232844-b64c-829f-8ccb-9a1f6239a928",
+          "type": "open_page",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Open the existing target page. Do not create a record."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "d5b32844-b64c-82ad-a9a5-998d76477ea8",
+      "name": "✅",
+      "parentId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentName": "Habits",
+      "buttonProperty": "Habits / Done",
+      "trigger": {
+        "id": "a296b89b-6092-4166-8474-53f40bb4ba1f",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "56732844-b64c-837e-ad6f-9ac1c992f07e",
+          "type": "create_page",
+          "target": "Habits Records",
+          "expressions": [
+            "now()",
+            "button page.Name"
+          ]
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Create one Habits Records row with the current time, the habit relation, and the habit name. Do not toggle a boolean on the habit as a substitute."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    },
+    {
+      "id": "fe332844-b64c-8392-bf61-994d81e633d2",
+      "name": "❌",
+      "parentId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentName": "Habits",
+      "buttonProperty": "Habits / !Done",
+      "trigger": {
+        "id": "ac57c1fa-6829-43d7-81b8-9a95aeff7e65",
+        "type": "button"
+      },
+      "status": "active",
+      "actions": [
+        {
+          "order": 1,
+          "id": "e0032844-b64c-82ad-87e0-9a1a3d5c5fa3",
+          "type": "update_pages",
+          "target": null,
+          "expressions": []
+        }
+      ],
+      "android": {
+        "validation": "Validate every input the source formula tests before writing.",
+        "confirmation": false,
+        "transaction": "One database transaction around every write in the action list.",
+        "idempotency": "A repeated tap must not create a second record when the source condition says the period or habit record already exists.",
+        "failure": "Roll back the transaction. Show the source message when one exists. Do not leave a transaction row without its account link.",
+        "retry": "Safe to retry only after rollback. Do not retry a committed create.",
+        "behavior": "Remove this habit from today's habit-record relation. Do not delete the habit definition."
+      },
+      "evidence": "[AUDIT EXPORT]",
+      "executed": false,
+      "verificationDate": "2026-11-13"
+    }
+  ],
+  "verificationDate": "2026-11-13"
+}

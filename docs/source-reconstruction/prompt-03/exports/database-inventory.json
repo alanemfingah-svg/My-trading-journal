@@ -1,0 +1,2576 @@
+{
+  "collectionCount": 75,
+  "verificationDate": "2026-11-13",
+  "collections": [
+    {
+      "name": "Advance Report",
+      "collectionId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 10,
+      "formulaCount": 8,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "c8d32844-b64c-8301-89f7-01d79ecf74ad"
+      ],
+      "proposedSqliteTable": "advance_report",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Transactions / Database",
+      "collectionId": "55232844-b64c-824c-89af-8736180e520f",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 6,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "0d432844-b64c-8383-a8d9-01efa691a858"
+      ],
+      "proposedSqliteTable": "trading_transactions",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Accounts",
+      "collectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "trading_accounts"
+      ],
+      "propertyCount": 52,
+      "formulaCount": 36,
+      "relationCount": 6,
+      "rollupCount": 0,
+      "buttonCount": 5,
+      "templatePageIds": [
+        "6ff32844-b64c-82ff-8623-81b01b4aa5bd"
+      ],
+      "proposedSqliteTable": "trading_accounts",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 7,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Symbols",
+      "collectionId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 30,
+      "formulaCount": 13,
+      "relationCount": 16,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "8c432844-b64c-8345-a18f-01fcb8568580"
+      ],
+      "proposedSqliteTable": "symbols",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Time Frames",
+      "collectionId": "43732844-b64c-8397-af0b-0788c4106852",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "b2f32844-b64c-83f7-8baf-8198cf229d03"
+      ],
+      "proposedSqliteTable": "time_frames",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Models",
+      "collectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 36,
+      "formulaCount": 16,
+      "relationCount": 16,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "99832844-b64c-83da-9a4b-01b7cfce721f"
+      ],
+      "proposedSqliteTable": "models",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 4,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Confluences",
+      "collectionId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "98832844-b64c-8347-ad03-0103bd0cd296"
+      ],
+      "proposedSqliteTable": "confluences",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Entry Signal",
+      "collectionId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "75632844-b64c-831c-a935-01c67c751fe3"
+      ],
+      "proposedSqliteTable": "entry_signal",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Trading Order Types",
+      "collectionId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "41632844-b64c-8261-9366-81b7b05844e1"
+      ],
+      "proposedSqliteTable": "trading_order_types",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Types of Trades",
+      "collectionId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 19,
+      "formulaCount": 14,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "d6732844-b64c-82f1-9f3c-01b1e2f37177"
+      ],
+      "proposedSqliteTable": "types_of_trades",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Bias Review",
+      "collectionId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "decision_quality"
+      ],
+      "propertyCount": 9,
+      "formulaCount": 0,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "cce32844-b64c-8244-9c3e-0170afa2d6cb"
+      ],
+      "proposedSqliteTable": "bias_review",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Bias STATS / Year",
+      "collectionId": "07232844-b64c-8308-8ecf-875710804087",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 7,
+      "formulaCount": 5,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "f8a32844-b64c-837a-b332-0131603ed0b2"
+      ],
+      "proposedSqliteTable": "bias_stats_year",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Bias STATS / Current Year",
+      "collectionId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 8,
+      "formulaCount": 6,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "d1132844-b64c-8291-9d30-019e497d64cb"
+      ],
+      "proposedSqliteTable": "bias_stats_current_year",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Bias STATS / Month",
+      "collectionId": "40e32844-b64c-8317-b13c-87d16117b5a1",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 7,
+      "formulaCount": 5,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "8ed32844-b64c-8254-b42d-81861a4f5b5e"
+      ],
+      "proposedSqliteTable": "bias_stats_month",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Bias STATS / Current Month",
+      "collectionId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 8,
+      "formulaCount": 6,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "27932844-b64c-824c-9d74-016a1a0f7016"
+      ],
+      "proposedSqliteTable": "bias_stats_current_month",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Bias STATS / Week Days",
+      "collectionId": "ba832844-b64c-8246-bf27-87f0446a4767",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 7,
+      "formulaCount": 5,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "77c32844-b64c-831c-be66-019ed62a69cb"
+      ],
+      "proposedSqliteTable": "bias_stats_week_days",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Bias STATS / Current Week",
+      "collectionId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 8,
+      "formulaCount": 6,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "5b532844-b64c-83a8-8c24-817f41a217ec"
+      ],
+      "proposedSqliteTable": "bias_stats_current_week",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Market Sessions",
+      "collectionId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "e1032844-b64c-8268-8b9a-016fcc5e60dd"
+      ],
+      "proposedSqliteTable": "market_sessions",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "After-Action Report",
+      "collectionId": "cfa32844-b64c-837e-9c49-0772b00dadd7",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "decision_quality"
+      ],
+      "propertyCount": 4,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "8a032844-b64c-8201-b48c-810ec8f90582"
+      ],
+      "proposedSqliteTable": "after_action_report",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Lesson Learned",
+      "collectionId": "2f232844-b64c-82ba-b3e9-87be0f1b76ae",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "decision_quality"
+      ],
+      "propertyCount": 4,
+      "formulaCount": 1,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "b6f32844-b64c-8307-923e-01c49e717bd3"
+      ],
+      "proposedSqliteTable": "lesson_learned",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Key Levels",
+      "collectionId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "f0232844-b64c-8268-9eec-81585b5caa1e"
+      ],
+      "proposedSqliteTable": "key_levels",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Trade Timeline",
+      "collectionId": "f0632844-b64c-8217-93e9-87560ec35b1d",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 8,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "a2232844-b64c-82b9-b3eb-01218af25712"
+      ],
+      "proposedSqliteTable": "trade_timeline",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Setup Grade",
+      "collectionId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "49832844-b64c-8271-9ed5-810047c3ddb2"
+      ],
+      "proposedSqliteTable": "setup_grade",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Market Conditions",
+      "collectionId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "24332844-b64c-83c2-889c-81ddd3ba8a33"
+      ],
+      "proposedSqliteTable": "market_conditions",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "SL Management",
+      "collectionId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "bf132844-b64c-8222-a726-0164bb26eb05"
+      ],
+      "proposedSqliteTable": "sl_management",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "TP Management",
+      "collectionId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 13,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "10c32844-b64c-8215-9952-8184c0e4119f"
+      ],
+      "proposedSqliteTable": "tp_management",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Trading / Research",
+      "collectionId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 12,
+      "formulaCount": 2,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "39b32844-b64c-8327-acea-814e91a11bd0"
+      ],
+      "proposedSqliteTable": "trading_research",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 6,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 1
+      }
+    },
+    {
+      "name": "Trade Mistakes",
+      "collectionId": "74332844-b64c-8210-92fe-077091aa536a",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup",
+        "decision_quality"
+      ],
+      "propertyCount": 16,
+      "formulaCount": 7,
+      "relationCount": 6,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "fdf32844-b64c-831e-b1f1-01c76bfd91c9"
+      ],
+      "proposedSqliteTable": "trade_mistakes",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "News Impact",
+      "collectionId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 19,
+      "formulaCount": 14,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "9c432844-b64c-8379-8682-817d94735dbb"
+      ],
+      "proposedSqliteTable": "news_impact",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Entry Performance",
+      "collectionId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 34,
+      "formulaCount": 14,
+      "relationCount": 16,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "eb832844-b64c-828f-9402-81c6bf7b99e8"
+      ],
+      "proposedSqliteTable": "entry_performance",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Markets",
+      "collectionId": "00532844-b64c-83a4-99f4-078bcee4616e",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 7,
+      "formulaCount": 3,
+      "relationCount": 3,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "caa32844-b64c-83e0-879f-814ff0e1dc74"
+      ],
+      "proposedSqliteTable": "markets",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Pre-Trade Checklist",
+      "collectionId": "ef332844-b64c-8317-bb9f-87e8cea56f3b",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "1e032844-b64c-820b-bf4b-01822b93484b"
+      ],
+      "proposedSqliteTable": "pre_trade_checklist",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Entry Rules",
+      "collectionId": "afb32844-b64c-8389-aab5-07e641148104",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "83432844-b64c-8254-9e95-01364c782bbf"
+      ],
+      "proposedSqliteTable": "entry_rules",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Exit Rules",
+      "collectionId": "8e332844-b64c-823b-a029-07307a805230",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "02632844-b64c-8394-ac45-012a1bfc7025"
+      ],
+      "proposedSqliteTable": "exit_rules",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "System Setting",
+      "collectionId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "configuration"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 0,
+      "relationCount": 0,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [],
+      "proposedSqliteTable": "system_setting",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": false,
+        "templateBodyEmpty": null,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Bias",
+      "collectionId": "20532844-b64c-830a-a965-078d9564e365",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 2,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [],
+      "proposedSqliteTable": "bias",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": false,
+        "templateBodyEmpty": null,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "systemDatabaseMember": false,
+      "separateCollection": true,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 44,
+      "formulaCount": 8,
+      "relationCount": 23,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "7ad32844-b64c-83b1-b088-01f45c33c9c5"
+      ],
+      "proposedSqliteTable": "trades",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 68,
+        "chartCount": 61,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Daily Reports",
+      "collectionId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "reporting"
+      ],
+      "propertyCount": 14,
+      "formulaCount": 7,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 1,
+      "templatePageIds": [
+        "93132844-b64c-8360-8d07-01d1c3ea8881"
+      ],
+      "proposedSqliteTable": "daily_reports",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 5,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Weekly Report",
+      "collectionId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "reporting"
+      ],
+      "propertyCount": 13,
+      "formulaCount": 8,
+      "relationCount": 3,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "93332844-b64c-83e9-82d6-81c8de75200a"
+      ],
+      "proposedSqliteTable": "weekly_report",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Monthly Reports",
+      "collectionId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "reporting"
+      ],
+      "propertyCount": 15,
+      "formulaCount": 8,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 1,
+      "templatePageIds": [
+        "40132844-b64c-82c5-a2cf-815e30ca7b6b"
+      ],
+      "proposedSqliteTable": "monthly_reports",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 5,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Yearly Reports",
+      "collectionId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "reporting"
+      ],
+      "propertyCount": 17,
+      "formulaCount": 10,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 1,
+      "templatePageIds": [
+        "d5c32844-b64c-830a-9631-019bca3fdebd"
+      ],
+      "proposedSqliteTable": "yearly_reports",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 5,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "LeaderBoard",
+      "collectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 11,
+      "formulaCount": 7,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "b3832844-b64c-836c-b0d2-81627cb3508c"
+      ],
+      "proposedSqliteTable": "leaderboard",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 7,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Psychology Tracker",
+      "collectionId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "decision_quality"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 7,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "a0932844-b64c-8366-9a8b-013c6788e5bc"
+      ],
+      "proposedSqliteTable": "psychology_tracker",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Date Year Report",
+      "collectionId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 8,
+      "formulaCount": 4,
+      "relationCount": 3,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "da532844-b64c-8251-ad1f-815a820cc328"
+      ],
+      "proposedSqliteTable": "date_year_report",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Date Month Report",
+      "collectionId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 8,
+      "formulaCount": 4,
+      "relationCount": 3,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "bdd32844-b64c-8320-96aa-81d4bce0c5ce"
+      ],
+      "proposedSqliteTable": "date_month_report",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Date Day Report",
+      "collectionId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 14,
+      "formulaCount": 10,
+      "relationCount": 3,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "06232844-b64c-8231-964f-01b28d31c3c4"
+      ],
+      "proposedSqliteTable": "date_day_report",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Date Hour Report",
+      "collectionId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 15,
+      "formulaCount": 11,
+      "relationCount": 3,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [],
+      "proposedSqliteTable": "date_hour_report",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": false,
+        "templateBodyEmpty": null,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Books",
+      "collectionId": "63b32844-b64c-826a-b184-87803975f863",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup",
+        "personal_library_container"
+      ],
+      "propertyCount": 18,
+      "formulaCount": 4,
+      "relationCount": 4,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "0fb32844-b64c-83c4-a6aa-819e75222c2f"
+      ],
+      "proposedSqliteTable": "books",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 5,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Books Categories",
+      "collectionId": "ab432844-b64c-8307-924a-873ae1e577bb",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 1,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "15b32844-b64c-8293-9139-81a2d3deac0c"
+      ],
+      "proposedSqliteTable": "books_categories",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Book Authors",
+      "collectionId": "30632844-b64c-820b-ab48-07272fe4c474",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 4,
+      "formulaCount": 1,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "cbb32844-b64c-821a-8a49-811e522e5a61"
+      ],
+      "proposedSqliteTable": "book_authors",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Books Quotes",
+      "collectionId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 4,
+      "formulaCount": 1,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "2cb32844-b64c-83a0-9aca-810940d5f461"
+      ],
+      "proposedSqliteTable": "books_quotes",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 6,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Books Stats",
+      "collectionId": "5de32844-b64c-8322-896c-872977ee245f",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "derived_or_formula_driven",
+        "reporting"
+      ],
+      "propertyCount": 4,
+      "formulaCount": 1,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "f4032844-b64c-8201-a71e-813c450549ff"
+      ],
+      "proposedSqliteTable": "books_stats",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Resources Categories",
+      "collectionId": "d0232844-b64c-8375-8a55-87cb6d496503",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 1,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "b4a32844-b64c-82fc-980c-01f0f035789c"
+      ],
+      "proposedSqliteTable": "resources_categories",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Resources Type",
+      "collectionId": "81732844-b64c-83d7-a883-875cfbd8934a",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 1,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "0f932844-b64c-824a-94c1-81bd6073e36c"
+      ],
+      "proposedSqliteTable": "resources_type",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Resources Items",
+      "collectionId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 7,
+      "formulaCount": 0,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "6ec32844-b64c-8354-b4b6-815eec54531d"
+      ],
+      "proposedSqliteTable": "resources_items",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 7,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Notebooks",
+      "collectionId": "8bc32844-b64c-82c4-88d7-072402c8ccbd",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 6,
+      "formulaCount": 3,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "81b32844-b64c-825e-b674-01066ba0d18e"
+      ],
+      "proposedSqliteTable": "notebooks",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 6,
+      "formulaCount": 0,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "13732844-b64c-82d6-88ff-01406d16dc31"
+      ],
+      "proposedSqliteTable": "notes",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 12,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Note Type",
+      "collectionId": "24a32844-b64c-8221-b226-07e29e84f2fe",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 1,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "47532844-b64c-8377-81a3-01a9bf914c19"
+      ],
+      "proposedSqliteTable": "note_type",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Charts",
+      "collectionId": "4d232844-b64c-8245-a501-0759fe1123a6",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "structural"
+      ],
+      "propertyCount": 1,
+      "formulaCount": 0,
+      "relationCount": 0,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [],
+      "proposedSqliteTable": "charts",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": false,
+        "templateBodyEmpty": null,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 9,
+      "formulaCount": 4,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "4a732844-b64c-82fa-be23-012e275147b6"
+      ],
+      "proposedSqliteTable": "tasks_database",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 11,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Task-Tags DataBase",
+      "collectionId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 7,
+      "formulaCount": 4,
+      "relationCount": 1,
+      "rollupCount": 1,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "35e32844-b64c-8273-bec4-8114d3a4d6ed"
+      ],
+      "proposedSqliteTable": "task_tags_database",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 16,
+      "formulaCount": 8,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 2,
+      "templatePageIds": [
+        "c1932844-b64c-8379-a252-01fb180542cb"
+      ],
+      "proposedSqliteTable": "habits",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 9,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Habits Records",
+      "collectionId": "e1532844-b64c-828d-a95f-87e940c1fd4d",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 3,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [],
+      "proposedSqliteTable": "habits_records",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": false,
+        "templateBodyEmpty": null,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Habits Setting",
+      "collectionId": "e1332844-b64c-82f1-ace8-07cf3169e68a",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "configuration"
+      ],
+      "propertyCount": 4,
+      "formulaCount": 0,
+      "relationCount": 0,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "57f32844-b64c-8366-aeb4-814cb2cb096f"
+      ],
+      "proposedSqliteTable": "habits_setting",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Goals Tracker",
+      "collectionId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 10,
+      "formulaCount": 4,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "d1432844-b64c-83fb-b4e9-01ab8af32b4c"
+      ],
+      "proposedSqliteTable": "goals_tracker",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 4,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": false,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Goals Tracker / Tasks",
+      "collectionId": "78432844-b64c-830a-9240-87c803518341",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional"
+      ],
+      "propertyCount": 4,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "18a32844-b64c-8227-92d3-81cf601ee667"
+      ],
+      "proposedSqliteTable": "goals_tracker_tasks",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 1,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Goals Tracker / Areas",
+      "collectionId": "49732844-b64c-820a-b668-87e4e9b7f9ec",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup"
+      ],
+      "propertyCount": 4,
+      "formulaCount": 2,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "49932844-b64c-82c4-93f4-8138dba5d857"
+      ],
+      "proposedSqliteTable": "goals_tracker_areas",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "FinanceTracker / Accounts",
+      "collectionId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "finance_accounts"
+      ],
+      "propertyCount": 11,
+      "formulaCount": 4,
+      "relationCount": 5,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "95932844-b64c-82c7-bc3a-01ef9efc47d0"
+      ],
+      "proposedSqliteTable": "finance_accounts",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 3,
+        "chartCount": 1,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "finance"
+      ],
+      "propertyCount": 5,
+      "formulaCount": 0,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "75232844-b64c-8391-8087-019d65830eaa"
+      ],
+      "proposedSqliteTable": "finance_expenses",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 10,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "finance"
+      ],
+      "propertyCount": 5,
+      "formulaCount": 0,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "42f32844-b64c-8350-b390-0116128a73ae"
+      ],
+      "proposedSqliteTable": "finance_incomes",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 10,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "FinanceTracker / Categories",
+      "collectionId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "reference_or_lookup",
+        "finance"
+      ],
+      "propertyCount": 7,
+      "formulaCount": 4,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "c5832844-b64c-8336-8fb2-013bafb27dbc"
+      ],
+      "proposedSqliteTable": "finance_categories",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "FinanceTracker / Accounts Transfers",
+      "collectionId": "d3332844-b64c-834f-96c3-07ec39d083df",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "finance"
+      ],
+      "propertyCount": 5,
+      "formulaCount": 0,
+      "relationCount": 2,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "51832844-b64c-83d8-90ea-819813055776"
+      ],
+      "proposedSqliteTable": "finance_transfers",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "FinanceTracker / Goals",
+      "collectionId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "finance"
+      ],
+      "propertyCount": 8,
+      "formulaCount": 3,
+      "relationCount": 1,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "ab832844-b64c-83fd-ba92-012500a99104"
+      ],
+      "proposedSqliteTable": "finance_goals",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 6,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "FinanceTracker / Subscriptions",
+      "collectionId": "1c132844-b64c-821d-95b0-07557ec114d0",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "primary_transactional",
+        "finance"
+      ],
+      "propertyCount": 5,
+      "formulaCount": 1,
+      "relationCount": 0,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [
+        "24132844-b64c-82f4-b4da-01450dea2204"
+      ],
+      "proposedSqliteTable": "finance_subscriptions",
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 2,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": true,
+        "templateBodyEmpty": true,
+        "unresolvedFormulaReferences": 0
+      }
+    },
+    {
+      "name": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "systemDatabaseMember": true,
+      "separateCollection": false,
+      "roles": [
+        "structural_spacer"
+      ],
+      "propertyCount": 1,
+      "formulaCount": 0,
+      "relationCount": 0,
+      "rollupCount": 0,
+      "buttonCount": 0,
+      "templatePageIds": [],
+      "proposedSqliteTable": null,
+      "evidence": "[AUDIT EXPORT]",
+      "verificationDate": "2026-11-13",
+      "coverage": {
+        "schemaInspected": true,
+        "propertiesInspected": true,
+        "relationsInspected": true,
+        "formulaExpressionsRecovered": true,
+        "markedComplete": false,
+        "reasonNotComplete": "Schema, relations, formulas, views, and template definitions were reconstructed. Personal rows were intentionally not audited, and no database is marked complete.",
+        "viewCount": 14,
+        "chartCount": 0,
+        "viewsInspected": true,
+        "templateInspected": false,
+        "templateBodyEmpty": null,
+        "unresolvedFormulaReferences": 0
+      }
+    }
+  ]
+}

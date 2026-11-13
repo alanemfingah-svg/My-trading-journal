@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "prompt-03r",
+  "revision": "03-R",
+  "verificationDate": "2026-11-13",
+  "branch": "cursor/notion-data-model-310c",
+  "baseCommit": "1171849c5961095a6cd1ca1db9da4e5bdeb35c3a",
+  "prompt03ApprovedForBusinessSchemaImplementation": false,
+  "prompt04MayBegin": true,
+  "prompt04Boundary": "Prompt 04 may design navigation and visual structure. It may not create business tables, implement formulas, or invent screens whose only data source is Market Direction, Trading Plan, or psychology.",
+  "consistencyChecks": {
+    "collections": true,
+    "formulas": true,
+    "formulasAllRefsResolved": true,
+    "unresolvedTokenIsDIU": true,
+    "functions": true,
+    "relationProperties": true,
+    "relationships": true,
+    "automations": true,
+    "actions": true,
+    "rollup": true,
+    "views": true,
+    "viewTypes": true,
+    "templates": true,
+    "templateBodies": true,
+    "junctionsCreated": true,
+    "foreignKeys": true,
+    "cycles": true
+  },
+  "corrections": {
+    "relationDoubleStorage": "48 foreign keys also had a reciprocal junction, and 20 many-to-many pairs had two junctions. Corrected storage is 82 foreign keys, 60 junctions, and 5 unresolved metadata records.",
+    "oppositeCardinality": "72 relation properties have no reciprocal property. Their opposite maximum is unresolved. Prompt 03 had treated a missing reciprocal as no explicit limit.",
+    "formulaDependencies": "3924 edges now use property id plus collection id. 2320 are cross-database. The previous 1674 edges were same-database name matches, including 71 that do not correspond to a same-database token.",
+    "functions": "60 functions. week was added. Null, invalid-input, and workspace timezone behavior remain partially known.",
+    "emptyZero": "Notion empty() is true for 0, empty text, and []."
+  },
+  "blockers": [
+    {
+      "id": "~DIU",
+      "class": "blocks_formula_engine",
+      "deferral": "Only Trading / Research !p. Does not block the design system.",
+      "status": "unresolved"
+    },
+    {
+      "id": "market-direction",
+      "class": "blocks_one_feature",
+      "deferral": "No foreign key and no screen that requires this collection.",
+      "status": "unresolved"
+    },
+    {
+      "id": "trading-plan",
+      "class": "blocks_one_feature",
+      "deferral": "No foreign key and no screen that requires this collection.",
+      "status": "unresolved"
+    },
+    {
+      "id": "psychology",
+      "class": "blocks_one_feature",
+      "deferral": "Do not substitute Psychology Tracker.",
+      "status": "unresolved"
+    },
+    {
+      "id": "template-absent-properties",
+      "class": "blocks_template_defaults",
+      "deferral": "MXIZ and dUXA are unavailable relation targets. QYKv, ZFVb, and a~HU are absent property ids with stored defaults 0.02, 0.02, and General. Do not invent properties. Does not block navigation.",
+      "status": "unavailable_record"
+    },
+    {
+      "id": "empty-report-formula",
+      "class": "blocks_one_automation_edge",
+      "deferral": "Android policy: if the condition does not return the account, create no report. Notion's own empty-formula result was not executed.",
+      "status": "unresolved"
+    },
+    {
+      "id": "formula-semantics",
+      "class": "blocks_formula_engine",
+      "deferral": "Signatures are documented. Null, invalid input, timezone, and non-decimal numeric precision are not sufficiently specified for parity.",
+      "status": "partially_known"
+    },
+    {
+      "id": "one-sided-cardinality",
+      "class": "blocks_full_cardinality_parity",
+      "deferral": "67 relations with a known target have no reciprocal property. Store the known side only. Do not enforce an opposite maximum.",
+      "status": "unresolved_opposite"
+    },
+    {
+      "id": "book-covers",
+      "class": "does_not_block_design_system",
+      "deferral": "Uploaded files have no stable asset id apart from a signed URL, which was not stored. A later owner-authorized seed may copy them.",
+      "status": "identified_not_copied"
+    }
+  ]
+}
