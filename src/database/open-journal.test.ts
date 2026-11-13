@@ -125,7 +125,7 @@ describe("foundation migrations", () => {
     const versions = await connection.all<{ version: string }>(
       "SELECT version FROM schema_migrations",
     );
-    expect(versions.map((item) => item.version)).toEqual(["001_foundation", "002_canonical_business", "003_formula_cache", "004_trade_evidence", "005_evidence_metadata"]);
+    expect(versions.map((item) => item.version)).toEqual(["001_foundation", "002_canonical_business", "003_formula_cache", "004_trade_evidence", "005_evidence_metadata", "006_backtesting"]);
     await connection.close();
   });
 

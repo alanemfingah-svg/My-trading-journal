@@ -1,6 +1,6 @@
 export type NavigationGroup = "primary" | "secondary" | "quick-action" | "utility";
 export type NavigationLocation = "tab" | "menu" | "quick-action" | "stack";
-export type ImplementationStatus = "shell";
+export type ImplementationStatus = "shell" | "ready";
 
 export type JournalDestination = {
   id: string;
@@ -65,10 +65,10 @@ export const destinations = [
     group: "primary",
     location: "menu",
     icon: "backtesting",
-    implementationStatus: "shell",
+    implementationStatus: "ready",
     verifiedInNotion: true,
     evidence: "notion-ui",
-    summary: "A separate destination for historical tests.",
+    summary: "The source page is a Trades view filtered by the Backtest? formula. Studies, runs, and skipped opportunities are an application extension.",
   },
   {
     id: "bias-review",

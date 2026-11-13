@@ -21,6 +21,10 @@
     {
       "version": "005_evidence_metadata",
       "createsBusinessTables": false
+    },
+    {
+      "version": "006_backtesting",
+      "createsBusinessTables": false
     }
   ]
 }

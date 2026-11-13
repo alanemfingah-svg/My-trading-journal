@@ -99,7 +99,9 @@ describe("trade journal", () => {
     const id = await createTrade(connection, { title: "Trade", decimals: { gross_pnl: "0" } });
     await expect(closeTrade(connection, id, { confirmed: false })).rejects.toBeInstanceOf(TradeError);
     expect((await readTrade(connection, id))?.status).toBe("Open");
-    await closeTrade(connection, id, { confirmed: true, entry: { start: "2026-01-02", end: "2026-01-03", isDateTime: false } });
+    const open = await readTrade(connection, id);
+    await expect(closeTrade(connection, id, { confirmed: true, expectedFingerprint: "" })).rejects.toThrow(/Reload/);
+    await closeTrade(connection, id, { confirmed: true, expectedFingerprint: open?.fingerprint, entry: { start: "2026-01-02", end: "2026-01-03", isDateTime: false } });
     const closed = await readTrade(connection, id);
     expect(closed?.status).toBe("Closed");
     expect(closed?.decimals.gross_pnl).toBe("0");

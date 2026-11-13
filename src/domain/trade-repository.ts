@@ -257,8 +257,8 @@ async function clearFormulaCache(connection: SqlConnection): Promise<void> {
   await connection.run("DELETE FROM formula_result_cache");
 }
 
-async function persist(connection: SqlConnection, id: string, input: TradeInput, mode: "create" | "update", now: string, closing = false): Promise<void> {
-  await connection.exec("BEGIN IMMEDIATE");
+async function persist(connection: SqlConnection, id: string, input: TradeInput, mode: "create" | "update", now: string, closing = false, ownsTransaction = true): Promise<void> {
+  if (ownsTransaction) await connection.exec("BEGIN IMMEDIATE");
   try {
     if (mode === "update") {
       const current = await readTrade(connection, id);
@@ -292,18 +292,18 @@ async function persist(connection: SqlConnection, id: string, input: TradeInput,
     await writeReview(connection, id, input.review);
     await writeScreenshots(connection, id, input.screenshotIds);
     await clearFormulaCache(connection);
-    await connection.exec("COMMIT");
+    if (ownsTransaction) await connection.exec("COMMIT");
   } catch (error) {
-    await connection.exec("ROLLBACK");
+    if (ownsTransaction) await connection.exec("ROLLBACK");
     if (error instanceof TradeError) throw error;
     throw new TradeError("The trade could not be saved.");
   }
-  publishJournalChange({ type: mode === "create" ? "record.created" : "record.updated", table: "trades", id });
+  if (ownsTransaction) publishJournalChange({ type: mode === "create" ? "record.created" : "record.updated", table: "trades", id });
 }
 
-export async function createTrade(connection: SqlConnection, input: TradeInput, now: () => string = () => new Date().toISOString()): Promise<string> {
+export async function createTrade(connection: SqlConnection, input: TradeInput, now: () => string = () => new Date().toISOString(), ownsTransaction = true): Promise<string> {
   const id = crypto.randomUUID();
-  await persist(connection, id, input, "create", now());
+  await persist(connection, id, input, "create", now(), false, ownsTransaction);
   return id;
 }
 
@@ -316,14 +316,16 @@ export async function closeTrade(connection: SqlConnection, id: string, input: T
   const current = await readTrade(connection, id);
   if (!current) throw new TradeError("The trade no longer exists.");
   if (current.status !== "Open") throw new TradeError("Only an open trade can be closed.");
-  const fingerprint = input.expectedFingerprint && input.expectedFingerprint.length > 0 ? input.expectedFingerprint : current.fingerprint;
-  await persist(connection, id, { ...input, status: "Closed", expectedFingerprint: fingerprint }, "update", now(), true);
+  if (!input.expectedFingerprint) throw new TradeError("Reload the trade before closing it.");
+  await persist(connection, id, { ...input, status: "Closed", expectedFingerprint: input.expectedFingerprint }, "update", now(), true);
 }
 
-export async function deleteTrade(connection: SqlConnection, id: string): Promise<void> {
+export async function deleteTrade(connection: SqlConnection, id: string, ownsTransaction = true): Promise<void> {
   const blockers = ["after_action_report", "lesson_learned", "trade_timeline", "decision_review"];
-  await connection.exec("BEGIN IMMEDIATE");
+  if (ownsTransaction) await connection.exec("BEGIN IMMEDIATE");
   try {
+    const runLink = await connection.get<{ trade_id: string }>("SELECT trade_id FROM backtest_trade_link WHERE trade_id = ?", [id]);
+    if (runLink) throw new TradeError("This trade belongs to a backtest observation. Remove the observation with the trade.");
     for (const table of blockers) {
       const column = table === "decision_review" ? "trade_id" : "trade";
       const row = await connection.get<{ id: string }>(`SELECT id FROM ${quote(table)} WHERE ${quote(column)} = ?`, [id]);
@@ -338,13 +340,13 @@ export async function deleteTrade(connection: SqlConnection, id: string): Promis
     if (!present) throw new TradeError("The trade no longer exists.");
     await connection.run("DELETE FROM trades WHERE id = ?", [id]);
     await clearFormulaCache(connection);
-    await connection.exec("COMMIT");
+    if (ownsTransaction) await connection.exec("COMMIT");
   } catch (error) {
-    await connection.exec("ROLLBACK");
+    if (ownsTransaction) await connection.exec("ROLLBACK");
     if (error instanceof TradeError) throw error;
     throw new TradeError("The trade could not be deleted.");
   }
-  publishJournalChange({ type: "record.deleted", table: "trades", id });
+  if (ownsTransaction) publishJournalChange({ type: "record.deleted", table: "trades", id });
 }
 
 async function linkedIds(connection: SqlConnection, tradeId: string, propertyId: string): Promise<string[]> {
@@ -457,8 +459,13 @@ export async function listTrades(connection: SqlConnection, query: TradeListQuer
     clauses.push("trading_accounts.type = ?");
     params.push(query.accountType);
   }
-  if (query.backtest === true) clauses.push("trading_accounts.type = 'Backtest'");
-  if (query.backtest === false) clauses.push("(trading_accounts.type IS NULL OR trading_accounts.type <> 'Backtest')");
+  if (query.backtest === true) {
+    clauses.push("(trading_accounts.type = 'Backtest' OR EXISTS (SELECT 1 FROM backtest_trade_link WHERE backtest_trade_link.trade_id = trades.id))");
+  }
+  if (query.backtest === false) {
+    clauses.push("(trading_accounts.type IS NULL OR trading_accounts.type <> 'Backtest')");
+    clauses.push("NOT EXISTS (SELECT 1 FROM backtest_trade_link WHERE backtest_trade_link.trade_id = trades.id)");
+  }
   if (query.text && query.text.trim()) {
     const needle = `%${query.text.trim().replace(/[\\%_]/g, (char) => `\\${char}`)}%`;
     clauses.push("(trades.trade LIKE ? ESCAPE '\\' OR symbols.name LIKE ? ESCAPE '\\')");
@@ -493,7 +500,8 @@ export type TradingSummary = {
 };
 
 export async function tradingSummary(connection: SqlConnection, filter: { accountIds?: readonly string[]; accountType?: string } = {}): Promise<TradingSummary> {
-  const clauses = ["1 = 1"];
+  const clauses = ["NOT EXISTS (SELECT 1 FROM backtest_trade_link WHERE backtest_trade_link.trade_id = trades.id)"];
+  if (!filter.accountType) clauses.push("(trading_accounts.type IS NULL OR trading_accounts.type <> 'Backtest')");
   const params: SqlValue[] = [];
   if (filter.accountIds && filter.accountIds.length > 0) {
     clauses.push(`trades.account IN (${filter.accountIds.map(() => "?").join(", ")})`);
