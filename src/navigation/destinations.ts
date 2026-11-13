@@ -1,243 +1,376 @@
-export type DestinationGroup = "primary" | "secondary" | "quick-action";
+export type NavigationGroup = "primary" | "secondary" | "quick-action" | "utility";
+export type NavigationLocation = "tab" | "menu" | "quick-action" | "stack";
+export type ImplementationStatus = "shell";
 
-export type DestinationEvidence = "audit-evidence" | "user-requirement";
-
-export type Destination = {
-  readonly id: string;
-  readonly title: string;
-  readonly group: DestinationGroup;
-  readonly sourceSpelling: string | null;
-  readonly evidence: DestinationEvidence;
-  readonly emptyMessage: string;
+export type JournalDestination = {
+  id: string;
+  title: string;
+  sourceLabel: string;
+  sourceSpelling?: string;
+  group: NavigationGroup;
+  location: NavigationLocation;
+  parentId?: string;
+  icon: string;
+  implementationStatus: ImplementationStatus;
+  verifiedInNotion: boolean;
+  evidence: "notion-ui" | "user-requirement" | "foundation";
+  summary: string;
+  externalUrl?: string;
 };
 
-const empty =
-  "Nothing has been entered. This screen stays empty until you add your own records.";
+export const tabDestinationIds = ["dashboard", "journal", "chart", "menu"] as const;
 
 export const destinations = [
   {
     id: "dashboard",
     title: "Dashboard",
+    sourceLabel: "Dashboard",
     group: "primary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "No accounts, trades, or results have been entered.",
+    location: "tab",
+    icon: "dashboard",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "The landing page for the trading journal.",
   },
   {
     id: "journal",
     title: "Journal",
+    sourceLabel: "Journal",
     group: "primary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "No trades have been entered.",
+    location: "tab",
+    icon: "journal",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Trade records, with Open and Closed kept distinct.",
   },
   {
     id: "system",
     title: "System",
+    sourceLabel: "System",
     group: "primary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: empty,
+    location: "menu",
+    icon: "system",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "The trading system and its verified collections.",
   },
   {
     id: "backtesting",
     title: "Backtesting",
-    group: "primary",
+    sourceLabel: "Backtesing",
     sourceSpelling: "Backtesing",
-    evidence: "audit-evidence",
-    emptyMessage:
-      "No backtest trades have been entered. A trade is a backtest when its account type is Backtest.",
+    group: "primary",
+    location: "menu",
+    icon: "backtesting",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "A separate destination for historical tests.",
   },
   {
     id: "bias-review",
     title: "Bias Review",
+    sourceLabel: "Bias Review",
     group: "primary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: empty,
+    location: "menu",
+    icon: "bias-review",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Forecast, confidence, observed result, and review status.",
   },
   {
     id: "chart",
     title: "Chart",
+    sourceLabel: "Chart",
     group: "primary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "No trades have been entered, so there is no chart and no performance figure.",
+    location: "tab",
+    icon: "chart",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Cumulative, Daily, Weekly, Monthly, and R/R chart families.",
   },
   {
     id: "news",
     title: "News",
+    sourceLabel: "News",
     group: "primary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "Market pages are not connected in this foundation.",
+    location: "menu",
+    icon: "news",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "A place for a later official news source.",
   },
   {
     id: "research",
     title: "Research",
+    sourceLabel: "Research",
     group: "primary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: empty,
+    location: "menu",
+    icon: "research",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Research notes without the unresolved priority field.",
   },
   {
     id: "leaderboard",
     title: "Leaderboard",
+    sourceLabel: "LeaderBoard",
+    sourceSpelling: "LeaderBoard",
     group: "primary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "There are no results to rank.",
+    location: "menu",
+    icon: "leaderboard",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "A private personal record, not a public ranking.",
   },
   {
     id: "tasks",
     title: "Tasks",
+    sourceLabel: "Tasks",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "No tasks have been entered.",
+    location: "menu",
+    icon: "tasks",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Tasks kept separate from trades.",
   },
   {
     id: "goals",
     title: "Goals",
+    sourceLabel: "Goals",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "No goals have been entered.",
+    location: "menu",
+    icon: "goals",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Goals kept separate from account balances.",
   },
   {
     id: "habits",
     title: "Habits",
+    sourceLabel: "Habits",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "No habits have been entered.",
+    location: "menu",
+    icon: "habits",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Habits kept separate from trade streaks.",
   },
   {
     id: "notebook",
     title: "Notebook",
+    sourceLabel: "Notebook",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "No notes have been entered.",
+    location: "menu",
+    icon: "notebook",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Notes that are not trade records.",
   },
   {
     id: "bookshelf",
     title: "Bookshelf",
+    sourceLabel: "Bookshelf",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage:
-      "Reading progress starts at zero. Verified books are not loaded in this foundation.",
+    location: "menu",
+    icon: "bookshelf",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Verified reference titles, without reading progress.",
   },
   {
     id: "resources",
     title: "Resources",
+    sourceLabel: "Resources",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "Resource links are not loaded in this foundation.",
+    location: "menu",
+    icon: "resources",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Reference tools, without opening them automatically.",
   },
   {
     id: "finance-tracker",
     title: "Finance Tracker",
+    sourceLabel: "Finance Tracker",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "audit-evidence",
-    emptyMessage:
-      "No finance records have been entered. Finance accounts stay separate from trading accounts.",
+    location: "menu",
+    icon: "finance-tracker",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Personal finance, separate from trading accounts.",
   },
   {
     id: "escape",
     title: "Escape",
+    sourceLabel: "Escape",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "The external Escape page is not opened in this foundation.",
+    location: "menu",
+    icon: "escape",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "An external page that opens only when you choose it.",
+    externalUrl: "https://musicforprogramming.net/latest/",
   },
   {
     id: "system-database",
     title: "System Database",
+    sourceLabel: "System Database",
     group: "secondary",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage: "The source inventory is documentation. No personal rows were copied.",
+    location: "menu",
+    parentId: "system",
+    icon: "system-database",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "A structured index of verified collections.",
   },
   {
     id: "accounts",
     title: "Accounts",
+    sourceLabel: "Accounts",
     group: "quick-action",
-    sourceSpelling: null,
-    evidence: "audit-evidence",
-    emptyMessage: "No trading accounts have been entered.",
-  },
-  {
-    id: "settings",
-    title: "Settings",
-    group: "quick-action",
-    sourceSpelling: null,
-    evidence: "user-requirement",
-    emptyMessage:
-      "Settings was not one of the six dashboard buttons. Timezone and display currency stay unset until you choose them.",
+    location: "quick-action",
+    icon: "accounts",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Trading accounts, without balances.",
   },
   {
     id: "models",
     title: "Models",
+    sourceLabel: "Models",
     group: "quick-action",
-    sourceSpelling: null,
-    evidence: "audit-evidence",
-    emptyMessage: "No models have been entered.",
+    location: "quick-action",
+    icon: "models",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "Trading models, without unresolved plan fields.",
   },
   {
     id: "new-trade",
     title: "New Trade",
+    sourceLabel: "New Trade",
     group: "quick-action",
-    sourceSpelling: null,
-    evidence: "audit-evidence",
-    emptyMessage: "Creating a trade is not part of this foundation. Nothing was saved.",
+    location: "quick-action",
+    parentId: "journal",
+    icon: "new-trade",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "The future entry point for a trade. Nothing is saved here.",
   },
   {
     id: "new-task",
     title: "New Task",
+    sourceLabel: "New Task",
     group: "quick-action",
-    sourceSpelling: null,
-    evidence: "audit-evidence",
-    emptyMessage: "Creating a task is not part of this foundation. Nothing was saved.",
+    location: "quick-action",
+    parentId: "tasks",
+    icon: "new-task",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "The future entry point for a task. Nothing is saved here.",
   },
   {
     id: "new-goal",
     title: "New Goal",
+    sourceLabel: "New Goal",
     group: "quick-action",
-    sourceSpelling: null,
-    evidence: "audit-evidence",
-    emptyMessage: "Creating a goal is not part of this foundation. Nothing was saved.",
+    location: "quick-action",
+    parentId: "goals",
+    icon: "new-goal",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "The future entry point for a goal. Nothing is saved here.",
   },
   {
     id: "new-note",
     title: "New Note",
+    sourceLabel: "New Note",
     group: "quick-action",
-    sourceSpelling: null,
-    evidence: "audit-evidence",
-    emptyMessage: "Creating a note is not part of this foundation. Nothing was saved.",
+    location: "quick-action",
+    parentId: "notebook",
+    icon: "new-note",
+    implementationStatus: "shell",
+    verifiedInNotion: true,
+    evidence: "notion-ui",
+    summary: "The future entry point for a note. Nothing is saved here.",
+  },
+  {
+    id: "settings",
+    title: "Settings",
+    sourceLabel: "Settings",
+    group: "utility",
+    location: "menu",
+    icon: "settings",
+    implementationStatus: "shell",
+    verifiedInNotion: false,
+    evidence: "user-requirement",
+    summary: "Application preferences. This was not a verified dashboard button.",
   },
   {
     id: "streaks",
     title: "Streaks",
-    group: "quick-action",
-    sourceSpelling: null,
+    sourceLabel: "Streaks",
+    group: "utility",
+    location: "menu",
+    icon: "streaks",
+    implementationStatus: "shell",
+    verifiedInNotion: false,
     evidence: "user-requirement",
-    emptyMessage:
-      "Streaks was not one of the six dashboard buttons. Habit streaks and trade streaks are separate, and neither has a record yet.",
+    summary: "A utility destination. Habit streaks, trade streaks, and the old browser widget stay separate.",
   },
-] as const satisfies readonly Destination[];
+] as const satisfies readonly JournalDestination[];
 
 export type DestinationId = (typeof destinations)[number]["id"];
 
-export const tabDestinationIds = ["dashboard", "journal", "chart", "menu"] as const;
-
-export function destinationById(id: string): Destination | null {
-  return destinations.find((destination) => destination.id === id) ?? null;
+export function destinationById(id: string) {
+  return destinations.find((destination) => destination.id === id);
 }
 
-export function destinationsInGroup(group: DestinationGroup): readonly Destination[] {
+export function destinationsInGroup(group: NavigationGroup) {
   return destinations.filter((destination) => destination.group === group);
+}
+
+export function quickActions() {
+  return destinationsInGroup("quick-action");
+}
+
+export function pathForDestination(id: string): string {
+  if (id === "dashboard") {
+    return "/";
+  }
+  if (id === "journal" || id === "chart" || id === "menu") {
+    return `/${id}`;
+  }
+  return `/destination/${id}`;
+}
+
+export function filterDestinations(query: string, items: readonly JournalDestination[] = destinations) {
+  const normalized = query.trim().toLowerCase();
+  if (normalized.length === 0) {
+    return [...items];
+  }
+  return items.filter((item) => `${item.title} ${item.sourceLabel} ${item.summary}`.toLowerCase().includes(normalized));
 }

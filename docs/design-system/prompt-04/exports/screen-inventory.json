@@ -1,0 +1,505 @@
+{
+  "schemaVersion": "prompt-04",
+  "screens": [
+    {
+      "id": "dashboard",
+      "title": "Dashboard",
+      "sourceLabel": "Dashboard",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/",
+      "emptyTitle": "No activity recorded",
+      "sectionTitles": [
+        "Trading summary",
+        "Performance",
+        "Recent activity"
+      ],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "journal",
+      "title": "Journal",
+      "sourceLabel": "Journal",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/journal",
+      "emptyTitle": "No trades in the journal",
+      "sectionTitles": [
+        "Search"
+      ],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "system",
+      "title": "System",
+      "sourceLabel": "System",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/destination/system",
+      "emptyTitle": "System structure",
+      "sectionTitles": [
+        "Verified areas"
+      ],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "backtesting",
+      "title": "Backtesting",
+      "sourceLabel": "Backtesing",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/destination/backtesting",
+      "emptyTitle": "No backtests recorded",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "bias-review",
+      "title": "Bias Review",
+      "sourceLabel": "Bias Review",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/destination/bias-review",
+      "emptyTitle": "No bias reviews",
+      "sectionTitles": [
+        "Forecast",
+        "Confidence",
+        "Observed result",
+        "Review status"
+      ],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "chart",
+      "title": "Chart",
+      "sourceLabel": "Chart",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/chart",
+      "emptyTitle": "Charts need journal records",
+      "sectionTitles": [
+        "Cumulative",
+        "Daily",
+        "Weekly",
+        "Monthly",
+        "R/R"
+      ],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "news",
+      "title": "News",
+      "sourceLabel": "News",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/destination/news",
+      "emptyTitle": "No news source connected",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "research",
+      "title": "Research",
+      "sourceLabel": "Research",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/destination/research",
+      "emptyTitle": "No research entries",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "leaderboard",
+      "title": "Leaderboard",
+      "sourceLabel": "LeaderBoard",
+      "group": "primary",
+      "verifiedInNotion": true,
+      "route": "/destination/leaderboard",
+      "emptyTitle": "No personal board yet",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "tasks",
+      "title": "Tasks",
+      "sourceLabel": "Tasks",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/tasks",
+      "emptyTitle": "No tasks",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "goals",
+      "title": "Goals",
+      "sourceLabel": "Goals",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/goals",
+      "emptyTitle": "No goals",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "habits",
+      "title": "Habits",
+      "sourceLabel": "Habits",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/habits",
+      "emptyTitle": "No habits",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "notebook",
+      "title": "Notebook",
+      "sourceLabel": "Notebook",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/notebook",
+      "emptyTitle": "No notes",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "bookshelf",
+      "title": "Bookshelf",
+      "sourceLabel": "Bookshelf",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/bookshelf",
+      "emptyTitle": "Reference titles",
+      "sectionTitles": [
+        "The Intelligent Investor — Benjamin Graham",
+        "Trade Your Way to Financial Freedom — Van K. Tharp",
+        "The Disciplined Trader — Mark Douglas",
+        "Trading In The Zone — Mark Douglas"
+      ],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "resources",
+      "title": "Resources",
+      "sourceLabel": "Resources",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/resources",
+      "emptyTitle": "Reference tools",
+      "sectionTitles": [
+        "Barchart",
+        "TradingView",
+        "ForexFactory",
+        "Treasury Auctions",
+        "Excalidraw",
+        "Myfxbook"
+      ],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "finance-tracker",
+      "title": "Finance Tracker",
+      "sourceLabel": "Finance Tracker",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/finance-tracker",
+      "emptyTitle": "No finance records",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "escape",
+      "title": "Escape",
+      "sourceLabel": "Escape",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/escape",
+      "emptyTitle": "External page",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "system-database",
+      "title": "System Database",
+      "sourceLabel": "System Database",
+      "group": "secondary",
+      "verifiedInNotion": true,
+      "route": "/destination/system-database",
+      "emptyTitle": "Collections",
+      "sectionTitles": [
+        "Included",
+        "Omitted"
+      ],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "accounts",
+      "title": "Accounts",
+      "sourceLabel": "Accounts",
+      "group": "quick-action",
+      "verifiedInNotion": true,
+      "route": "/destination/accounts",
+      "emptyTitle": "No trading accounts",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "models",
+      "title": "Models",
+      "sourceLabel": "Models",
+      "group": "quick-action",
+      "verifiedInNotion": true,
+      "route": "/destination/models",
+      "emptyTitle": "No models",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "new-trade",
+      "title": "New Trade",
+      "sourceLabel": "New Trade",
+      "group": "quick-action",
+      "verifiedInNotion": true,
+      "route": "/destination/new-trade",
+      "emptyTitle": "Trade entry is inactive",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "new-task",
+      "title": "New Task",
+      "sourceLabel": "New Task",
+      "group": "quick-action",
+      "verifiedInNotion": true,
+      "route": "/destination/new-task",
+      "emptyTitle": "Task entry is inactive",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "new-goal",
+      "title": "New Goal",
+      "sourceLabel": "New Goal",
+      "group": "quick-action",
+      "verifiedInNotion": true,
+      "route": "/destination/new-goal",
+      "emptyTitle": "Goal entry is inactive",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "new-note",
+      "title": "New Note",
+      "sourceLabel": "New Note",
+      "group": "quick-action",
+      "verifiedInNotion": true,
+      "route": "/destination/new-note",
+      "emptyTitle": "Note entry is inactive",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "verified-in-notion-ui",
+        "preserved": true,
+        "nativeImprovement": true,
+        "proposed": false,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "sourceLabel": "Settings",
+      "group": "utility",
+      "verifiedInNotion": false,
+      "route": "/destination/settings",
+      "emptyTitle": "Appearance follows the device",
+      "sectionTitles": [
+        "What is not here"
+      ],
+      "classification": {
+        "notionPresence": "not-a-verified-dashboard-button",
+        "preserved": false,
+        "nativeImprovement": true,
+        "proposed": true,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "streaks",
+      "title": "Streaks",
+      "sourceLabel": "Streaks",
+      "group": "utility",
+      "verifiedInNotion": false,
+      "route": "/destination/streaks",
+      "emptyTitle": "No streak is calculated",
+      "sectionTitles": [],
+      "classification": {
+        "notionPresence": "not-a-verified-dashboard-button",
+        "preserved": false,
+        "nativeImprovement": true,
+        "proposed": true,
+        "deferred": "Records, calculations, and creation stay deferred. This screen is a shell."
+      }
+    },
+    {
+      "id": "menu",
+      "title": "Menu",
+      "sourceLabel": null,
+      "group": "tab",
+      "verifiedInNotion": false,
+      "route": "/menu",
+      "emptyTitle": null,
+      "sectionTitles": [
+        "Primary",
+        "Secondary",
+        "Quick actions",
+        "Utility"
+      ],
+      "classification": {
+        "notionPresence": "android-navigation-directory",
+        "preserved": false,
+        "nativeImprovement": true,
+        "proposed": true,
+        "deferred": "Search filters destination names only."
+      }
+    }
+  ]
+}
