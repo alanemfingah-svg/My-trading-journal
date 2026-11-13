@@ -16,7 +16,7 @@
 
 ## Tests
 
-`npx tsc --noEmit`, `npx expo lint`, and `npx vitest run` (15 files, 48 tests before the export test) passed on this branch.
+`npx tsc --noEmit`, `npx expo lint`, and `npx vitest run` (16 files, 49 tests) passed on this branch.
 
 ## Limitations
 
