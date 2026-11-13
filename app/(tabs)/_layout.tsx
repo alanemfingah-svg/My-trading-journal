@@ -1,5 +1,6 @@
 import { Tabs } from "expo-router";
-import { PixelRatio } from "react-native";
+import { useEffect, useState } from "react";
+import { Dimensions, PixelRatio, Platform, Text } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { Glyph, type GlyphName } from "../../src/design-system/icons";
@@ -16,7 +17,22 @@ export default function TabLayout() {
   const theme = useTheme();
   const insets = useSafeAreaInsets();
   const fontScale = Math.max(1, PixelRatio.getFontScale());
-  const tabContent = Math.ceil((40 + theme.type.label.lineHeight + theme.space.sm) * fontScale);
+  const [viewport, setViewport] = useState(() =>
+    Platform.OS === "web" && typeof window !== "undefined" ? window.innerWidth : Dimensions.get("window").width,
+  );
+  useEffect(() => {
+    const update = () =>
+      setViewport(Platform.OS === "web" && typeof window !== "undefined" ? window.innerWidth : Dimensions.get("window").width);
+    if (Platform.OS === "web" && typeof window !== "undefined") window.addEventListener("resize", update);
+    const subscription = Dimensions.addEventListener("change", update);
+    return () => {
+      if (Platform.OS === "web" && typeof window !== "undefined") window.removeEventListener("resize", update);
+      subscription.remove();
+    };
+  }, []);
+  const column = viewport / tabs.length;
+  const labelSize = Math.max(8, Math.min(theme.type.label.fontSize, Math.floor(column / (8.5 * fontScale))));
+  const tabContent = Math.ceil((36 + theme.type.label.lineHeight) * fontScale);
   return (
     <Tabs
       screenOptions={{
@@ -34,7 +50,7 @@ export default function TabLayout() {
           fontSize: theme.type.label.fontSize,
           fontWeight: theme.type.label.fontWeight,
         },
-        tabBarItemStyle: { minHeight: tabContent },
+        tabBarItemStyle: { minHeight: tabContent, paddingHorizontal: 0 },
       }}
     >
       {tabs.map((tab) => (
@@ -45,6 +61,23 @@ export default function TabLayout() {
             title: tab.title,
             tabBarAccessibilityLabel: tab.title,
             tabBarIcon: ({ color }) => <Glyph name={tab.glyph} color={String(color)} />,
+            tabBarLabel: ({ color }) => (
+              <Text
+                accessibilityLabel={tab.title}
+                ellipsizeMode="clip"
+                numberOfLines={1}
+                style={{
+                  color,
+                  fontSize: labelSize,
+                  fontWeight: theme.type.label.fontWeight,
+                  lineHeight: Math.ceil(labelSize * 1.2),
+                  textAlign: "center",
+                  width: "100%",
+                }}
+              >
+                {tab.title}
+              </Text>
+            ),
           }}
         />
       ))}

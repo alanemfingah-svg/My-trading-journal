@@ -1,4 +1,7 @@
-import { FOUNDATION_MIGRATIONS } from "./migrations";
+import { sha256 } from "@noble/hashes/sha2.js";
+import { bytesToHex } from "@noble/hashes/utils.js";
+
+import { CANONICAL_MIGRATION_SQL, CANONICAL_MIGRATION_VERSION, FOUNDATION_MIGRATIONS } from "./migrations";
 import type { SqlConnection, UnlockResult } from "./types";
 
 const HEX_KEY = /^[0-9a-f]{64}$/;
@@ -62,6 +65,15 @@ export async function unlockDatabase(input: {
   return { ok: true, cipherVersion };
 }
 
+const MIGRATIONS = [
+  ...FOUNDATION_MIGRATIONS,
+  { version: CANONICAL_MIGRATION_VERSION, sql: CANONICAL_MIGRATION_SQL },
+] as const;
+
+function migrationSeal(sql: string): string {
+  return bytesToHex(sha256(new TextEncoder().encode(sql)));
+}
+
 export async function initializeFoundation(
   connection: SqlConnection,
   now: () => string = () => new Date().toISOString(),
@@ -70,21 +82,42 @@ export async function initializeFoundation(
   await connection.exec(
     "CREATE TABLE IF NOT EXISTS schema_migrations (version TEXT PRIMARY KEY NOT NULL, applied_at TEXT NOT NULL)",
   );
-  for (const migration of FOUNDATION_MIGRATIONS) {
+  await connection.exec(
+    "CREATE TABLE IF NOT EXISTS schema_migration_seal (version TEXT PRIMARY KEY NOT NULL, sha256 TEXT NOT NULL)",
+  );
+  for (const migration of MIGRATIONS) {
+    const seal = migrationSeal(migration.sql);
     const existing = await connection.get<{ version: string }>(
       "SELECT version FROM schema_migrations WHERE version = ?",
       [migration.version],
     );
+    const stored = await connection.get<{ sha256: string }>(
+      "SELECT sha256 FROM schema_migration_seal WHERE version = ?",
+      [migration.version],
+    );
     if (existing) {
+      if (stored && stored.sha256 !== seal) {
+        throw new Error(`Migration ${migration.version} no longer matches the copy that was applied.`);
+      }
+      if (!stored) {
+        await connection.run("INSERT INTO schema_migration_seal (version, sha256) VALUES (?, ?)", [
+          migration.version,
+          seal,
+        ]);
+      }
       continue;
     }
     await connection.exec("BEGIN IMMEDIATE");
     try {
       await connection.exec(migration.sql);
-      await connection.run(
-        "INSERT INTO schema_migrations (version, applied_at) VALUES (?, ?)",
-        [migration.version, now()],
-      );
+      await connection.run("INSERT INTO schema_migrations (version, applied_at) VALUES (?, ?)", [
+        migration.version,
+        now(),
+      ]);
+      await connection.run("INSERT INTO schema_migration_seal (version, sha256) VALUES (?, ?)", [
+        migration.version,
+        seal,
+      ]);
       await connection.exec("COMMIT");
     } catch (error) {
       await connection.exec("ROLLBACK");

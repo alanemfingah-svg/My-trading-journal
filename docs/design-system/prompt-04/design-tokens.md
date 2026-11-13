@@ -30,6 +30,6 @@ Type uses the platform font. Sizes are display 32, title 28, section 18, body 16
 
 Each theme defines background, surface, elevated, text, muted text, border, primary, on-primary, positive, negative, neutral, warning, info, focus, disabled, destructive, selection, and scrim.
 
-Light text `#142033` on `#F3F6F8` measures about 15:1. Muted text `#3E5168` on the same background measures about 7.5:1. Primary button white on `#1D4E89` measures about 8.4:1. The light disabled color `#62707E` is at least 4.5:1 on white and on the page background. Dark pairs are higher. The unit test locks body, muted, button, and placeholder contrast at 4.5:1 or more.
+Prompt 05 shifted the palette toward warm ivory, sand, muted blue, and a warm dark surface. Light text `#2A241C` on `#F7F1E8` measures about 13.7:1. Muted text `#5E5346` on the same background measures about 6.7:1. Primary button `#FFFBF6` on `#2F4F73` measures about 8.2:1. The light disabled color `#5C5148` is above 4.5:1 on the cream surface. Dark pairs are higher. Accent `#7A4636` on the light background measures about 6.8:1. The unit test locks body, muted, button, and placeholder contrast at 4.5:1 or more.
 
 Positive `#0E6B45` and negative `#9C2F2F` are for a future result only. A decision-quality label must not use them.

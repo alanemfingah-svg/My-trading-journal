@@ -23,3 +23,5 @@ export const FOUNDATION_MIGRATIONS = [
     sql: FOUNDATION_MIGRATION_SQL,
   },
 ] as const;
+
+export { CANONICAL_MIGRATION_SQL, CANONICAL_MIGRATION_VERSION } from "./generated/canonical-migration-sql";

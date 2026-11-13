@@ -1,4 +1,5 @@
 import * as Crypto from "expo-crypto";
+import { Platform } from "react-native";
 import { Directory, File } from "expo-file-system";
 import * as SecureStore from "expo-secure-store";
 import {
@@ -8,6 +9,7 @@ import {
 } from "expo-sqlite";
 
 import { redact } from "../logging/redact";
+import { setActiveJournal } from "./active-journal";
 import {
   assertIntegrity,
   initializeFoundation,
@@ -71,15 +73,20 @@ function wrap(database: SQLiteDatabase): SqlConnection {
 }
 
 export async function openProductionJournal(): Promise<JournalOpenResult> {
+  setActiveJournal(null);
   let key: string;
   try {
     key = await loadOrCreateDatabaseKey();
   } catch (error) {
     const detail = error instanceof Error ? error.message : "unknown error";
+    const message =
+      Platform.OS === "web"
+        ? "This browser preview cannot store the database key. It is not the Android application. SQLCipher and secure storage were not bypassed, so the private journal stays closed."
+        : redact(`The database key could not be stored. ${detail}`);
     return {
       ok: false,
       code: "key-rejected",
-      message: redact(`The database key could not be stored. ${detail}`),
+      message,
     };
   }
 
@@ -144,5 +151,6 @@ export async function openProductionJournal(): Promise<JournalOpenResult> {
     };
   }
 
+  setActiveJournal(connection);
   return { ok: true, cipherVersion: unlocked.cipherVersion };
 }

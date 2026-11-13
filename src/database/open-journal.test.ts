@@ -109,10 +109,11 @@ describe("foundation migrations", () => {
     const tables = await connection.all<{ name: string }>(
       "SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name",
     );
-    expect(tables.map((table) => table.name)).toEqual([
-      "app_settings",
-      "schema_migrations",
-    ]);
+    const names = tables.map((table) => table.name);
+    expect(names).toContain("app_settings");
+    expect(names).toContain("schema_migrations");
+    expect(names).toContain("trading_accounts");
+    expect(names).not.toContain("empty_db");
     const settings = await connection.get<{
       trading_timezone: string | null;
       display_currency: string | null;
@@ -124,7 +125,7 @@ describe("foundation migrations", () => {
     const versions = await connection.all<{ version: string }>(
       "SELECT version FROM schema_migrations",
     );
-    expect(versions).toEqual([{ version: "001_foundation" }]);
+    expect(versions.map((item) => item.version)).toEqual(["001_foundation", "002_canonical_business"]);
     await connection.close();
   });
 
