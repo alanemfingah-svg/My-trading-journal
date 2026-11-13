@@ -1,13 +1,32 @@
 import { Stack } from "expo-router";
+import { StatusBar } from "expo-status-bar";
 import { useEffect, useState } from "react";
+import { SafeAreaProvider } from "react-native-safe-area-context";
 
+import { AppRoot } from "../src/design-system/components";
+import { ThemeProvider, useTheme } from "../src/design-system/theme";
 import { openProductionJournal } from "../src/database/expo-journal";
 import { DatabaseStatusProvider } from "../src/ui/empty-state";
 
-export default function RootLayout() {
-  const [message, setMessage] = useState(
-    "Checking whether this build includes SQLCipher.",
+function RootStack() {
+  const theme = useTheme();
+  return (
+    <AppRoot>
+      <Stack
+        screenOptions={{
+          headerShown: false,
+          contentStyle: { backgroundColor: theme.color.background },
+        }}
+      >
+        <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="destination/[id]" />
+      </Stack>
+    </AppRoot>
   );
+}
+
+export default function RootLayout() {
+  const [message, setMessage] = useState("Checking whether this build includes SQLCipher.");
 
   useEffect(() => {
     let cancelled = false;
@@ -17,9 +36,7 @@ export default function RootLayout() {
           return;
         }
         if (result.ok) {
-          setMessage(
-            `SQLCipher is present (${result.cipherVersion}). No personal records were added.`,
-          );
+          setMessage(`SQLCipher is present (${result.cipherVersion}). No personal records were added.`);
           return;
         }
         setMessage(result.message);
@@ -37,17 +54,13 @@ export default function RootLayout() {
   }, []);
 
   return (
-    <DatabaseStatusProvider message={message}>
-      <Stack
-        screenOptions={{
-          headerStyle: { backgroundColor: "#f4f7fb" },
-          headerTintColor: "#142033",
-          contentStyle: { backgroundColor: "#f4f7fb" },
-        }}
-      >
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="destination/[id]" options={{ title: "Section" }} />
-      </Stack>
-    </DatabaseStatusProvider>
+    <SafeAreaProvider>
+      <ThemeProvider>
+        <StatusBar style="auto" />
+        <DatabaseStatusProvider message={message}>
+          <RootStack />
+        </DatabaseStatusProvider>
+      </ThemeProvider>
+    </SafeAreaProvider>
   );
 }

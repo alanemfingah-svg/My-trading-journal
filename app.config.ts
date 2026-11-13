@@ -21,7 +21,7 @@ const config: ExpoConfig = {
   orientation: "portrait",
   icon: "./assets/icon.png",
   scheme: "tradersjournal",
-  userInterfaceStyle: "light",
+  userInterfaceStyle: "automatic",
   plugins: [
     "expo-router",
     "expo-secure-store",

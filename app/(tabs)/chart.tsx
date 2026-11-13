@@ -1,12 +1,15 @@
-import { destinationById } from "../../src/navigation/destinations";
-import { EmptyState } from "../../src/ui/empty-state";
+import { EmptyState, PlaceholderPanel, ScreenContainer, ScreenHeader } from "../../src/design-system/components";
+import { screenBlueprints } from "../../src/navigation/screen-blueprints";
 
 export default function ChartScreen() {
-  const destination = destinationById("chart");
+  const blueprint = screenBlueprints.chart;
   return (
-    <EmptyState
-      title={destination?.title ?? "Chart"}
-      message={destination?.emptyMessage ?? "No trades have been entered."}
-    />
+    <ScreenContainer>
+      <ScreenHeader title="Chart" subtitle={blueprint.subtitle} />
+      <EmptyState title={blueprint.emptyTitle} message={blueprint.emptyMessage} />
+      {blueprint.sections.map((section) => (
+        <PlaceholderPanel key={section.title} title={section.title} message={section.message} />
+      ))}
+    </ScreenContainer>
   );
 }

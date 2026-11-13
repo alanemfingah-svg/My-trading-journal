@@ -1,22 +1,56 @@
-import { Stack, useLocalSearchParams } from "expo-router";
+import { router, useLocalSearchParams } from "expo-router";
+import { Linking } from "react-native";
 
+import {
+  DisabledActionState,
+  EmptyState,
+  ErrorState,
+  InformationNotice,
+  InlineNotice,
+  PlaceholderPanel,
+  ScreenContainer,
+  ScreenHeader,
+  SecondaryButton,
+} from "../../src/design-system/components";
 import { destinationById } from "../../src/navigation/destinations";
-import { EmptyState } from "../../src/ui/empty-state";
+import { screenBlueprints } from "../../src/navigation/screen-blueprints";
 
 export default function DestinationScreen() {
   const params = useLocalSearchParams<{ id: string }>();
-  const id = Array.isArray(params.id) ? params.id[0] : params.id;
-  const destination = id ? destinationById(id) : null;
+  const destination = destinationById(params.id ?? "");
   if (!destination) {
-    return <EmptyState title="Unknown section" message="This destination is not in the journal map." />;
+    return (
+      <ScreenContainer edges={["top", "bottom", "left", "right"]}>
+        <ScreenHeader title="Unknown destination" />
+        <ErrorState title="Unknown destination" message="This page is not in the journal. Return to the menu and choose a listed destination." />
+        <SecondaryButton label="Back" onPress={() => router.back()} />
+      </ScreenContainer>
+    );
   }
-  const spelling = destination.sourceSpelling
-    ? `The source spelling is ${destination.sourceSpelling}.`
-    : undefined;
+
+  const blueprint = screenBlueprints[destination.id];
+  const inactive = destination.id.startsWith("new-");
+
   return (
-    <>
-      <Stack.Screen options={{ title: destination.title }} />
-      <EmptyState title={destination.title} message={destination.emptyMessage} detail={spelling} />
-    </>
+    <ScreenContainer edges={["top", "bottom", "left", "right"]}>
+      <ScreenHeader title={destination.title} subtitle={blueprint.subtitle} />
+      {destination.sourceLabel !== destination.title ? (
+        <InformationNotice>Source label: {destination.sourceLabel}</InformationNotice>
+      ) : null}
+      <EmptyState title={blueprint.emptyTitle} message={blueprint.emptyMessage} />
+      {blueprint.notice ? <InlineNotice tone="warning">{blueprint.notice}</InlineNotice> : null}
+      {blueprint.sections.map((section) => (
+        <PlaceholderPanel key={section.title} title={section.title} message={section.message} />
+      ))}
+      {inactive ? <DisabledActionState label="Save" reason="This version does not create a record." /> : null}
+      {"externalUrl" in destination ? (
+        <SecondaryButton
+          label="Open external page"
+          accessibilityLabel="Open the external Escape page"
+          onPress={() => void Linking.openURL(destination.externalUrl)}
+        />
+      ) : null}
+      <SecondaryButton label="Back" onPress={() => router.back()} />
+    </ScreenContainer>
   );
 }

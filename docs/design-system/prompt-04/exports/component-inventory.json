@@ -1,0 +1,456 @@
+{
+  "schemaVersion": "prompt-04",
+  "components": [
+    {
+      "name": "AppRoot",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Full-screen background that follows the active theme.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "SafeScreen",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Safe-area wrapper. Tab screens omit the bottom edge so the tab bar owns that inset.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ScreenContainer",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "One vertical scroll region with the standard screen padding.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ScreenHeader",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Screen title, optional subtitle, and an optional trailing action.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "Surface",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Flat bordered content group.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ElevatedCard",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Raised content group for a primary cluster such as quick actions.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "SectionCard",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Surface with a section heading.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "InteractiveCard",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Pressable surface with a title and explanation.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "Divider",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Hairline separator between groups.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "SectionHeader",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Heading plus optional supporting line.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ListRow",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Row with a monogram, title, and optional detail. Pressable when onPress is set.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "EmptyState",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Context-specific empty title and explanation. No illustration and no sample data.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "PlaceholderPanel",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Named future section that explains what real records will provide.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "InformationNotice",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Quiet supporting notice.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "InlineNotice",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Notice with a side rule. The rule is not the only signal; the text carries the meaning.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "StatusIndicator",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Text status with a supporting mark. The label is required.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "LoadingState",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Text shown while a real check is in progress.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ErrorState",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Alert title and message for a failed route or unavailable state.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "DisabledActionState",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Inactive action with the reason it does not save anything.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "PrimaryButton",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Main action. Label uses the on-primary color.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "SecondaryButton",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Secondary action on a surface.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "IconButton",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Text button with a 48dp minimum target.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "PressableRow",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Full-width pressable row used for quick actions.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "SearchField",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Single-line filter. Callers must not send it private records.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "SegmentedSelector",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Single-choice text selector. Selection is exposed to assistive technology.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "MenuSection",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Grouped navigation block with a heading.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "NavigationItem",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "One destination row.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "QuickActionPanel",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "The six verified quick actions, or the same set inside the sheet.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ActionSheet",
+      "kind": "component",
+      "file": "src/design-system/components.tsx",
+      "purpose": "Dismissible sheet. Hardware back closes it. Reduced motion uses no animation.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "DisplayText",
+      "kind": "typography",
+      "file": "src/design-system/text.tsx",
+      "purpose": "Largest title style.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "HeadingText",
+      "kind": "typography",
+      "file": "src/design-system/text.tsx",
+      "purpose": "Section heading.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "BodyText",
+      "kind": "typography",
+      "file": "src/design-system/text.tsx",
+      "purpose": "Primary reading text. Optional financial tone is never used to judge decision quality.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "SupportingText",
+      "kind": "typography",
+      "file": "src/design-system/text.tsx",
+      "purpose": "Secondary explanation.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "MetadataText",
+      "kind": "typography",
+      "file": "src/design-system/text.tsx",
+      "purpose": "Short labels and source names.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "FinancialValueText",
+      "kind": "typography",
+      "file": "src/design-system/text.tsx",
+      "purpose": "Legible figure treatment. Prompt 04 uses it only for the explicit empty value No figure.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ScreenTitle",
+      "kind": "typography",
+      "file": "src/design-system/text.tsx",
+      "purpose": "Screen title.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ScreenSubtitle",
+      "kind": "typography",
+      "file": "src/design-system/text.tsx",
+      "purpose": "Screen explanation under the title.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "Glyph",
+      "kind": "icon",
+      "file": "src/design-system/icons.tsx",
+      "purpose": "Tab icon drawn from views, for Dashboard, Journal, Chart, and Menu.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "Monogram",
+      "kind": "icon",
+      "file": "src/design-system/icons.tsx",
+      "purpose": "Decorative initial. Hidden from assistive technology because the row label is the name.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "ThemeProvider",
+      "kind": "theme",
+      "file": "src/design-system/theme.tsx",
+      "purpose": "Provides light or dark tokens from the system appearance. Does not persist a preference.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    },
+    {
+      "name": "useTheme",
+      "kind": "theme",
+      "file": "src/design-system/theme.tsx",
+      "purpose": "Reads the active tokens. Throws if the provider is missing.",
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "accessibility": "Uses theme text colors, a text label, and a 48dp target when it is pressable."
+    }
+  ]
+}
