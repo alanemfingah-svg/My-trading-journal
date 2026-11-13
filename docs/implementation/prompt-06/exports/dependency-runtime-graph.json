@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "prompt-06",
+  "identity": "collectionId + propertyId",
+  "source": "docs/source-reconstruction/prompt-03/exports/formula-dependencies.json",
+  "edgeCount": 3924,
+  "sameDatabaseEdgeCount": 1604,
+  "crossDatabaseEdgeCount": 2320,
+  "formulaToFormulaEdgeCount": 613,
+  "unresolvedEdgeCount": 1,
+  "ambiguousEdgeCount": 0,
+  "edgesRequiringUnavailableCollection": 0,
+  "independentFormulaCount": 102,
+  "dependentFormulaCount": 321,
+  "longestFormulaChain": 4,
+  "cycleCount": 0
+}

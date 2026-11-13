@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "prompt-06",
+  "categories": [
+    "parse-error",
+    "invalid-argument-count",
+    "invalid-argument-type",
+    "type-mismatch",
+    "unknown-function",
+    "unresolved-property",
+    "missing-relation-target",
+    "missing-record",
+    "invalid-date",
+    "division-by-zero",
+    "precision-failure",
+    "unsupported-semantic-behavior",
+    "circular-dependency",
+    "evaluation-failure",
+    "unsupported-truthiness",
+    "missing-number"
+  ]
+}

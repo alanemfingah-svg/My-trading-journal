@@ -92,6 +92,7 @@ describe("canonical business schema", () => {
     expect(migrations.migrations.map((item: { version: string }) => item.version)).toEqual([
       "001_foundation",
       "002_canonical_business",
+      "003_formula_cache",
     ]);
     expect(migrations.migrations[1].sha256).toBe(business.sqlSha256);
   });

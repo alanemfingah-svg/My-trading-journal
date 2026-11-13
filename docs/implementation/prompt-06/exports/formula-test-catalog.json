@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "prompt-06",
+  "files": [
+    "src/calculations/formula/parse.test.ts",
+    "src/calculations/formula/engine.test.ts"
+  ],
+  "cases": [
+    "parse-all-423",
+    "block-~DIU",
+    "empty-week-day-date-round-divide",
+    "sixty-function-smoke",
+    "net-pnl-10.25",
+    "outcome-maximum-profit",
+    "empty-record-422",
+    "cache-invalidation",
+    "consolidated-win-rate",
+    "10000-net-pnl"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "prompt-06",
+  "loaded": 423,
+  "parsed": 423,
+  "typeCheckedByTokenAndFunctionInventory": 422,
+  "executable": 422,
+  "evaluatedOnEmptySyntheticRecord": 422,
+  "semanticParityVerified": 2,
+  "partiallyCompatible": 420,
+  "blocked": 1,
+  "blockedPropertyId": "Ax[v",
+  "blockedToken": "~DIU"
+}
