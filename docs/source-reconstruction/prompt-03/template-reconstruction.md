@@ -12,7 +12,8 @@ Six databases have no template id in the source: System Setting, Bias, Date Hour
 
 - Default titles include `Trade` on Trades, `account` on Accounts, `Report #` on Advance Report, `Daily Report`, `Monthly Report`, `Yearly Report`, and `Model #`.
 - The Trades template also sets Status to `Open` and several relations to structural rows titled `do not remove this row`, `Don't Remove This Row`, `all`, `All`, or `Setting`.
-- Two Trades template relations, property ids `MXIZ` and `dUXA`, point at pages whose titles could not be read. Those defaults stay `[UNRESOLVED]`.
+- Two Trades template relations, property ids `MXIZ` and `dUXA`, are absent from the current schema. Their page targets returned no record body on 2026-11-13. That is an unavailable record, not a verified empty title. `[UNRESOLVED]`.
+- Advance Report `QYKv`, Models `ZFVb`, and Exit Rules `a~HU` are also absent from the current schema. Their stored defaults are `0.02`, `0.02`, and `General`. Do not invent properties for them.
 - Repeated section headings inside lookup templates include Definition, Key Insights & Notes, Visual Examples, and When to Use It. Bias Review sections include Bias Reason, Actual Price Action, Review Notes, and Screenshots.
 - Image blocks and linked collection views were identified. Images were not copied. Linked rows were not read.
 

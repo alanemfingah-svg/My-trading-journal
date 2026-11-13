@@ -46,7 +46,7 @@ Next investigation: Do not point this relation at Psychology Tracker.
 
 Status: [UNRESOLVED].
 
-Evidence: Trade template properties MXIZ and dUXA point at pages 25a9a196-6e7d-8080-8cf0-fcc5d78207eb and 25a9a196-6e7d-8047-a3c1-e7e2e48dff34. Title sync returned no readable title.
+Evidence: Revision 03-R. `MXIZ` and `dUXA` are absent from the current schema. Pages `25a9a196-6e7d-8080-8cf0-fcc5d78207eb` and `25a9a196-6e7d-8047-a3c1-e7e2e48dff34` returned a role wrapper and no record body. Page-chunk reads returned HTTP 200 with an empty payload. This is an unavailable record, not a verified empty title. Advance Report `QYKv`, Models `ZFVb`, and Exit Rules `a~HU` are also absent property ids.
 
 Impact: Those two template defaults cannot be reproduced.
 
@@ -115,6 +115,10 @@ Stored values stay recoverable. A display alias is not applied until the owner a
 | outAmout | FinanceTracker / Accounts formula | Out amount | required |
 | Commoditay | Markets page title | Commodity | required |
 | Backtesing | navigation link text; the page title is Backtesting | Backtesting | required |
+
+## Revision 03-R
+
+The name-matched formula graph and the per-property junction rule are withdrawn. Use `review-gate-03R.md`. 72 relation properties still have an unresolved opposite maximum. 60 functions are identified, and their null, timezone, and invalid-input behavior is only partially known. Those gaps block formula and relation implementation. They do not block the design-system prompt.
 
 ## Privacy risk
 

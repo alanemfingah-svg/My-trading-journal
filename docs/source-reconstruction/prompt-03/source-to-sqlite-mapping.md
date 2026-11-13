@@ -19,8 +19,11 @@ The mapping was not applied. `src/database/migrations.ts` still contains only `s
 | number | TEXT canonical decimal |
 | formula | cache column, not an input; numeric caches are decimal text |
 | rollup | computed count |
-| relation, limit 1, target exists | nullable foreign key |
-| relation, no explicit limit, or unresolved target | junction, or an unresolved reference with no foreign key |
+| relation, limit 1, target exists | nullable foreign key on that property; not unique unless the reciprocal is also limit 1 |
+| relation, no explicit limit, reciprocal is limit 1 | inverse of that foreign key; no second table |
+| relation, no explicit limit on both verified sides | one shared junction |
+| relation, reciprocal property absent | foreign key or junction for the known side only; opposite maximum unresolved |
+| relation, target collection absent | metadata only; `createTable` false |
 | file | link to the existing private attachment store |
 | button | no column; the automation catalog owns the behavior |
 

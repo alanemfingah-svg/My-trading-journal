@@ -11,7 +11,19 @@
       "authorPageId": "e6732844-b64c-82fe-8dc6-0165acf55966",
       "categories": [],
       "cover": "present_in_notion_not_copied",
-      "quotes": []
+      "quotes": [],
+      "coverAsset": {
+        "propertyId": "cRaU",
+        "propertyName": "cover image",
+        "kind": "notion_uploaded_file",
+        "annotation": "a",
+        "displayFileName": "2.png",
+        "stableAssetId": null,
+        "externalUrl": false,
+        "copied": false,
+        "suitableForFutureOwnerAuthorizedSeed": true,
+        "evidence": "[DIRECTLY VERIFIED IN NOTION UI] 2026-11-13. Signed URL not stored."
+      }
     },
     {
       "title": "Trade Your Way to Financial Freedom",
@@ -21,7 +33,19 @@
       "authorPageId": "e6c32844-b64c-8203-87f2-01091b2fb078",
       "categories": [],
       "cover": "present_in_notion_not_copied",
-      "quotes": []
+      "quotes": [],
+      "coverAsset": {
+        "propertyId": "cRaU",
+        "propertyName": "cover image",
+        "kind": "notion_uploaded_file",
+        "annotation": "a",
+        "displayFileName": "2.png",
+        "stableAssetId": null,
+        "externalUrl": false,
+        "copied": false,
+        "suitableForFutureOwnerAuthorizedSeed": true,
+        "evidence": "[DIRECTLY VERIFIED IN NOTION UI] 2026-11-13. Signed URL not stored."
+      }
     },
     {
       "title": "The Disciplined Trader",
@@ -31,7 +55,19 @@
       "authorPageId": "42c32844-b64c-8381-a762-01a315b15b76",
       "categories": [],
       "cover": "present_in_notion_not_copied",
-      "quotes": []
+      "quotes": [],
+      "coverAsset": {
+        "propertyId": "cRaU",
+        "propertyName": "cover image",
+        "kind": "notion_uploaded_file",
+        "annotation": "a",
+        "displayFileName": "images.png",
+        "stableAssetId": null,
+        "externalUrl": false,
+        "copied": false,
+        "suitableForFutureOwnerAuthorizedSeed": true,
+        "evidence": "[DIRECTLY VERIFIED IN NOTION UI] 2026-11-13. Signed URL not stored."
+      }
     },
     {
       "title": "Trading In The Zone",
@@ -43,24 +79,57 @@
       "cover": "present_in_notion_not_copied",
       "quotes": [
         "b7932844-b64c-8384-b99a-812c70fa8b0f"
-      ]
+      ],
+      "coverAsset": {
+        "propertyId": "cRaU",
+        "propertyName": "cover image",
+        "kind": "notion_uploaded_file",
+        "annotation": "a",
+        "displayFileName": "2.png",
+        "stableAssetId": null,
+        "externalUrl": false,
+        "copied": false,
+        "suitableForFutureOwnerAuthorizedSeed": true,
+        "evidence": "[DIRECTLY VERIFIED IN NOTION UI] 2026-11-13. Signed URL not stored."
+      }
     }
   ],
   "authors": [
     {
       "name": "Benjamin Graham",
       "pageId": "e6732844-b64c-82fe-8dc6-0165acf55966",
-      "image": "present_in_notion_not_copied"
+      "image": "present_in_notion_not_copied",
+      "imageAsset": {
+        "propertyId": "~v?>",
+        "propertyName": "Image",
+        "kind": "notion_uploaded_file",
+        "displayFileName": "2.png",
+        "stableAssetId": null,
+        "copied": false
+      }
     },
     {
       "name": "Van K. Tharp",
       "pageId": "e6c32844-b64c-8203-87f2-01091b2fb078",
-      "image": "absent"
+      "image": "absent",
+      "imageAsset": {
+        "propertyId": "~v?>",
+        "propertyName": "Image",
+        "present": false
+      }
     },
     {
       "name": "Mark Douglas",
       "pageId": "42c32844-b64c-8381-a762-01a315b15b76",
-      "image": "present_in_notion_not_copied"
+      "image": "present_in_notion_not_copied",
+      "imageAsset": {
+        "propertyId": "~v?>",
+        "propertyName": "Image",
+        "kind": "notion_uploaded_file",
+        "displayFileName": "2.png",
+        "stableAssetId": null,
+        "copied": false
+      }
     }
   ],
   "quotes": [
@@ -228,5 +297,7 @@
     "startsReadingProgressAtZero": true,
     "copiesCovers": false,
     "includesUntitledRows": false
-  }
+  },
+  "schemaVersion": "prompt-03r",
+  "coverRevision": "File tokens are uploaded Notion files. The display file name is not a stable asset id. No image bytes were copied."
 }

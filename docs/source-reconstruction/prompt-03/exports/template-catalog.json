@@ -17,7 +17,8 @@
           "propertyId": "QYKv",
           "propertyName": null,
           "propertyType": null,
-          "value": "0.02"
+          "value": "0.02",
+          "schemaStatus": "property_id_absent_from_current_schema"
         }
       ],
       "blocks": [],
@@ -28,7 +29,12 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty_with_absent_property_default",
+      "hasUnresolvedRelationReferences": true,
+      "absentPropertyIds": [
+        "QYKv"
+      ]
     },
     {
       "database": "Transactions / Database",
@@ -48,7 +54,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Accounts",
@@ -68,7 +76,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Symbols",
@@ -221,7 +231,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Time Frames",
@@ -374,7 +386,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Models",
@@ -390,7 +404,8 @@
           "propertyId": "ZFVb",
           "propertyName": null,
           "propertyType": null,
-          "value": "0.02"
+          "value": "0.02",
+          "schemaStatus": "property_id_absent_from_current_schema"
         },
         {
           "propertyId": "d?gi",
@@ -561,7 +576,12 @@
           "Setup Definitions"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected_absent_property",
+      "hasUnresolvedRelationReferences": true,
+      "absentPropertyIds": [
+        "ZFVb"
+      ]
     },
     {
       "database": "Confluences",
@@ -714,7 +734,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Entry Signal",
@@ -867,7 +889,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Trading Order Types",
@@ -900,7 +924,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Types of Trades",
@@ -1081,7 +1107,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Bias Review",
@@ -1244,7 +1272,9 @@
           " Screenshots"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "fully_inspected_structure",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Bias STATS / Year",
@@ -1277,7 +1307,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Bias STATS / Current Year",
@@ -1310,7 +1342,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Bias STATS / Month",
@@ -1343,7 +1377,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Bias STATS / Current Month",
@@ -1376,7 +1412,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Bias STATS / Week Days",
@@ -1409,7 +1447,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Bias STATS / Current Week",
@@ -1442,7 +1482,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Market Sessions",
@@ -1595,7 +1637,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "After-Action Report",
@@ -1615,7 +1659,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Lesson Learned",
@@ -1635,7 +1681,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Key Levels",
@@ -1788,7 +1836,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Trade Timeline",
@@ -1808,7 +1858,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Setup Grade",
@@ -1989,7 +2041,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Market Conditions",
@@ -2142,7 +2196,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "SL Management",
@@ -2324,7 +2380,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "TP Management",
@@ -2505,7 +2563,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Trading / Research",
@@ -2639,7 +2699,9 @@
           "When"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "fully_inspected_structure",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Trade Mistakes",
@@ -2832,7 +2894,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "News Impact",
@@ -3013,7 +3077,9 @@
           "🖼️ Visual Examples"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Entry Performance",
@@ -3058,7 +3124,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Markets",
@@ -3091,7 +3159,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Pre-Trade Checklist",
@@ -3111,7 +3181,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Entry Rules",
@@ -3131,7 +3203,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Exit Rules",
@@ -3147,7 +3221,8 @@
           "propertyId": "a~HU",
           "propertyName": null,
           "propertyType": null,
-          "value": "General"
+          "value": "General",
+          "schemaStatus": "property_id_absent_from_current_schema"
         }
       ],
       "blocks": [],
@@ -3158,7 +3233,12 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty_with_absent_property_default",
+      "hasUnresolvedRelationReferences": true,
+      "absentPropertyIds": [
+        "a~HU"
+      ]
     },
     {
       "database": "Trades",
@@ -3208,9 +3288,11 @@
             {
               "pageId": "25a9a196-6e7d-8080-8cf0-fcc5d78207eb",
               "title": null,
-              "status": "title_unresolved"
+              "status": "unavailable_record",
+              "investigation": "syncRecordValues returned a role wrapper and no record body. loadCachedPageChunk returned HTTP 200 with an empty payload. This is not a verified empty title."
             }
-          ]
+          ],
+          "schemaStatus": "property_id_absent_from_current_schema"
         },
         {
           "propertyId": "UtLc",
@@ -3256,9 +3338,11 @@
             {
               "pageId": "25a9a196-6e7d-8047-a3c1-e7e2e48dff34",
               "title": null,
-              "status": "title_unresolved"
+              "status": "unavailable_record",
+              "investigation": "syncRecordValues returned a role wrapper and no record body. loadCachedPageChunk returned HTTP 200 with an empty payload. This is not a verified empty title."
             }
-          ]
+          ],
+          "schemaStatus": "property_id_absent_from_current_schema"
         },
         {
           "propertyId": "{:~j",
@@ -3333,7 +3417,13 @@
           "After Trading"
         ],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected_unresolved_relation",
+      "hasUnresolvedRelationReferences": true,
+      "absentPropertyIds": [
+        "MXIZ",
+        "dUXA"
+      ]
     },
     {
       "database": "Daily Reports",
@@ -3360,7 +3450,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Weekly Report",
@@ -3380,7 +3472,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Monthly Reports",
@@ -3407,7 +3501,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Yearly Reports",
@@ -3434,7 +3530,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "LeaderBoard",
@@ -3467,7 +3565,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Psychology Tracker",
@@ -3506,7 +3606,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Date Year Report",
@@ -3539,7 +3641,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Date Month Report",
@@ -3572,7 +3676,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Date Day Report",
@@ -3605,7 +3711,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Books",
@@ -3674,7 +3782,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "fully_inspected_structure",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Books Categories",
@@ -3694,7 +3804,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Book Authors",
@@ -3714,7 +3826,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Books Quotes",
@@ -3741,7 +3855,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Books Stats",
@@ -3761,7 +3877,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Resources Categories",
@@ -3781,7 +3899,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Resources Type",
@@ -3801,7 +3921,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Resources Items",
@@ -3853,7 +3975,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "fully_inspected_structure",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Notebooks",
@@ -3880,7 +4004,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Notes",
@@ -3919,7 +4045,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Note Type",
@@ -3939,7 +4067,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Tasks DataBase",
@@ -4002,7 +4132,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "fully_inspected_structure",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Task-Tags DataBase",
@@ -4022,7 +4154,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Habits",
@@ -4061,7 +4195,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Habits Setting",
@@ -4081,7 +4217,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Goals Tracker",
@@ -4119,7 +4257,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "partially_inspected",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Goals Tracker / Tasks",
@@ -4139,7 +4279,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "Goals Tracker / Areas",
@@ -4159,7 +4301,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "FinanceTracker / Accounts",
@@ -4179,7 +4323,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "FinanceTracker / Expenses",
@@ -4206,7 +4352,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "FinanceTracker / Incomes",
@@ -4233,7 +4381,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "FinanceTracker / Categories",
@@ -4253,7 +4403,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "FinanceTracker / Accounts Transfers",
@@ -4280,7 +4432,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "FinanceTracker / Goals",
@@ -4307,7 +4461,9 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     },
     {
       "database": "FinanceTracker / Subscriptions",
@@ -4334,8 +4490,19 @@
         "formDefaults": "Apply recovered default property values when creating a record from this database.",
         "sections": [],
         "doesNotCreateProperties": true
-      }
+      },
+      "inspectionStatus": "empty",
+      "hasUnresolvedRelationReferences": false
     }
   ],
-  "verificationDate": "2026-11-13"
+  "verificationDate": "2026-11-13",
+  "schemaVersion": "prompt-03r",
+  "inspectionStatusCounts": {
+    "empty_with_absent_property_default": 2,
+    "empty": 46,
+    "partially_inspected": 14,
+    "partially_inspected_absent_property": 1,
+    "fully_inspected_structure": 5,
+    "partially_inspected_unresolved_relation": 1
+  }
 }

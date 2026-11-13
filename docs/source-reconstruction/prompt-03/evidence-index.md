@@ -16,7 +16,8 @@ Verification date: 2026-11-13.
 | Book titles, page counts, authors, and the quote | `[DIRECTLY VERIFIED IN NOTION UI]` | book and author pages; reading progress excluded |
 | Total Balance donut sums FinanceTracker Current Balance | `[DIRECTLY VERIFIED IN NOTION UI]` | view `69532844-b64c-8248-a57b-083f6130b2b6` |
 | SQLite table shapes and the formula interpreter | `[TECHNICAL RECOMMENDATION]` | this directory |
-| Same-database formula edges and the absence of a cycle | `[INFERRED]` | expression text matched to property names |
+| 3,924 formula edges from `fpp` tokens, 0 cycles across databases, 71 rejected name matches | `[AUDIT EXPORT]` | `formula2.code` in `notion-sources.json`; revision 03-R |
+| 147 relationships and 72 unresolved opposite cardinalities | `[AUDIT EXPORT]` | `relation.limit` and `relation.property` |
 | What Notion does when a save-report formula returns empty | `[UNRESOLVED]` | button not executed |
 
 The signed-in browser session was used read-only. No Notion page, property, formula, view, template, or automation was saved or run.

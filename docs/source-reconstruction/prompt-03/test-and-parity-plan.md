@@ -14,7 +14,10 @@ Where a numeric expected value would require a personal trade, the test checks s
 - `Net PnL` is scheduled after Gross PnL and Fees.
 - `Outcome` is scheduled after Actual RR and Max RR reached.
 - `Backtest?` is scheduled after the account relation and `Accounts.Type`.
-- A fixture with a planted cycle fails the build rather than dropping an edge. The current graph has no same-database cycle.
+- A fixture with a planted cycle fails the build rather than dropping an edge. The id-based graph, including cross-database formula edges, has no cycle.
+- A same-database name match is not accepted when the token's collection id differs.
+- `empty(0)` is true, matching the official Notion rule. A zero is not coerced into a non-empty value.
+- `week()` is the ISO week. `day()` is Monday=1 through Sunday=7. `#Day` remains `formatDate` with `dddd`.
 
 ## Exact decimal
 

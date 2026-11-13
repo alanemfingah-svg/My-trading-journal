@@ -116,7 +116,11 @@
           "nullable": true,
           "sourcePropertyId": "unsL",
           "references": "trading_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:1d532844-b64c-8352-b727-87e4b075d925/unsL__3f532844-b64c-8360-8457-078c86896fbc/JoFz",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "drawdown",
@@ -214,7 +218,11 @@
           "nullable": true,
           "sourcePropertyId": "ZHbx",
           "references": "trading_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/?yB~__55232844-b64c-824c-89af-8736180e520f/ZHbx",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "notes",
@@ -708,7 +716,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/:LRM__b7b32844-b64c-833d-bd1a-07202e0c1bb2/=ETv",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trading_accounts__transactions",
@@ -725,7 +737,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/?yB~__55232844-b64c-824c-89af-8736180e520f/ZHbx",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trading_accounts__advance_report",
@@ -742,7 +758,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1d532844-b64c-8352-b727-87e4b075d925/unsL__3f532844-b64c-8360-8457-078c86896fbc/JoFz",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trading_accounts__daily_report",
@@ -759,7 +779,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/i`f[__d0432844-b64c-8342-8b97-07c590e3c0f4/=ETv",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trading_accounts__live_trades",
@@ -776,7 +800,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/jfT@__ae732844-b64c-83ac-bc3d-877f1583856a/Dj<V",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trading_accounts__yearly_reports",
@@ -793,7 +821,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/o|Xc__cff32844-b64c-827b-a3fc-07c7258d1de6/=ETv",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -950,7 +982,11 @@
           "nullable": true,
           "sourcePropertyId": "{CoE",
           "references": "markets",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:00532844-b64c-83a4-99f4-078bcee4616e/On}Y__cb932844-b64c-83a2-9ae5-87aa4f204257/{CoE",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "net_p_l",
@@ -989,7 +1025,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/TOl\\__cb932844-b64c-83a2-9ae5-87aa4f204257/<Tud",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__date_hour_report",
@@ -1006,7 +1046,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:cb932844-b64c-83a2-9ae5-87aa4f204257/>hjP__fd432844-b64c-824f-a257-0717db958f4e/WSIE",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__time_frames",
@@ -1023,7 +1067,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:43732844-b64c-8397-af0b-0788c4106852/rhL@__cb932844-b64c-83a2-9ae5-87aa4f204257/C\\jj",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__market_direction",
@@ -1040,7 +1088,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:cb932844-b64c-83a2-9ae5-87aa4f204257/E\\d}",
+          "createTable": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__types_of_trades",
@@ -1057,7 +1109,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:c1332844-b64c-839c-bb3e-078af1de2437/SBny__cb932844-b64c-83a2-9ae5-87aa4f204257/FJbM",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__dates_report",
@@ -1074,7 +1130,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1fa32844-b64c-83ac-ba77-075aceb4b619/>Cf{__cb932844-b64c-83a2-9ae5-87aa4f204257/I`V|",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__models",
@@ -1091,7 +1151,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/_\\^X__cb932844-b64c-83a2-9ae5-87aa4f204257/S[pS",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__date_day_report",
@@ -1108,7 +1172,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:cb932844-b64c-83a2-9ae5-87aa4f204257/Uda;__f0132844-b64c-825e-b497-073a71997b4f/u[^?",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__sessions",
@@ -1125,7 +1193,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:82b32844-b64c-8348-8f54-07554f4e4b82/O{]~__cb932844-b64c-83a2-9ae5-87aa4f204257/]CHB",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__confluences",
@@ -1142,7 +1214,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/mtJv__cb932844-b64c-83a2-9ae5-87aa4f204257/iKmz",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__setting",
@@ -1159,7 +1235,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:cb932844-b64c-83a2-9ae5-87aa4f204257/lgC;",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "symbols__date_month_report",
@@ -1176,7 +1256,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:8f232844-b64c-83e5-a1fe-87e82ff64a8e/gEi|__cb932844-b64c-83a2-9ae5-87aa4f204257/luml",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__live_trades",
@@ -1193,7 +1277,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/paAz__cb932844-b64c-83a2-9ae5-87aa4f204257/mUNL",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__news_impact",
@@ -1210,7 +1298,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:9bb32844-b64c-8390-80d1-87e029b14b20/yGEU__cb932844-b64c-83a2-9ae5-87aa4f204257/}Ai[",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "symbols__psychology",
@@ -1227,7 +1319,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:cb932844-b64c-83a2-9ae5-87aa4f204257/}aYm",
+          "createTable": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -1284,7 +1380,11 @@
           "nullable": true,
           "sourcePropertyId": "L>ek",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:43732844-b64c-8397-af0b-0788c4106852/L>ek__a0b32844-b64c-82f1-862e-079eaaae97ea/hflF",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_sl_pips",
@@ -1393,7 +1493,11 @@
           "nullable": true,
           "sourcePropertyId": "rhL@",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:43732844-b64c-8397-af0b-0788c4106852/rhL@__cb932844-b64c-83a2-9ae5-87aa4f204257/C\\jj",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "profit",
@@ -1432,7 +1536,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:43732844-b64c-8397-af0b-0788c4106852/If<|",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "time_frames__live_trades",
@@ -1449,7 +1557,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:43732844-b64c-8397-af0b-0788c4106852/ZQC@__ae732844-b64c-83ac-bc3d-877f1583856a/`}wz",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -1576,7 +1688,11 @@
           "nullable": true,
           "sourcePropertyId": "_\\^X",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/_\\^X__cb932844-b64c-83a2-9ae5-87aa4f204257/S[pS",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "sharpe_sortino_ratios",
@@ -1709,7 +1825,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/:Se=__ae732844-b64c-83ac-bc3d-877f1583856a/peir",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__news_impact",
@@ -1726,7 +1846,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:9bb32844-b64c-8390-80d1-87e029b14b20/@mGc__a0b32844-b64c-82f1-862e-079eaaae97ea/;>|h",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__trading_plan",
@@ -1743,7 +1867,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/=Dy~",
+          "createTable": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__confluences",
@@ -1760,7 +1888,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/RHwk__a0b32844-b64c-82f1-862e-079eaaae97ea/=yJq",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__types_of_trades",
@@ -1777,7 +1909,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/IA@S__c1332844-b64c-839c-bb3e-078af1de2437/qij~",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__market_direction",
@@ -1794,7 +1930,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/W=ee",
+          "createTable": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__trade_errors",
@@ -1811,7 +1951,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/S[wt__a0b32844-b64c-82f1-862e-079eaaae97ea/YfUu",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__date_day_report",
@@ -1828,7 +1972,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/Y}oN__f0132844-b64c-825e-b497-073a71997b4f/mF~A",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__sessions",
@@ -1845,7 +1993,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:82b32844-b64c-8348-8f54-07554f4e4b82/PbFf__a0b32844-b64c-82f1-862e-079eaaae97ea/]~s<",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__psychology",
@@ -1862,7 +2014,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/`pqG",
+          "createTable": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__date_hour_report",
@@ -1879,7 +2035,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/eX{p__fd432844-b64c-824f-a257-0717db958f4e/}B>L",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__time_frames",
@@ -1896,7 +2056,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:43732844-b64c-8397-af0b-0788c4106852/L>ek__a0b32844-b64c-82f1-862e-079eaaae97ea/hflF",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__date_year_report",
@@ -1913,7 +2077,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1fa32844-b64c-83ac-ba77-075aceb4b619/yvFk__a0b32844-b64c-82f1-862e-079eaaae97ea/lYa_",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__date_month_report",
@@ -1930,7 +2098,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:8f232844-b64c-83e5-a1fe-87e82ff64a8e/kgBn__a0b32844-b64c-82f1-862e-079eaaae97ea/wvZ{",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "models__setting",
@@ -1947,7 +2119,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/zMqH",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -2024,7 +2200,11 @@
           "nullable": true,
           "sourcePropertyId": "RHwk",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/RHwk__a0b32844-b64c-82f1-862e-079eaaae97ea/=yJq",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "most_r_r",
@@ -2093,7 +2273,11 @@
           "nullable": true,
           "sourcePropertyId": "mtJv",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/mtJv__cb932844-b64c-83a2-9ae5-87aa4f204257/iKmz",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_sl_pips",
@@ -2152,7 +2336,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/B@Sf__ae732844-b64c-83ac-bc3d-877f1583856a/QzM=",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "confluences__setting",
@@ -2169,7 +2357,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/F<NI",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -2246,7 +2438,11 @@
           "nullable": true,
           "sourcePropertyId": "RHwk",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:dd132844-b64c-82bf-a07c-07e75ed68958/RHwk",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "most_r_r",
@@ -2335,7 +2531,11 @@
           "nullable": true,
           "sourcePropertyId": "mtJv",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:dd132844-b64c-82bf-a07c-07e75ed68958/mtJv",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_sl_pips",
@@ -2374,7 +2574,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/v}La__dd132844-b64c-82bf-a07c-07e75ed68958/B@Sf",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "entry_signal__setting",
@@ -2391,7 +2595,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:dd132844-b64c-82bf-a07c-07e75ed68958/\\dAV",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -2538,7 +2746,11 @@
           "nullable": true,
           "sourcePropertyId": "ftWz",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:5eb32844-b64c-835c-8643-8726933e231a/ftWz",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "model",
@@ -2547,7 +2759,11 @@
           "nullable": true,
           "sourcePropertyId": "qH`A",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:5eb32844-b64c-835c-8643-8726933e231a/qH`A",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_r_r",
@@ -2596,7 +2812,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:5eb32844-b64c-835c-8643-8726933e231a/nalm",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trading_order_types__live_trades",
@@ -2613,7 +2833,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:5eb32844-b64c-835c-8643-8726933e231a/rBNc__ae732844-b64c-83ac-bc3d-877f1583856a/Tcs_",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -2690,7 +2914,11 @@
           "nullable": true,
           "sourcePropertyId": "SBny",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:c1332844-b64c-839c-bb3e-078af1de2437/SBny__cb932844-b64c-83a2-9ae5-87aa4f204257/FJbM",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "captured_r_r",
@@ -2779,7 +3007,11 @@
           "nullable": true,
           "sourcePropertyId": "qij~",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/IA@S__c1332844-b64c-839c-bb3e-078af1de2437/qij~",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "outcomes",
@@ -2828,7 +3060,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:c1332844-b64c-839c-bb3e-078af1de2437/<;Ta",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "types_of_trades__live_trades",
@@ -2845,7 +3081,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/jGck__c1332844-b64c-839c-bb3e-078af1de2437/s[=W",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -2911,7 +3151,11 @@
           "nullable": true,
           "sourcePropertyId": "HA~g",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:fab32844-b64c-82e6-b60c-87f8b2ff0c43/HA~g",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "archived",
@@ -2940,7 +3184,11 @@
           "nullable": true,
           "sourcePropertyId": "{D>n",
           "references": "bias",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:fab32844-b64c-82e6-b60c-87f8b2ff0c43/{D>n",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "name",
@@ -2969,7 +3217,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/{:~j__fab32844-b64c-82e6-b60c-87f8b2ff0c43/Rqwc",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "bias_review__related_bias_review",
@@ -2986,7 +3238,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:fab32844-b64c-82e6-b60c-87f8b2ff0c43/XL?E",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -3094,7 +3350,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:07232844-b64c-8308-8ecf-875710804087/@H;b",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -3212,7 +3472,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:0cb32844-b64c-82b7-9d41-87c6e702e670/@H;b",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -3320,7 +3584,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:40e32844-b64c-8317-b13c-87d16117b5a1/@H;b",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -3438,7 +3706,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:31c32844-b64c-826b-a492-0740d5b65feb/@H;b",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -3546,7 +3818,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ba832844-b64c-8246-bf27-87f0446a4767/@H;b",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -3664,7 +3940,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:23732844-b64c-8284-b7c1-877eed494b4b/@H;b",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -3731,7 +4011,11 @@
           "nullable": true,
           "sourcePropertyId": "O{]~",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:82b32844-b64c-8348-8f54-07554f4e4b82/O{]~__cb932844-b64c-83a2-9ae5-87aa4f204257/]CHB",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "profit",
@@ -3750,7 +4034,11 @@
           "nullable": true,
           "sourcePropertyId": "PbFf",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:82b32844-b64c-8348-8f54-07554f4e4b82/PbFf__a0b32844-b64c-82f1-862e-079eaaae97ea/]~s<",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "net_p_l",
@@ -3869,7 +4157,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:82b32844-b64c-8348-8f54-07554f4e4b82/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/tN>j",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "market_sessions__setting",
@@ -3886,7 +4178,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:82b32844-b64c-8348-8f54-07554f4e4b82/ckki",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -3948,7 +4244,11 @@
           "nullable": true,
           "sourcePropertyId": "wG|B",
           "references": "trades",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:cfa32844-b64c-837e-9c49-0772b00dadd7/wG|B",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "name",
@@ -3997,7 +4297,11 @@
           "nullable": true,
           "sourcePropertyId": "OmeL",
           "references": "trades",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:2f232844-b64c-82ba-b3e9-87be0f1b76ae/OmeL",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "s",
@@ -4105,7 +4409,11 @@
           "nullable": true,
           "sourcePropertyId": "O{]~",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:18532844-b64c-83d4-8c4f-071b99d123d4/O{]~",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "model",
@@ -4114,7 +4422,11 @@
           "nullable": true,
           "sourcePropertyId": "PbFf",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:18532844-b64c-83d4-8c4f-071b99d123d4/PbFf",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_r_r",
@@ -4233,7 +4545,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:18532844-b64c-83d4-8c4f-071b99d123d4/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/PqI~",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "key_levels__setting",
@@ -4250,7 +4566,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:18532844-b64c-83d4-8c4f-071b99d123d4/ckki",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -4323,7 +4643,11 @@
           "nullable": true,
           "sourcePropertyId": "XFWy",
           "references": "trades",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:f0632844-b64c-8217-93e9-87560ec35b1d/XFWy",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "reason",
@@ -4445,7 +4769,11 @@
           "nullable": true,
           "sourcePropertyId": "O{]~",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:54e32844-b64c-83e2-85e8-87b11b9c86fe/O{]~",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "model",
@@ -4454,7 +4782,11 @@
           "nullable": true,
           "sourcePropertyId": "PbFf",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:54e32844-b64c-83e2-85e8-87b11b9c86fe/PbFf",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_r_r",
@@ -4573,7 +4905,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:54e32844-b64c-83e2-85e8-87b11b9c86fe/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/GnHd",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "setup_grade__setting",
@@ -4590,7 +4926,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:54e32844-b64c-83e2-85e8-87b11b9c86fe/r~kp",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -4657,7 +4997,11 @@
           "nullable": true,
           "sourcePropertyId": "O{]~",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:f5d32844-b64c-83da-bb11-07b9e5228135/O{]~",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "model",
@@ -4666,7 +5010,11 @@
           "nullable": true,
           "sourcePropertyId": "PbFf",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:f5d32844-b64c-83da-bb11-07b9e5228135/PbFf",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "net_p_l",
@@ -4795,7 +5143,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:f5d32844-b64c-83da-bb11-07b9e5228135/Ed>G",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "market_conditions__live_trades",
@@ -4812,7 +5164,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/`snr__f5d32844-b64c-83da-bb11-07b9e5228135/`\\\\k",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -4869,7 +5225,11 @@
           "nullable": true,
           "sourcePropertyId": "O{]~",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:b5732844-b64c-83dc-8bae-07ecdf5c400a/O{]~",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "model",
@@ -4878,7 +5238,11 @@
           "nullable": true,
           "sourcePropertyId": "PbFf",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:b5732844-b64c-83dc-8bae-07ecdf5c400a/PbFf",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_r_r",
@@ -5017,7 +5381,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:b5732844-b64c-83dc-8bae-07ecdf5c400a/Q@A>",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "sl_management__live_trades",
@@ -5034,7 +5402,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/mufL__b5732844-b64c-83dc-8bae-07ecdf5c400a/`\\\\k",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -5101,7 +5473,11 @@
           "nullable": true,
           "sourcePropertyId": "O{]~",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:6da32844-b64c-8213-9424-879e3983aa30/O{]~",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "model",
@@ -5110,7 +5486,11 @@
           "nullable": true,
           "sourcePropertyId": "PbFf",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:6da32844-b64c-8213-9424-879e3983aa30/PbFf",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_r_r",
@@ -5239,7 +5619,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:6da32844-b64c-8213-9424-879e3983aa30/@|<j",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "tp_management__live_trades",
@@ -5256,7 +5640,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:6da32844-b64c-8213-9424-879e3983aa30/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/PQkl",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -5392,7 +5780,11 @@
           "nullable": true,
           "sourcePropertyId": "yRxw",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:86532844-b64c-8322-9611-070f3874c7e0/yRxw",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "ticker",
@@ -5401,7 +5793,11 @@
           "nullable": true,
           "sourcePropertyId": "}FR{",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:86532844-b64c-8322-9611-070f3874c7e0/}FR{",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "created_time_2",
@@ -5500,7 +5896,11 @@
           "nullable": true,
           "sourcePropertyId": "S[wt",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/S[wt__a0b32844-b64c-82f1-862e-079eaaae97ea/YfUu",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "symbol",
@@ -5509,7 +5909,11 @@
           "nullable": true,
           "sourcePropertyId": "TOl\\",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/TOl\\__cb932844-b64c-83a2-9ae5-87aa4f204257/<Tud",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "symbols",
@@ -5578,7 +5982,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/\\>>e",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trade_mistakes__related_trade_mistakes",
@@ -5595,7 +6003,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/m`KI",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trade_mistakes__trades_stats",
@@ -5612,7 +6024,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/vcp?__ae732844-b64c-83ac-bc3d-877f1583856a/^{DJ",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trade_mistakes__live_trades",
@@ -5629,7 +6045,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/yQ;`__ae732844-b64c-83ac-bc3d-877f1583856a/^g{[",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -5686,7 +6106,11 @@
           "nullable": true,
           "sourcePropertyId": "@mGc",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:9bb32844-b64c-8390-80d1-87e029b14b20/@mGc__a0b32844-b64c-82f1-862e-079eaaae97ea/;>|h",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_r_r",
@@ -5805,7 +6229,11 @@
           "nullable": true,
           "sourcePropertyId": "yGEU",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:9bb32844-b64c-8390-80d1-87e029b14b20/yGEU__cb932844-b64c-83a2-9ae5-87aa4f204257/}Ai[",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "loss",
@@ -5844,7 +6272,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:9bb32844-b64c-8390-80d1-87e029b14b20/AfJK__ae732844-b64c-83ac-bc3d-877f1583856a/BTWG",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "news_impact__setting",
@@ -5861,7 +6293,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:9bb32844-b64c-8390-80d1-87e029b14b20/rPxj",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -5899,7 +6335,11 @@
           "nullable": true,
           "sourcePropertyId": ":XCv",
           "references": "trading_order_types",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/:XCv",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "loss",
@@ -5918,7 +6358,11 @@
           "nullable": true,
           "sourcePropertyId": "E|sd",
           "references": "news_impact",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/E|sd",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "outcomes",
@@ -5957,7 +6401,11 @@
           "nullable": true,
           "sourcePropertyId": "XOdT",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/XOdT",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "most_r_r",
@@ -5976,7 +6424,11 @@
           "nullable": true,
           "sourcePropertyId": "Zj|<",
           "references": "market_sessions",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/Zj|<",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "captured_r_r",
@@ -5995,7 +6447,11 @@
           "nullable": true,
           "sourcePropertyId": "\\bYd",
           "references": "entry_signal",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/\\bYd",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "win_loss_be_avg_streak",
@@ -6044,7 +6500,11 @@
           "nullable": true,
           "sourcePropertyId": "f^jG",
           "references": "time_frames",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/f^jG",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "bais",
@@ -6053,7 +6513,11 @@
           "nullable": true,
           "sourcePropertyId": "h}q>",
           "references": "bias",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/h}q>",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "performance",
@@ -6125,7 +6589,11 @@
           "nullable": true,
           "sourcePropertyId": "{HRU",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/{HRU",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "s_l_pips",
@@ -6164,7 +6632,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/UebD",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "entry_performance__sl_management",
@@ -6181,7 +6653,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/W|Lu",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "entry_performance__key_levels",
@@ -6198,7 +6674,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/Ymh`",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "entry_performance__tp_management",
@@ -6215,7 +6695,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/b[[b",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "entry_performance__all_trades_don_t_change",
@@ -6232,7 +6716,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/UtLc__e4f32844-b64c-83da-80e3-070e592f78a1/evkJ",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "entry_performance__market_conditions",
@@ -6249,7 +6737,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/e{\\J",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "entry_performance__confluences",
@@ -6266,7 +6758,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/tF^>",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "entry_performance__setting",
@@ -6283,7 +6779,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/vLnv",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -6350,7 +6850,11 @@
           "nullable": true,
           "sourcePropertyId": "W^Nv",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:00532844-b64c-83a4-99f4-078bcee4616e/W^Nv",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "name",
@@ -6379,7 +6883,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:00532844-b64c-83a4-99f4-078bcee4616e/GLWK",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "markets__symbols",
@@ -6396,7 +6904,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:00532844-b64c-83a4-99f4-078bcee4616e/On}Y__cb932844-b64c-83a2-9ae5-87aa4f204257/{CoE",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -6433,7 +6945,11 @@
           "nullable": true,
           "sourcePropertyId": "PXTa",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:ef332844-b64c-8317-bb9f-87e8cea56f3b/PXTa",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "checkbox",
@@ -6491,7 +7007,11 @@
           "nullable": true,
           "sourcePropertyId": "PXTa",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:afb32844-b64c-8389-aab5-07e641148104/PXTa",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "checkbox",
@@ -6549,7 +7069,11 @@
           "nullable": true,
           "sourcePropertyId": "m<OP",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:8e332844-b64c-823b-a029-07307a805230/m<OP",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "check",
@@ -6686,7 +7210,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:20532844-b64c-830a-a965-078d9564e365/}@:`__ae732844-b64c-83ac-bc3d-877f1583856a/lP{z",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -6733,7 +7261,11 @@
           "nullable": true,
           "sourcePropertyId": "BTWG",
           "references": "news_impact",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:9bb32844-b64c-8390-80d1-87e029b14b20/AfJK__ae732844-b64c-83ac-bc3d-877f1583856a/BTWG",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "position",
@@ -6755,7 +7287,11 @@
           "nullable": true,
           "sourcePropertyId": "Dj<V",
           "references": "trading_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/jfT@__ae732844-b64c-83ac-bc3d-877f1583856a/Dj<V",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "day",
@@ -6787,7 +7323,11 @@
           "nullable": true,
           "sourcePropertyId": "GnHd",
           "references": "setup_grade",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:54e32844-b64c-83e2-85e8-87b11b9c86fe/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/GnHd",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "weekly_report",
@@ -6796,7 +7336,11 @@
           "nullable": true,
           "sourcePropertyId": "Jvg@",
           "references": "weekly_report",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/Jvg@__b9e32844-b64c-8207-90a6-0765acd55916/gWa@",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "actual_rr_achieved_w_1_l_1_be_0",
@@ -6825,7 +7369,11 @@
           "nullable": true,
           "sourcePropertyId": "Tcs_",
           "references": "trading_order_types",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:5eb32844-b64c-835c-8643-8726933e231a/rBNc__ae732844-b64c-83ac-bc3d-877f1583856a/Tcs_",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "entry_performance",
@@ -6834,7 +7382,11 @@
           "nullable": true,
           "sourcePropertyId": "UtLc",
           "references": "entry_performance",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/UtLc__e4f32844-b64c-83da-80e3-070e592f78a1/evkJ",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "s_l_pips",
@@ -6873,7 +7425,11 @@
           "nullable": true,
           "sourcePropertyId": "`}wz",
           "references": "time_frames",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:43732844-b64c-8397-af0b-0788c4106852/ZQC@__ae732844-b64c-83ac-bc3d-877f1583856a/`}wz",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "fees",
@@ -6912,7 +7468,11 @@
           "nullable": true,
           "sourcePropertyId": "jGck",
           "references": "types_of_trades",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/jGck__c1332844-b64c-839c-bb3e-078af1de2437/s[=W",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "max_rr_reached",
@@ -6941,7 +7501,11 @@
           "nullable": true,
           "sourcePropertyId": "lP{z",
           "references": "bias",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:20532844-b64c-830a-a965-078d9564e365/}@:`__ae732844-b64c-83ac-bc3d-877f1583856a/lP{z",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "entry_exit_date",
@@ -6960,7 +7524,11 @@
           "nullable": true,
           "sourcePropertyId": "paAz",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/paAz__cb932844-b64c-83a2-9ae5-87aa4f204257/mUNL",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "model",
@@ -6969,7 +7537,11 @@
           "nullable": true,
           "sourcePropertyId": "peir",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/:Se=__ae732844-b64c-83ac-bc3d-877f1583856a/peir",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "session",
@@ -6978,7 +7550,11 @@
           "nullable": true,
           "sourcePropertyId": "tN>j",
           "references": "market_sessions",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:82b32844-b64c-8348-8f54-07554f4e4b82/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/tN>j",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "backtest",
@@ -7047,7 +7623,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/@@T~__e4f32844-b64c-83b1-8a90-87cf619cacfc/~R|t",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trades_files_screenshots",
@@ -7071,7 +7651,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:6da32844-b64c-8213-9424-879e3983aa30/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/PQkl",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trades__key_levels",
@@ -7088,7 +7672,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:18532844-b64c-83d4-8c4f-071b99d123d4/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/PqI~",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trades__confluences",
@@ -7105,7 +7693,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/B@Sf__ae732844-b64c-83ac-bc3d-877f1583856a/QzM=",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trades__leaderboard",
@@ -7122,7 +7714,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/Vv_p__b9232844-b64c-8315-b227-87888cf1b299/HSvB",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trades__mistakes",
@@ -7139,7 +7735,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/yQ;`__ae732844-b64c-83ac-bc3d-877f1583856a/^g{[",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trades__trade_mistakes_stats",
@@ -7156,7 +7756,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/vcp?__ae732844-b64c-83ac-bc3d-877f1583856a/^{DJ",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "trades__market_conditions",
@@ -7173,7 +7777,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/`snr__f5d32844-b64c-83da-bb11-07b9e5228135/`\\\\k",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trades__sl_management",
@@ -7190,7 +7798,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/mufL__b5732844-b64c-83dc-8bae-07ecdf5c400a/`\\\\k",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trades__entry_signal",
@@ -7207,7 +7819,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/v}La__dd132844-b64c-82bf-a07c-07e75ed68958/B@Sf",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "trades__bias_review",
@@ -7224,7 +7840,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/{:~j__fab32844-b64c-82e6-b60c-87f8b2ff0c43/Rqwc",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -7272,7 +7892,11 @@
           "nullable": true,
           "sourcePropertyId": "=ETv",
           "references": "trading_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/i`f[__d0432844-b64c-8342-8b97-07c590e3c0f4/=ETv",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "worst_trade",
@@ -7475,7 +8099,11 @@
           "nullable": true,
           "sourcePropertyId": "^<PL",
           "references": "trading_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:b9e32844-b64c-8207-90a6-0765acd55916/^<PL",
+          "unique": false,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "h_trades",
@@ -7534,7 +8162,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/Jvg@__b9e32844-b64c-8207-90a6-0765acd55916/gWa@",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "weekly_report__related_weekly_report_db",
@@ -7551,7 +8183,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:b9e32844-b64c-8207-90a6-0765acd55916/loNf",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "weekly_report_files_cover",
@@ -7596,7 +8232,11 @@
           "nullable": true,
           "sourcePropertyId": "=ETv",
           "references": "trading_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/:LRM__b7b32844-b64c-833d-bd1a-07202e0c1bb2/=ETv",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "worst_trade",
@@ -7769,7 +8409,11 @@
           "nullable": true,
           "sourcePropertyId": "=ETv",
           "references": "trading_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:3f532844-b64c-8360-8457-078c86896fbc/o|Xc__cff32844-b64c-827b-a3fc-07c7258d1de6/=ETv",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "worsttradeyr",
@@ -8077,7 +8721,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/Vv_p__b9232844-b64c-8315-b227-87888cf1b299/HSvB",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "leaderboard__related_leaderboard",
@@ -8094,7 +8742,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:b9232844-b64c-8315-b227-87888cf1b299/ZJCQ",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -8347,7 +8999,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:e4f32844-b64c-83b1-8a90-87cf619cacfc/RZgJ",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "psychology_tracker__trades_3",
@@ -8364,7 +9020,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/@@T~__e4f32844-b64c-83b1-8a90-87cf619cacfc/~R|t",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -8402,7 +9062,11 @@
           "nullable": true,
           "sourcePropertyId": ">Cf{",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:1fa32844-b64c-83ac-ba77-075aceb4b619/>Cf{__cb932844-b64c-83a2-9ae5-87aa4f204257/I`V|",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "h_trades_be",
@@ -8451,7 +9115,11 @@
           "nullable": true,
           "sourcePropertyId": "yvFk",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:1fa32844-b64c-83ac-ba77-075aceb4b619/yvFk__a0b32844-b64c-82f1-862e-079eaaae97ea/lYa_",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "year",
@@ -8480,7 +9148,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1fa32844-b64c-83ac-ba77-075aceb4b619/rUS>",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -8558,7 +9230,11 @@
           "nullable": true,
           "sourcePropertyId": "gEi|",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:8f232844-b64c-83e5-a1fe-87e82ff64a8e/gEi|__cb932844-b64c-83a2-9ae5-87aa4f204257/luml",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "model",
@@ -8567,7 +9243,11 @@
           "nullable": true,
           "sourcePropertyId": "kgBn",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:8f232844-b64c-83e5-a1fe-87e82ff64a8e/kgBn__a0b32844-b64c-82f1-862e-079eaaae97ea/wvZ{",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "month",
@@ -8596,7 +9276,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:8f232844-b64c-83e5-a1fe-87e82ff64a8e/yJUL",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -8694,7 +9378,11 @@
           "nullable": true,
           "sourcePropertyId": "mF~A",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/Y}oN__f0132844-b64c-825e-b497-073a71997b4f/mF~A",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "h_trades_be",
@@ -8713,7 +9401,11 @@
           "nullable": true,
           "sourcePropertyId": "u[^?",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:cb932844-b64c-83a2-9ae5-87aa4f204257/Uda;__f0132844-b64c-825e-b497-073a71997b4f/u[^?",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "outcomes",
@@ -8772,7 +9464,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:f0132844-b64c-825e-b497-073a71997b4f/zEeM",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -8870,7 +9566,11 @@
           "nullable": true,
           "sourcePropertyId": "WSIE",
           "references": "symbols",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:cb932844-b64c-83a2-9ae5-87aa4f204257/>hjP__fd432844-b64c-824f-a257-0717db958f4e/WSIE",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "average_r_r",
@@ -8929,7 +9629,11 @@
           "nullable": true,
           "sourcePropertyId": "}B>L",
           "references": "models",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/eX{p__fd432844-b64c-824f-a257-0717db958f4e/}B>L",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "hours",
@@ -8958,7 +9662,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:fd432844-b64c-824f-a257-0717db958f4e/swqI",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -9092,7 +9800,11 @@
           "nullable": true,
           "sourcePropertyId": "mA>u",
           "references": "books_stats",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:5de32844-b64c-8322-896c-872977ee245f/M}Ys__63b32844-b64c-826a-b184-87803975f863/mA>u",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "rating",
@@ -9117,7 +9829,11 @@
           "nullable": true,
           "sourcePropertyId": "n|l<",
           "references": "book_authors",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:30632844-b64c-820b-ab48-07272fe4c474/ASfe__63b32844-b64c-826a-b184-87803975f863/n|l<",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "yearly_reading_goal",
@@ -9166,7 +9882,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:63b32844-b64c-826a-b184-87803975f863/<V`:__ab432844-b64c-8307-924a-873ae1e577bb/WymG",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "books_files_cover_image",
@@ -9190,7 +9910,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:63b32844-b64c-826a-b184-87803975f863/dvs[__daa32844-b64c-82e0-a0f6-07daef62f863/S;?R",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -9257,7 +9981,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:63b32844-b64c-826a-b184-87803975f863/<V`:__ab432844-b64c-8307-924a-873ae1e577bb/WymG",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -9324,7 +10052,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:30632844-b64c-820b-ab48-07272fe4c474/ASfe__63b32844-b64c-826a-b184-87803975f863/n|l<",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "book_authors_files_image",
@@ -9408,7 +10140,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:63b32844-b64c-826a-b184-87803975f863/dvs[__daa32844-b64c-82e0-a0f6-07daef62f863/S;?R",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -9476,7 +10212,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:5de32844-b64c-8322-896c-872977ee245f/GViu",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "books_stats__books",
@@ -9493,7 +10233,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:5de32844-b64c-8322-896c-872977ee245f/M}Ys__63b32844-b64c-826a-b184-87803975f863/mA>u",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -9560,7 +10304,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:82c32844-b64c-83ec-bf92-878c8c37790a/HBy@__d0232844-b64c-8375-8a55-87cb6d496503/Ab;h",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -9627,7 +10375,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:81732844-b64c-83d7-a883-875cfbd8934a/dcWe__82c32844-b64c-83ec-bf92-878c8c37790a/TV\\C",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -9714,7 +10466,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:82c32844-b64c-83ec-bf92-878c8c37790a/HBy@__d0232844-b64c-8375-8a55-87cb6d496503/Ab;h",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "resources_items__type",
@@ -9731,7 +10487,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:81732844-b64c-83d7-a883-875cfbd8934a/dcWe__82c32844-b64c-83ec-bf92-878c8c37790a/TV\\C",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "resources_items_files_file_attachment",
@@ -9825,7 +10585,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:39632844-b64c-82a4-b69c-07c446493cdc/hO]~__8bc32844-b64c-82c4-88d7-072402c8ccbd/\\?i_",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "notebooks_files_cover",
@@ -9895,7 +10659,11 @@
           "nullable": true,
           "sourcePropertyId": "f?eD",
           "references": "note_type",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:24a32844-b64c-8221-b226-07e29e84f2fe/wX{n__39632844-b64c-82a4-b69c-07c446493cdc/f?eD",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "notebook",
@@ -9904,7 +10672,11 @@
           "nullable": true,
           "sourcePropertyId": "hO]~",
           "references": "notebooks",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:39632844-b64c-82a4-b69c-07c446493cdc/hO]~__8bc32844-b64c-82c4-88d7-072402c8ccbd/\\?i_",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "created_time",
@@ -9992,7 +10764,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:24a32844-b64c-8221-b226-07e29e84f2fe/wX{n__39632844-b64c-82a4-b69c-07c446493cdc/f?eD",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -10078,7 +10854,11 @@
           "nullable": true,
           "sourcePropertyId": "S`bT",
           "references": "task_tags_database",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:be532844-b64c-83c9-8547-87574165e68a/S`bT__d9f32844-b64c-8243-993b-87452d7047b0/swnF",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "p",
@@ -10265,7 +11045,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:be532844-b64c-83c9-8547-87574165e68a/S`bT__d9f32844-b64c-8243-993b-87452d7047b0/swnF",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -10441,7 +11225,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:89032844-b64c-8302-8e1e-87ae6d99a5ca/Ecll__e1532844-b64c-828d-a95f-87e940c1fd4d/Siwt",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "habits__habits_setting",
@@ -10458,7 +11246,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:89032844-b64c-8302-8e1e-87ae6d99a5ca/rKJq",
+          "createTable": true,
+          "oppositeCardinality": "unresolved",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -10525,7 +11317,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:89032844-b64c-8302-8e1e-87ae6d99a5ca/Ecll__e1532844-b64c-828d-a95f-87e940c1fd4d/Siwt",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -10739,7 +11535,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:78432844-b64c-830a-9240-87c803518341/dp`S__a3a32844-b64c-82ff-8df2-0775e7508b45/<L]g",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "goals_tracker__areas",
@@ -10756,7 +11556,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:49732844-b64c-820a-b668-87e4e9b7f9ec/:o@r__a3a32844-b64c-82ff-8df2-0775e7508b45/l_d\\",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -10837,7 +11641,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:78432844-b64c-830a-9240-87c803518341/dp`S__a3a32844-b64c-82ff-8df2-0775e7508b45/<L]g",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -10914,7 +11722,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:49732844-b64c-820a-b668-87e4e9b7f9ec/:o@r__a3a32844-b64c-82ff-8df2-0775e7508b45/l_d\\",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -11022,7 +11834,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/:<Sf__a8332844-b64c-8214-9060-8751c3e39f0a/PM]d",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         },
         {
           "table": "finance_accounts__incomes",
@@ -11039,7 +11855,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/QkDC__9a832844-b64c-8264-a17d-87cd05af9f5d/~L;=",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "finance_accounts__account_transfers_in",
@@ -11056,7 +11876,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/ayTH__d3332844-b64c-834f-96c3-07ec39d083df/nNQz",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "finance_accounts__expenses",
@@ -11073,7 +11897,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/stny__3ff32844-b64c-82ff-aa87-079c6b9e1371/~L;=",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         },
         {
           "table": "finance_accounts__account_transfers_out",
@@ -11090,7 +11918,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/~qJS__d3332844-b64c-834f-96c3-07ec39d083df/X=lD",
+          "createTable": false,
+          "oppositeCardinality": "0..1",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -11148,7 +11980,11 @@
           "nullable": true,
           "sourcePropertyId": "~L;=",
           "references": "finance_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/stny__3ff32844-b64c-82ff-aa87-079c6b9e1371/~L;=",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "name",
@@ -11177,7 +12013,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:3ff32844-b64c-82ff-aa87-079c6b9e1371/CJON__40c32844-b64c-82aa-8483-0738b15178be/Y;hX",
+          "createTable": true,
+          "oppositeCardinality": "0..N",
+          "revision03R": "This is the single junction for the relationship."
         }
       ],
       "indexes": [
@@ -11247,7 +12087,11 @@
           "nullable": true,
           "sourcePropertyId": "~L;=",
           "references": "finance_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/QkDC__9a832844-b64c-8264-a17d-87cd05af9f5d/~L;=",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "name",
@@ -11366,7 +12210,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:3ff32844-b64c-82ff-aa87-079c6b9e1371/CJON__40c32844-b64c-82aa-8483-0738b15178be/Y;hX",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -11414,7 +12262,11 @@
           "nullable": true,
           "sourcePropertyId": "X=lD",
           "references": "finance_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/~qJS__d3332844-b64c-834f-96c3-07ec39d083df/X=lD",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "date",
@@ -11433,7 +12285,11 @@
           "nullable": true,
           "sourcePropertyId": "nNQz",
           "references": "finance_accounts",
-          "cardinality": "at_most_one"
+          "cardinality": "0..1",
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/ayTH__d3332844-b64c-834f-96c3-07ec39d083df/nNQz",
+          "unique": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Foreign key retained only on the property whose limit is 1."
         },
         {
           "name": "name",
@@ -11566,7 +12422,11 @@
           "unique": [
             "source_id",
             "target_id"
-          ]
+          ],
+          "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/:<Sf__a8332844-b64c-8214-9060-8751c3e39f0a/PM]d",
+          "createTable": false,
+          "oppositeCardinality": "0..N",
+          "revision03R": "Do not create this table. The relationship is stored by the foreign key or by the other property's junction."
         }
       ],
       "indexes": [
@@ -11668,5 +12528,9 @@
         "structural_spacer"
       ]
     }
-  ]
+  ],
+  "schemaVersion": "prompt-03r",
+  "revision": "03-R",
+  "authoritativeRelationships": "exports/relation-cardinality.json",
+  "relationStorageRevision": "A reciprocal pair uses one foreign key or one junction. createTable false means the Prompt 03 junction duplicated that relationship and must not be created."
 }

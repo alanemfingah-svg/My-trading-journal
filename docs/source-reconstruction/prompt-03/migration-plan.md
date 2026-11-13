@@ -60,11 +60,11 @@ Acceptance: the tests in `test-and-parity-plan.md` pass on synthetic rows. Style
 
 ## Package F — Remaining relations and the rollup
 
-Objective: junction tables for unrestricted relations whose targets exist, and the Task-Tags count rollup.
+Objective: the 60 junctions and the inverse mappings in `exports/relation-cardinality.json`, plus the Task-Tags count rollup. Do not create a junction whose `createTable` flag is false.
 
-Dependencies: both sides of each relation. Skip the five unresolved targets.
+Dependencies: both verified sides of each reciprocal pair. Skip the five unresolved targets. For a one-sided relation, implement the known side and leave the opposite maximum unenforced.
 
-Acceptance: a limit of 1 cannot store two targets. The rollup count matches a fixture.
+Acceptance: `Trades.Account` and `Accounts.Live Trades` share one foreign key. A limit of 1 cannot store two targets. The rollup count matches a fixture.
 
 ## Package G — Derived statistics and reports
 

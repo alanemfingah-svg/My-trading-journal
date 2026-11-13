@@ -19,11 +19,14 @@ This is a constrained interpreter plus a small set of native function implementa
 
 ## Semantics the interpreter must preserve
 
-- Null and `empty()` behave as in the source formulas. An empty numeric input does not become zero unless the expression says so.
+- Property tokens resolve by collection id plus property id. An unqualified name is never the identity. Revision 03-R recorded this in `exports/formula-dependencies.json`.
+- `empty(0)`, `empty("")`, and `empty([])` are true. A stored zero is empty when a formula calls `empty()`. A blank value does not become zero unless the expression says so. Other functions have no documented null result. `[PARTIALLY KNOWN]`
 - `ifs` and `if` keep source branch order.
-- Relations use `map`, `filter`, `flat`, and `first` over linked rows.
-- Dates use the source unit strings, including `"minutes"` and `"dddd"`.
-- Display formatting stays attached to the display value. A styled string is never summed.
+- Relations use `map`, `filter`, `flat`, and `first` over linked rows. `map` exposes `current` and a zero-based `index`.
+- Dates use the source unit strings, including `"minutes"` and `"dddd"`. `week()` is the ISO week. `day()` is Monday=1 through Sunday=7 and is not `#Day`.
+- The workspace timezone was not read. Date display stays unresolved until an explicit zone is chosen.
+- `style`, `format`, `formatDate`, and `formatNumber` are display text. A styled string is never summed.
+- `sqrt`, `mean`, `median`, and division are not exact-decimal money operations. Money stays on the foundation `Decimal` type.
 
 ## Critical Trades formulas
 

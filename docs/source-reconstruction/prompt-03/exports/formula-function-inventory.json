@@ -1,1213 +1,1290 @@
 {
-  "functionCount": 59,
+  "schemaVersion": "prompt-03r",
+  "revision": "03-R",
+  "functionCount": 60,
+  "previousFunctionCount": 59,
+  "countChange": "week was present as .week() and was omitted from the Prompt 03 inventory. String literals such as \"Profit (\" are not functions.",
+  "verificationDate": "2026-11-13",
+  "officialDocumentation": "https://www.notion.com/help/formula-syntax retrieved 2026-11-13",
+  "implementationStatus": "partially_known",
   "functions": [
-    {
-      "name": "filter",
-      "family": "arrays",
-      "occurrences": 1073,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "map",
-      "family": "arrays",
-      "occurrences": 1034,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "style",
-      "family": "styling",
-      "occurrences": 978,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        }
-      ],
-      "androidFaithful": false,
-      "note": "style changes presentation and must not become the numeric value."
-    },
-    {
-      "name": "not",
-      "family": "boolean",
-      "occurrences": 835,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "Net PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "Current Balance"
-        },
-        {
-          "database": "Accounts",
-          "property": "Current Balance"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "empty",
-      "family": "boolean",
-      "occurrences": 766,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Goal"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "first",
-      "family": "arrays",
-      "occurrences": 734,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "Net PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "Initial Balance"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Year / Worst-Trade"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "if",
-      "family": "conditional",
-      "occurrences": 648,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "length",
-      "family": "arrays",
-      "occurrences": 635,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "lets",
-      "family": "binding",
-      "occurrences": 507,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Current Balance"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "format",
-      "family": "formatting",
-      "occurrences": 444,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "round",
-      "family": "arithmetic",
-      "occurrences": 347,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "flat",
-      "family": "arrays",
-      "occurrences": 321,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "contains",
-      "family": "text",
-      "occurrences": 281,
-      "examples": [
-        {
-          "database": "Entry Performance",
-          "property": "S/L PIPS"
-        },
-        {
-          "database": "Weekly Report",
-          "property": "PnL"
-        },
-        {
-          "database": "Weekly Report",
-          "property": "PnL"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "formatDate",
-      "family": "dates",
-      "occurrences": 268,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!Today / RR"
-        },
-        {
-          "database": "Accounts",
-          "property": "!Today / RR"
-        },
-        {
-          "database": "Accounts",
-          "property": "!Today / WR"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "sum",
-      "family": "statistical",
-      "occurrences": 249,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "or",
-      "family": "boolean",
-      "occurrences": 231,
-      "examples": [
-        {
-          "database": "Symbols",
-          "property": "Total R/R"
-        },
-        {
-          "database": "Symbols",
-          "property": "Loss"
-        },
-        {
-          "database": "Symbols",
-          "property": "Profit"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "and",
-      "family": "boolean",
-      "occurrences": 226,
-      "examples": [
-        {
-          "database": "Symbols",
-          "property": "Total R/R"
-        },
-        {
-          "database": "Symbols",
-          "property": "Loss"
-        },
-        {
-          "database": "Symbols",
-          "property": "Profit"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "ifs",
-      "family": "conditional",
-      "occurrences": 224,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Accounts",
-          "property": "Goal Progress"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "mean",
-      "family": "statistical",
-      "occurrences": 190,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "last",
-      "family": "arrays",
-      "occurrences": 173,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!This Year / Best-Trade"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Month / Best-Trade"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Year / Best-Month"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "sort",
-      "family": "arrays",
-      "occurrences": 161,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        },
-        {
-          "database": "Accounts",
-          "property": "Net PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "Initial Balance"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "join",
-      "family": "text",
-      "occurrences": 140,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!This Year / Models"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Month / Models"
-        },
-        {
-          "database": "Symbols",
-          "property": "Win / Loss / BE > Avg Streak"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "unique",
-      "family": "arrays",
-      "occurrences": 125,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!This Year / Models"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Year / Best-Month"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Month / Models"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "floor",
-      "family": "arithmetic",
-      "occurrences": 118,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "Goal Progress"
-        },
-        {
-          "database": "Symbols",
-          "property": "Average Trade Duration"
-        },
-        {
-          "database": "Symbols",
-          "property": "Average Trade Duration"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "reverse",
-      "family": "arrays",
-      "occurrences": 104,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "Initial Balance"
-        },
-        {
-          "database": "Trade Mistakes",
-          "property": "Models > Count (WR%)"
-        },
-        {
-          "database": "Trade Mistakes",
-          "property": "Symbols"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "slice",
-      "family": "arrays",
-      "occurrences": 94,
-      "examples": [
-        {
-          "database": "LeaderBoard",
-          "property": "R/R"
-        },
-        {
-          "database": "LeaderBoard",
-          "property": "R/R"
-        },
-        {
-          "database": "LeaderBoard",
-          "property": "R/R"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "dateStart",
-      "family": "dates",
-      "occurrences": 92,
-      "examples": [
-        {
-          "database": "Models",
-          "property": "Statistical Edge"
-        },
-        {
-          "database": "Models",
-          "property": "Statistical Edge"
-        },
-        {
-          "database": "Models",
-          "property": "Statistical Edge"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "dateEnd",
-      "family": "dates",
-      "occurrences": 87,
-      "examples": [
-        {
-          "database": "Models",
-          "property": "Statistical Edge"
-        },
-        {
-          "database": "Models",
-          "property": "Statistical Edge"
-        },
-        {
-          "database": "Models",
-          "property": "Statistical Edge"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "now",
-      "family": "dates",
-      "occurrences": 85,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!Today / RR"
-        },
-        {
-          "database": "Accounts",
-          "property": "!Today / WR"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Month / WR"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "formatNumber",
-      "family": "formatting",
-      "occurrences": 81,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Current Balance"
-        },
-        {
-          "database": "Accounts",
-          "property": "Goal Progress"
-        },
-        {
-          "database": "Accounts",
-          "property": "Net PnL"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "includes",
-      "family": "arrays",
-      "occurrences": 73,
-      "examples": [
-        {
-          "database": "Trade Mistakes",
-          "property": "Models > Count (WR%)"
-        },
-        {
-          "database": "Trade Mistakes",
-          "property": "Models > Count (WR%)"
-        },
-        {
-          "database": "Trade Mistakes",
-          "property": "Symbols"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "split",
-      "family": "text",
-      "occurrences": 68,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!This Year / Best-Month"
-        },
-        {
-          "database": "Symbols",
-          "property": "Win / Loss / BE > Avg Streak"
-        },
-        {
-          "database": "Symbols",
-          "property": "Win / Loss / BE > Avg Streak"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "every",
-      "family": "arrays",
-      "occurrences": 65,
-      "examples": [
-        {
-          "database": "Entry Performance",
-          "property": "Loss"
-        },
-        {
-          "database": "Entry Performance",
-          "property": "Loss"
-        },
-        {
-          "database": "Entry Performance",
-          "property": "Loss"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "replaceAll",
-      "family": "text",
-      "occurrences": 63,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!Today / Current-Balance"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Month / Current-Balance"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Year / Current-Balance"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
     {
       "name": "abs",
       "family": "arithmetic",
       "occurrences": 57,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "In/Out"
-        }
+      "prefixOccurrences": 57,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
       ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
+      "argumentPattern": "one number",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic abs call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
     },
     {
-      "name": "dateBetween",
-      "family": "dates",
-      "occurrences": 32,
-      "examples": [
-        {
-          "database": "Models",
-          "property": "Statistical Edge"
-        },
-        {
-          "database": "Models",
-          "property": "Average SL (Pips)"
-        },
-        {
-          "database": "Models",
-          "property": "Lossing Streaks"
-        }
+      "name": "and",
+      "family": "logic",
+      "occurrences": 226,
+      "prefixOccurrences": 226,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
       ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "let",
-      "family": "binding",
-      "occurrences": 26,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        },
-        {
-          "database": "Accounts",
-          "property": "Current Balance"
-        },
-        {
-          "database": "Symbols",
-          "property": "Average Trade Duration"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
+      "argumentPattern": "two or more booleans",
+      "returnType": "boolean",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic and call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
     },
     {
       "name": "at",
-      "family": "arrays",
+      "family": "array",
       "occurrences": 19,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        }
+      "prefixOccurrences": 0,
+      "methodOccurrences": 19,
+      "observedSyntax": [
+        "method()"
       ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "toNumber",
-      "family": "arithmetic",
-      "occurrences": 18,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "Goal Progress"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Year / Best-Month"
-        },
-        {
-          "database": "Models",
-          "property": "Performance Summary"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "dateSubtract",
-      "family": "dates",
-      "occurrences": 17,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!This Month / PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Month / PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Year / PnL"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "parseDate",
-      "family": "dates",
-      "occurrences": 17,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!Today / PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "!Today / PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Month / PnL"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "substring",
-      "family": "text",
-      "occurrences": 14,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "Goal Progress"
-        },
-        {
-          "database": "Accounts",
-          "property": "Goal Progress"
-        },
-        {
-          "database": "Books",
-          "property": "Progress (%)"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
+      "argumentPattern": "list and index",
+      "returnType": "element, or empty when out of range is not separately specified",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic at call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
     },
     {
       "name": "ceil",
       "family": "arithmetic",
       "occurrences": 12,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "Goal Progress"
-        },
-        {
-          "database": "Bias STATS / Current Month",
-          "property": "Current?"
-        },
-        {
-          "database": "Bias STATS / Current Month",
-          "property": "Total Bias Reviews"
-        }
+      "prefixOccurrences": 12,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
       ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "dateAdd",
-      "family": "dates",
-      "occurrences": 12,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!This Month / PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Month / PnL"
-        },
-        {
-          "database": "Accounts",
-          "property": "!This Year / PnL"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "repeat",
-      "family": "text",
-      "occurrences": 10,
-      "examples": [
-        {
-          "database": "LeaderBoard",
-          "property": "R/R"
-        },
-        {
-          "database": "LeaderBoard",
-          "property": "Winning"
-        },
-        {
-          "database": "LeaderBoard",
-          "property": "W Streak"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "today",
-      "family": "dates",
-      "occurrences": 9,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "!Date Today"
-        },
-        {
-          "database": "Accounts",
-          "property": "!Date Today"
-        },
-        {
-          "database": "Accounts",
-          "property": "!Date This Month"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "date",
-      "family": "dates",
-      "occurrences": 8,
-      "examples": [
-        {
-          "database": "Bias STATS / Current Month",
-          "property": "Current?"
-        },
-        {
-          "database": "Bias STATS / Current Month",
-          "property": "Total Bias Reviews"
-        },
-        {
-          "database": "Bias STATS / Current Month",
-          "property": "Wrong Bias Reviews"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "month",
-      "family": "dates",
-      "occurrences": 8,
-      "examples": [
-        {
-          "database": "Weekly Report",
-          "property": "PnL"
-        },
-        {
-          "database": "Weekly Report",
-          "property": "PnL"
-        },
-        {
-          "database": "Weekly Report",
-          "property": "PnL"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "year",
-      "family": "dates",
-      "occurrences": 8,
-      "examples": [
-        {
-          "database": "Weekly Report",
-          "property": "PnL"
-        },
-        {
-          "database": "Weekly Report",
-          "property": "PnL"
-        },
-        {
-          "database": "Weekly Report",
-          "property": "PnL"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "max",
-      "family": "statistical",
-      "occurrences": 5,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        },
-        {
-          "database": "Accounts",
-          "property": "!Today / Best-Trade"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "min",
-      "family": "statistical",
-      "occurrences": 4,
-      "examples": [
-        {
-          "database": "Advance Report",
-          "property": "Largest & Average P/L"
-        },
-        {
-          "database": "Advance Report",
-          "property": "Drawdown"
-        },
-        {
-          "database": "Accounts",
-          "property": "!Today / Worst-Trade"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "mod",
-      "family": "arithmetic",
-      "occurrences": 4,
-      "examples": [
-        {
-          "database": "Models",
-          "property": "Average Trades Duration"
-        },
-        {
-          "database": "Models",
-          "property": "Average Trades Duration"
-        },
-        {
-          "database": "Models",
-          "property": "Average Trades Duration"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "day",
-      "family": "dates",
-      "occurrences": 3,
-      "examples": [
-        {
-          "database": "Weekly Report",
-          "property": "week"
-        },
-        {
-          "database": "Habits",
-          "property": "This Year"
-        },
-        {
-          "database": "Habits",
-          "property": "This Week"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "multiply",
-      "family": "arithmetic",
-      "occurrences": 3,
-      "examples": [
-        {
-          "database": "Task-Tags DataBase",
-          "property": "Hours"
-        },
-        {
-          "database": "FinanceTracker / Accounts",
-          "property": "Current Balance"
-        },
-        {
-          "database": "FinanceTracker / Accounts",
-          "property": "outAmout"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "replace",
-      "family": "text",
-      "occurrences": 2,
-      "examples": [
-        {
-          "database": "Accounts",
-          "property": "Net PnL"
-        },
-        {
-          "database": "Models",
-          "property": "Performance Summary"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
-    },
-    {
-      "name": "sqrt",
-      "family": "arithmetic",
-      "occurrences": 2,
-      "examples": [
-        {
-          "database": "Models",
-          "property": "Performance Summary"
-        },
-        {
-          "database": "Models",
-          "property": "Performance Summary"
-        }
-      ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
+      "argumentPattern": "one number",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": "Official numeric examples use ordinary decimal results, including a non-terminating square root. Money values stay exact decimal text. These functions are not money-safe without a later rounding contract.",
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic ceil call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
     },
     {
       "name": "concat",
-      "family": "text",
+      "family": "array",
       "occurrences": 1,
-      "examples": [
-        {
-          "database": "Habits",
-          "property": "Streak"
-        }
+      "prefixOccurrences": 0,
+      "methodOccurrences": 1,
+      "observedSyntax": [
+        "method()"
       ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
+      "argumentPattern": "two or more lists",
+      "returnType": "list",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic concat call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "contains",
+      "family": "text",
+      "occurrences": 281,
+      "prefixOccurrences": 264,
+      "methodOccurrences": 17,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "value and search text",
+      "returnType": "boolean",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic contains call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "date",
+      "family": "date",
+      "occurrences": 8,
+      "prefixOccurrences": 7,
+      "methodOccurrences": 1,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "one date",
+      "returnType": "number, day of month 1-31",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic date call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "dateAdd",
+      "family": "date",
+      "occurrences": 12,
+      "prefixOccurrences": 3,
+      "methodOccurrences": 9,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "date, amount, unit",
+      "returnType": "date",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic dateAdd call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "dateBetween",
+      "family": "date",
+      "occurrences": 32,
+      "prefixOccurrences": 31,
+      "methodOccurrences": 1,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "start date, end date, unit",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic dateBetween call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "dateEnd",
+      "family": "date",
+      "occurrences": 87,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 87,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "date or date range",
+      "returnType": "date",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic dateEnd call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "dateStart",
+      "family": "date",
+      "occurrences": 92,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 92,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "date or date range",
+      "returnType": "date",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic dateStart call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "dateSubtract",
+      "family": "date",
+      "occurrences": 17,
+      "prefixOccurrences": 7,
+      "methodOccurrences": 10,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "date, amount, unit",
+      "returnType": "date",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic dateSubtract call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "day",
+      "family": "date",
+      "occurrences": 3,
+      "prefixOccurrences": 3,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "one date",
+      "returnType": "number, 1 Monday through 7 Sunday",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic day call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
     },
     {
       "name": "divide",
       "family": "arithmetic",
       "occurrences": 1,
-      "examples": [
-        {
-          "database": "Task-Tags DataBase",
-          "property": "Hours"
-        }
+      "prefixOccurrences": 0,
+      "methodOccurrences": 1,
+      "observedSyntax": [
+        "method()"
       ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
+      "argumentPattern": "two numbers",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": "Official numeric examples use ordinary decimal results, including a non-terminating square root. Money values stay exact decimal text. These functions are not money-safe without a later rounding contract.",
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic divide call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "empty",
+      "family": "logic",
+      "occurrences": 766,
+      "prefixOccurrences": 8,
+      "methodOccurrences": 758,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "one value",
+      "returnType": "boolean",
+      "valueRole": "calculation",
+      "nullBehavior": "Official page: empty is true for 0, empty text, and an empty list. A stored zero is therefore empty. This is source semantics, not an Android shortcut.",
+      "emptyArrayBehavior": "empty([]) is true.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic empty call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "every",
+      "family": "array",
+      "occurrences": 65,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 65,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "list and condition",
+      "returnType": "boolean",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic every call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "filter",
+      "family": "array",
+      "occurrences": 1073,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 1073,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "list and condition",
+      "returnType": "list",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic filter call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "first",
+      "family": "array",
+      "occurrences": 734,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 734,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one list",
+      "returnType": "first element",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic first call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "flat",
+      "family": "array",
+      "occurrences": 321,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 321,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one list",
+      "returnType": "list",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic flat call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "floor",
+      "family": "arithmetic",
+      "occurrences": 118,
+      "prefixOccurrences": 118,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "one number",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": "Official numeric examples use ordinary decimal results, including a non-terminating square root. Money values stay exact decimal text. These functions are not money-safe without a later rounding contract.",
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic floor call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "format",
+      "family": "formatting",
+      "occurrences": 444,
+      "prefixOccurrences": 368,
+      "methodOccurrences": 76,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "one value",
+      "returnType": "text",
+      "valueRole": "formatting",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic format call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "formatDate",
+      "family": "formatting",
+      "occurrences": 268,
+      "prefixOccurrences": 24,
+      "methodOccurrences": 244,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "date and format string",
+      "returnType": "text",
+      "valueRole": "formatting",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic formatDate call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "formatNumber",
+      "family": "formatting",
+      "occurrences": 81,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 81,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "number, format, optional decimals",
+      "returnType": "text",
+      "valueRole": "formatting",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic formatNumber call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "if",
+      "family": "logic",
+      "occurrences": 648,
+      "prefixOccurrences": 648,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "condition, then value, else value",
+      "returnType": "type of the selected branch",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic if call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "ifs",
+      "family": "logic",
+      "occurrences": 224,
+      "prefixOccurrences": 224,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "condition/value pairs and an optional final else",
+      "returnType": "type of the selected branch",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic ifs call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "includes",
+      "family": "array",
+      "occurrences": 73,
+      "prefixOccurrences": 4,
+      "methodOccurrences": 69,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "list and value",
+      "returnType": "boolean",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic includes call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "join",
+      "family": "text",
+      "occurrences": 140,
+      "prefixOccurrences": 51,
+      "methodOccurrences": 89,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "list and separator",
+      "returnType": "text",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic join call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "last",
+      "family": "array",
+      "occurrences": 173,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 173,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one list",
+      "returnType": "last element",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic last call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "length",
+      "family": "text",
+      "occurrences": 635,
+      "prefixOccurrences": 1,
+      "methodOccurrences": 634,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "text or list",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "length of a three-item list is 3. The empty-list result is not given as a separate example.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic length call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "let",
+      "family": "binding",
+      "occurrences": 26,
+      "prefixOccurrences": 26,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "name, value, expression",
+      "returnType": "type of the expression",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic let call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "lets",
+      "family": "binding",
+      "occurrences": 507,
+      "prefixOccurrences": 507,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "repeated name/value pairs, then expression",
+      "returnType": "type of the expression",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic lets call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "map",
+      "family": "array",
+      "occurrences": 1034,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 1034,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "list and expression; current and index are in scope",
+      "returnType": "list",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic map call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "max",
+      "family": "arithmetic",
+      "occurrences": 5,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 5,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "numbers or a list",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic max call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "mean",
+      "family": "arithmetic",
+      "occurrences": 190,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 190,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "numbers or a list",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": "Official numeric examples use ordinary decimal results, including a non-terminating square root. Money values stay exact decimal text. These functions are not money-safe without a later rounding contract.",
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic mean call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
     },
     {
       "name": "median",
-      "family": "statistical",
+      "family": "arithmetic",
       "occurrences": 1,
-      "examples": [
-        {
-          "database": "Models",
-          "property": "%Risk"
-        }
+      "prefixOccurrences": 0,
+      "methodOccurrences": 1,
+      "observedSyntax": [
+        "method()"
       ],
-      "androidFaithful": true,
-      "note": "Implement with Notion null semantics. Do not use eval."
+      "argumentPattern": "numbers or a list",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": "Official numeric examples use ordinary decimal results, including a non-terminating square root. Money values stay exact decimal text. These functions are not money-safe without a later rounding contract.",
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic median call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "min",
+      "family": "arithmetic",
+      "occurrences": 4,
+      "prefixOccurrences": 1,
+      "methodOccurrences": 3,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "numbers or a list",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic min call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "mod",
+      "family": "arithmetic",
+      "occurrences": 4,
+      "prefixOccurrences": 4,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "two numbers",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic mod call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "month",
+      "family": "date",
+      "occurrences": 8,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 8,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one date",
+      "returnType": "number 1-12",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic month call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "multiply",
+      "family": "arithmetic",
+      "occurrences": 3,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 3,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "two numbers",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": "Official numeric examples use ordinary decimal results, including a non-terminating square root. Money values stay exact decimal text. These functions are not money-safe without a later rounding contract.",
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic multiply call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "not",
+      "family": "logic",
+      "occurrences": 835,
+      "prefixOccurrences": 835,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "one boolean",
+      "returnType": "boolean",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic not call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "now",
+      "family": "date",
+      "occurrences": 85,
+      "prefixOccurrences": 85,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "no arguments",
+      "returnType": "date and time",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic now call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "or",
+      "family": "logic",
+      "occurrences": 231,
+      "prefixOccurrences": 231,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "two or more booleans",
+      "returnType": "boolean",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic or call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "parseDate",
+      "family": "date",
+      "occurrences": 17,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 17,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "ISO 8601 text",
+      "returnType": "date",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic parseDate call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "repeat",
+      "family": "text",
+      "occurrences": 10,
+      "prefixOccurrences": 9,
+      "methodOccurrences": 1,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "text and count",
+      "returnType": "text",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic repeat call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "replace",
+      "family": "text",
+      "occurrences": 2,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 2,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "text, regular expression, replacement",
+      "returnType": "text",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic replace call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "replaceAll",
+      "family": "text",
+      "occurrences": 63,
+      "prefixOccurrences": 3,
+      "methodOccurrences": 60,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "text, regular expression, replacement",
+      "returnType": "text",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic replaceAll call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "reverse",
+      "family": "array",
+      "occurrences": 104,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 104,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one list",
+      "returnType": "list",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic reverse call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "round",
+      "family": "arithmetic",
+      "occurrences": 347,
+      "prefixOccurrences": 334,
+      "methodOccurrences": 13,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "number and optional decimal places",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": "Official numeric examples use ordinary decimal results, including a non-terminating square root. Money values stay exact decimal text. These functions are not money-safe without a later rounding contract.",
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic round call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "slice",
+      "family": "array",
+      "occurrences": 94,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 94,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "list, start index, optional end index",
+      "returnType": "list",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic slice call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "sort",
+      "family": "array",
+      "occurrences": 161,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 161,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one list",
+      "returnType": "list",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic sort call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "split",
+      "family": "text",
+      "occurrences": 68,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 68,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "text and separator",
+      "returnType": "list of text",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic split call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "sqrt",
+      "family": "arithmetic",
+      "occurrences": 2,
+      "prefixOccurrences": 2,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "one number",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": "Official numeric examples use ordinary decimal results, including a non-terminating square root. Money values stay exact decimal text. These functions are not money-safe without a later rounding contract.",
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic sqrt call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "style",
+      "family": "display",
+      "occurrences": 978,
+      "prefixOccurrences": 960,
+      "methodOccurrences": 18,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "text and one or more style or color arguments",
+      "returnType": "styled text",
+      "valueRole": "display",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic style call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "substring",
+      "family": "text",
+      "occurrences": 14,
+      "prefixOccurrences": 14,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "text, start index, optional end index",
+      "returnType": "text",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic substring call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "sum",
+      "family": "arithmetic",
+      "occurrences": 249,
+      "prefixOccurrences": 9,
+      "methodOccurrences": 240,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "numbers or a list",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic sum call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "toNumber",
+      "family": "arithmetic",
+      "occurrences": 18,
+      "prefixOccurrences": 5,
+      "methodOccurrences": 13,
+      "observedSyntax": [
+        "function()",
+        "method()"
+      ],
+      "argumentPattern": "text, date, or boolean",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic toNumber call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "today",
+      "family": "date",
+      "occurrences": 9,
+      "prefixOccurrences": 9,
+      "methodOccurrences": 0,
+      "observedSyntax": [
+        "function()"
+      ],
+      "argumentPattern": "no arguments",
+      "returnType": "date",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic today call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "unique",
+      "family": "array",
+      "occurrences": 125,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 125,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one list",
+      "returnType": "list",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "Not a date function.",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic unique call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "week",
+      "family": "date",
+      "occurrences": 8,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 8,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one date",
+      "returnType": "number, ISO week 1-53",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic week call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
+    },
+    {
+      "name": "year",
+      "family": "date",
+      "occurrences": 8,
+      "prefixOccurrences": 0,
+      "methodOccurrences": 8,
+      "observedSyntax": [
+        "method()"
+      ],
+      "argumentPattern": "one date",
+      "returnType": "number",
+      "valueRole": "calculation",
+      "nullBehavior": "The official function page does not state a null result. Do not coerce a blank value to zero unless the formula itself calls empty().",
+      "emptyArrayBehavior": "Not stated on the official function page.",
+      "invalidInputBehavior": "Not stated on the official function page. [UNRESOLVED]",
+      "dateTimezoneBehavior": "The official parseDate example renders 2022-01-01T00:00Z as December 31, 2021 4:00 PM, so display is timezone-dependent. This workspace timezone was not read. [UNRESOLVED]",
+      "numericPrecision": null,
+      "implementationStatus": "partially_known",
+      "requiredCompatibilityTest": "Evaluate a synthetic year call using the official argument pattern and compare the result type. Do not use a personal trade as the fixture.",
+      "evidence": "[AUDIT EXPORT] formula2.code text outside string literals; official signatures from Notion Help formula syntax retrieved 2026-11-13"
     }
-  ],
-  "verificationDate": "2026-11-13"
+  ]
 }

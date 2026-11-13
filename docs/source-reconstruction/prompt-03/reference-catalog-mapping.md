@@ -11,7 +11,7 @@ Joins below were read from the Notion pages on 2026-11-13. `[DIRECTLY VERIFIED I
 | The Disciplined Trader | 256 | Mark Douglas | none | present in Notion, not copied | none |
 | Trading In The Zone | 240 | Mark Douglas | none | present in Notion, not copied | The key to successful trading is emotional control. |
 
-Author images: Benjamin Graham and Mark Douglas have an image in Notion. Van K. Tharp has no image. No image file was copied.
+Author images: Benjamin Graham and Mark Douglas have an uploaded file on `Image` (`~v?>`). Van K. Tharp has no image. Book covers are uploaded files on `cover image` (`cRaU`). The display names seen on 2026-11-13 were `2.png` for three books and `images.png` for The Disciplined Trader. Those names are not stable asset ids. The signed URL was not stored and no image was copied. A later seed may copy them only after the owner authorizes file storage.
 
 An untitled Books page, `0fb32844-b64c-83c4-a6aa-819e75222c2f`, is excluded from the seed.
 

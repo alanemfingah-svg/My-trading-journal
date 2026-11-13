@@ -36,7 +36,7 @@ Stored inputs include Status (`Open`, `Closed`), the account foreign key, the sy
 
 Gross PnL and Fees use canonical decimal text. SQLite `REAL` is not their type.
 
-Relations with no explicit limit use junction tables. Relations with limit 1 use a nullable foreign key. The five relations aimed at missing collections are not given a foreign key.
+Revision 03-R: a reciprocal pair is stored once. A limit of 1 becomes a nullable foreign key on that side and is unique only when both sides are limited to one, which does not occur in this schema. A property with no explicit limit shares that foreign key when its reciprocal is the limited side; otherwise it uses one junction. A missing reciprocal does not mean the other side is unlimited. The five relations aimed at missing collections are not given a foreign key or a junction table. See `relation-graph-analysis.md`.
 
 ## Decision quality
 
