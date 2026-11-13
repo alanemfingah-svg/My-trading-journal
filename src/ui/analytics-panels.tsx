@@ -1,0 +1,150 @@
+import { router } from "expo-router";
+import { useCallback, useEffect, useState } from "react";
+
+
+import { loadFacts } from "../analytics/load-facts";
+import { scopeFacts, selectPopulation, type Population } from "../analytics/population";
+import { classificationChart, cumulativeChart, populationReport, volumeChart, type ChartData } from "../analytics/series";
+import { getActiveJournal } from "../database/active-journal";
+import { EmptyState, ScreenContainer, ScreenHeader, SectionCard, SegmentedSelector } from "../design-system/components";
+import { SupportingText } from "../design-system/text";
+import { subscribeJournalChanges } from "../domain/analytics-contract";
+import { ChartFigure } from "../charts/ChartFigure";
+
+const populations = [
+  { id: "live", label: "Live" },
+  { id: "run", label: "Run" },
+  { id: "source-backtest", label: "Backtest?" },
+] as const;
+
+function describe(value: { status: string; value?: string; reason?: string; currency?: string | null }): string {
+  if (value.status === "available" && value.value) return `${value.value}${value.currency ? ` ${value.currency}` : ""}`;
+  if (value.status === "partial" && value.value) return `${value.value} partial`;
+  if (value.status === "no_loss_observations") return "No loss observations";
+  return value.reason ?? "Unavailable";
+}
+
+export function AnalyticsPanel(props: {
+  title: string;
+  population?: Population;
+  accountId?: string;
+  modelId?: string;
+  symbolId?: string;
+  sessionId?: string;
+  runId?: string;
+  phase?: string;
+  locked?: boolean;
+}) {
+  const [choice, setChoice] = useState<Population>(props.population ?? "live");
+  const population = props.locked ? (props.population ?? "live") : choice;
+  const [classification, setClassification] = useState<ChartData | null>(null);
+  const [volume, setVolume] = useState<ChartData | null>(null);
+  const [cumulative, setCumulative] = useState<ChartData | null>(null);
+  const [lines, setLines] = useState<string[]>([]);
+  const load = useCallback(async () => {
+    const connection = getActiveJournal();
+    if (!connection) {
+      setLines(["The private database is not open. No sample results are shown."]);
+      setClassification(null);
+      setVolume(null);
+      setCumulative(null);
+      return;
+    }
+    const facts = scopeFacts(selectPopulation(await loadFacts(connection, { population }), population), {
+      accountId: props.accountId,
+      modelId: props.modelId,
+      symbolId: props.symbolId,
+      sessionId: props.sessionId,
+      runId: props.runId,
+      phase: props.phase,
+    });
+    const report = populationReport(facts);
+    setLines([
+      `${report.trades} trades. Open ${report.open}. Closed ${report.closed}.`,
+      `Wins ${report.wins}. Losses ${report.losses}. Break-even ${report.breakEven}. Unclassified ${report.unclassified}. Absent ${report.absent}.`,
+      `Win Rate ${describe(report.winRate)}. Wins divided by wins plus losses. Break-even, open, unclassified, and absent are excluded.`,
+      `Net PnL ${describe(report.net)}. Profit factor ${describe(report.profitFactor)}. Expectancy ${describe(report.expectancy)}.`,
+      `Best ${describe(report.best)}. Worst ${describe(report.worst)}. Drawdown ${describe(report.drawdown.money)}.`,
+      report.currencies.length === 0 ? "No explicit result currency is stored, so money is not added." : `Currencies present: ${report.currencies.join(", ")}. They are not converted.`,
+    ]);
+    setClassification(classificationChart(facts));
+    setVolume(volumeChart(facts, "month"));
+    setCumulative(cumulativeChart(facts));
+  }, [population, props.accountId, props.modelId, props.phase, props.runId, props.sessionId, props.symbolId]);
+  useEffect(() => {
+    // The figures are loaded from the local database when the population changes.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    void load();
+    return subscribeJournalChanges(() => {
+      void load();
+    });
+  }, [load]);
+  function openClass(id: string) {
+    const marker = id === "win" ? "win" : id === "loss" ? "loss" : id === "be" ? "break-even" : id === "unclassified" ? "unclassified" : id === "absent" ? "absent" : "";
+    router.push({ pathname: "/journal", params: { population, accountId: props.accountId ?? "", modelId: props.modelId ?? "", symbolId: props.symbolId ?? "", sessionId: props.sessionId ?? "", runId: props.runId ?? "", markerClass: marker } });
+  }
+  return (
+    <SectionCard title={props.title}>
+      <SupportingText>{population === "live" ? "Live excludes run trades and accounts of type Backtest." : population === "run" ? "Run uses the local run relation, not the Backtest? formula." : population === "source-backtest" ? "Backtest? is the source account-type formula. It is not rewritten." : "All trades, each once."}</SupportingText>
+      {props.locked ? null : <SegmentedSelector accessibilityLabel="Population" options={populations.map((item) => ({ id: item.id, label: item.label }))} value={choice} onChange={(value) => setChoice(value as Population)} />}
+      {lines.map((line) => <SupportingText key={line}>{line}</SupportingText>)}
+      {classification ? <ChartFigure title="Classification" data={classification} kind="bar" onSelect={openClass} /> : null}
+      {volume ? <ChartFigure title="Trades by month" data={volume} kind="bar" /> : null}
+      {cumulative ? <ChartFigure title="Cumulative Net PnL" data={cumulative} kind="line" /> : null}
+    </SectionCard>
+  );
+}
+
+export function FinanceTrackerScreen() {
+  const [message, setMessage] = useState(() => getActiveJournal() ? "Reading local finance rows." : "The private database is not open. No finance sample is shown.");
+  useEffect(() => {
+    const connection = getActiveJournal();
+    if (!connection) return;
+    void (async () => {
+      const accounts = await connection.get<{ count: number }>("SELECT COUNT(*) AS count FROM finance_accounts");
+      const incomes = await connection.get<{ count: number }>("SELECT COUNT(*) AS count FROM finance_incomes");
+      const expenses = await connection.get<{ count: number }>("SELECT COUNT(*) AS count FROM finance_expenses");
+      const count = Number(accounts?.count ?? 0) + Number(incomes?.count ?? 0) + Number(expenses?.count ?? 0);
+      setMessage(count === 0
+        ? "Finance Tracker has no rows. Total Balance stays empty. It is not a trading curve, and no currency is invented."
+        : `${Number(accounts?.count ?? 0)} finance accounts, ${Number(incomes?.count ?? 0)} incomes, ${Number(expenses?.count ?? 0)} expenses. Current Balance (RJAH) is not calculated: the dollar format is display only and no currency is stored.`);
+    })();
+  }, []);
+  return (
+    <ScreenContainer edges={["top", "bottom", "left", "right"]}>
+      <ScreenHeader title="Finance Tracker" subtitle="Personal finance stays separate from trading results." />
+      <EmptyState title="Total Balance" message={message} />
+    </ScreenContainer>
+  );
+}
+
+export function BiasReviewScreen() {
+  const [data, setData] = useState<ChartData | null>(null);
+  const [ready, setReady] = useState(() => getActiveJournal() === null);
+  useEffect(() => {
+    const connection = getActiveJournal();
+    if (!connection) return;
+    void (async () => {
+      const rows = await connection.all<{ id: string; label: string | null; count: number }>(
+        `SELECT bias.id AS id, bias.name AS label, COUNT(trades.id) AS count
+         FROM bias LEFT JOIN trades ON trades.bias = bias.id
+         GROUP BY bias.id ORDER BY bias.name`,
+      );
+      setReady(true);
+      setData({
+        status: rows.length === 0 ? "empty" : "available",
+        message: "Counts of the Bias relation. This does not judge decision quality and is not a Net PnL chart.",
+        unit: "count",
+        included: rows.reduce((sum, row) => sum + Number(row.count), 0),
+        excluded: 0,
+        series: [{ id: "bias", label: "Bias", points: rows.map((row) => ({ id: row.id, label: row.label || "Untitled", value: String(row.count), currency: null })) }],
+      });
+    })();
+  }, []);
+  return (
+    <ScreenContainer edges={["top", "bottom", "left", "right"]}>
+      <ScreenHeader title="Bias Review" subtitle="The bias relation is counted on its own. Psychology and feedback stay for a later prompt." />
+      {data ? <ChartFigure title="Bias relation" data={data} kind="bar" /> : <EmptyState title={ready ? "No bias rows" : "Reading bias rows"} message="Nothing is inferred from profit or loss." />}
+    </ScreenContainer>
+  );
+}

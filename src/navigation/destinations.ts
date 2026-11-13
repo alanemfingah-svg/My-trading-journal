@@ -89,10 +89,10 @@ export const destinations = [
     group: "primary",
     location: "tab",
     icon: "chart",
-    implementationStatus: "shell",
+    implementationStatus: "ready",
     verifiedInNotion: true,
     evidence: "notion-ui",
-    summary: "Cumulative, Daily, Weekly, Monthly, and R/R chart families.",
+    summary: "Source charts and the shared local analytics. Filters that are not verified stay unavailable.",
   },
   {
     id: "news",

@@ -1,0 +1,3105 @@
+{
+  "viewCount": 309,
+  "previousExportCount": 250,
+  "types": {
+    "table": 96,
+    "gallery": 56,
+    "board": 18,
+    "list": 59,
+    "chart": 75,
+    "calendar": 3,
+    "timeline": 2
+  },
+  "views": [
+    {
+      "id": "bba32844-b64c-838e-bb8a-88bee6d56015",
+      "name": null,
+      "type": "table",
+      "database": "Advance Report",
+      "collectionId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "parentId": "86932844-b64c-821c-b498-815af46bef49",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "9e932844-b64c-830b-99c9-88680ff0aa7c",
+      "name": null,
+      "type": "table",
+      "database": "Transactions / Database",
+      "collectionId": "55232844-b64c-824c-89af-8736180e520f",
+      "parentId": "be532844-b64c-83cc-8554-01eb8932d2e6",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "0c332844-b64c-82a8-a602-08420de25e66",
+      "name": " ",
+      "type": "table",
+      "database": "Accounts",
+      "collectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentId": "b9b32844-b64c-8346-8805-815888cbc870",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "e8a32844-b64c-8238-9f5f-08f6a098263b",
+      "name": " ",
+      "type": "gallery",
+      "database": "Accounts",
+      "collectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentId": "b9b32844-b64c-8346-8805-815888cbc870",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "20132844-b64c-82ea-ae5b-08da1212da49",
+      "name": null,
+      "type": "table",
+      "database": "Symbols",
+      "collectionId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "parentId": "8ed32844-b64c-8243-aa94-0108f876567d",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "06e32844-b64c-829d-ba6b-086914c0e2e2",
+      "name": null,
+      "type": "table",
+      "database": "Time Frames",
+      "collectionId": "43732844-b64c-8397-af0b-0788c4106852",
+      "parentId": "61432844-b64c-83ee-9a51-01e1c55d97bc",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "b5232844-b64c-8318-923a-08290bbbb38a",
+      "name": "Models",
+      "type": "gallery",
+      "database": "Models",
+      "collectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "parentId": "eab32844-b64c-839a-bdda-817d084aa017",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "53432844-b64c-832b-8ca4-886cde6c4593",
+      "name": "STATS",
+      "type": "table",
+      "database": "Models",
+      "collectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "parentId": "eab32844-b64c-839a-bdda-817d084aa017",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "c9832844-b64c-822e-899d-88b9a4af51e7",
+      "name": null,
+      "type": "table",
+      "database": "Confluences",
+      "collectionId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "parentId": "d8e32844-b64c-8216-8477-819d10590741",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "a5632844-b64c-8254-b9d2-084c9cb9fafc",
+      "name": "Signal",
+      "type": "table",
+      "database": "Entry Signal",
+      "collectionId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "parentId": "11532844-b64c-82df-a8fb-015bd017badb",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "05c32844-b64c-8282-9527-88a9965f7331",
+      "name": null,
+      "type": "table",
+      "database": "Trading Order Types",
+      "collectionId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "parentId": "86d32844-b64c-825b-bfa5-018f77aea872",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "d8132844-b64c-8279-9ca6-88501275ad7d",
+      "name": null,
+      "type": "table",
+      "database": "Types of Trades",
+      "collectionId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "parentId": "c3d32844-b64c-832a-b238-011e710bf7b0",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "a2432844-b64c-82c4-bc66-087a0cff0820",
+      "name": "Bias Review",
+      "type": "table",
+      "database": "Bias Review",
+      "collectionId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "parentId": "c9832844-b64c-8314-bc3f-81e6fb260187",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "e1c32844-b64c-83d8-abcb-08e1b6925014",
+      "name": "by Year",
+      "type": "table",
+      "database": "Bias STATS / Year",
+      "collectionId": "07232844-b64c-8308-8ecf-875710804087",
+      "parentId": "b7332844-b64c-8245-a744-013d15962742",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "6f832844-b64c-822e-a251-08666862b657",
+      "name": "This Year",
+      "type": "table",
+      "database": "Bias STATS / Current Year",
+      "collectionId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "parentId": "34b32844-b64c-832a-937f-816a237d21af",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "15e32844-b64c-8290-9ced-0857fb1c234c",
+      "name": "by Month",
+      "type": "table",
+      "database": "Bias STATS / Month",
+      "collectionId": "40e32844-b64c-8317-b13c-87d16117b5a1",
+      "parentId": "45532844-b64c-8226-ae79-01f0da45033f",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "86e32844-b64c-83c7-af54-88f2a4000652",
+      "name": "This Month",
+      "type": "table",
+      "database": "Bias STATS / Current Month",
+      "collectionId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "parentId": "54432844-b64c-831b-bc13-010c97cf01e2",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "cce32844-b64c-82b3-bdbe-088186a205ad",
+      "name": "by Day",
+      "type": "table",
+      "database": "Bias STATS / Week Days",
+      "collectionId": "ba832844-b64c-8246-bf27-87f0446a4767",
+      "parentId": "f6432844-b64c-836f-97f0-81238ac4df49",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "f7d32844-b64c-82c0-a96b-88c32c222534",
+      "name": "This Week",
+      "type": "table",
+      "database": "Bias STATS / Current Week",
+      "collectionId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "parentId": "e4932844-b64c-82f3-8e19-0166d8adea26",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "2ff32844-b64c-82cb-8cee-88cd56f3de8c",
+      "name": null,
+      "type": "table",
+      "database": "Market Sessions",
+      "collectionId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "parentId": "1a732844-b64c-8352-b2f4-81fdba1ff570",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "cba32844-b64c-830a-9f68-08e3bb0b32ef",
+      "name": "Report",
+      "type": "board",
+      "database": "After-Action Report",
+      "collectionId": "cfa32844-b64c-837e-9c49-0772b00dadd7",
+      "parentId": "e6032844-b64c-825e-b550-8136a9a09cdf",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "2b732844-b64c-82f0-91b7-08ccf6ee69a6",
+      "name": "Lesson Learned",
+      "type": "gallery",
+      "database": "Lesson Learned",
+      "collectionId": "2f232844-b64c-82ba-b3e9-87be0f1b76ae",
+      "parentId": "b2932844-b64c-8203-8fe5-813850a3736b",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "48032844-b64c-830d-a149-88cf59a3eb42",
+      "name": null,
+      "type": "table",
+      "database": "Key Levels",
+      "collectionId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "parentId": "dd732844-b64c-8232-83a8-8173c4ed4cc6",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "1e632844-b64c-83b3-a120-08d042c4c85f",
+      "name": "Trade Timeline",
+      "type": "table",
+      "database": "Trade Timeline",
+      "collectionId": "f0632844-b64c-8217-93e9-87560ec35b1d",
+      "parentId": "eef32844-b64c-83f5-a85b-01280e96b5f8",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "82232844-b64c-8368-a65c-88d077cf4a61",
+      "name": null,
+      "type": "table",
+      "database": "Setup Grade",
+      "collectionId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "parentId": "63f32844-b64c-8231-be8b-0148eb8a07b5",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "09132844-b64c-834f-80f1-88e75108611e",
+      "name": null,
+      "type": "table",
+      "database": "Market Conditions",
+      "collectionId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "parentId": "abf32844-b64c-82b8-a79c-8166d2a89e21",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "8aa32844-b64c-8327-9b7f-88ab124299ce",
+      "name": null,
+      "type": "table",
+      "database": "SL Management",
+      "collectionId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "parentId": "f7232844-b64c-821d-adec-811884875ea9",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "dc432844-b64c-824e-a76c-88cf46b65784",
+      "name": null,
+      "type": "table",
+      "database": "TP Management",
+      "collectionId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "parentId": "a9c32844-b64c-83da-9bef-0124e46a047d",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ca832844-b64c-8321-bd98-088bf5701c40",
+      "name": "Researching",
+      "type": "table",
+      "database": "Trading / Research",
+      "collectionId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "parentId": "c2032844-b64c-832a-bc46-018d0c8ee1d9",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "09c32844-b64c-8225-9d15-087b76aeef7c",
+      "name": "Active Watchlist",
+      "type": "table",
+      "database": "Trading / Research",
+      "collectionId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "parentId": "c2032844-b64c-832a-bc46-018d0c8ee1d9",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "77a32844-b64c-835e-8fe4-88decfd1274b",
+      "name": "by Status",
+      "type": "board",
+      "database": "Trading / Research",
+      "collectionId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "parentId": "c2032844-b64c-832a-bc46-018d0c8ee1d9",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "87c32844-b64c-82bb-8709-88b37b3259a4",
+      "name": "By Strategy",
+      "type": "board",
+      "database": "Trading / Research",
+      "collectionId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "parentId": "c2032844-b64c-832a-bc46-018d0c8ee1d9",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "70b32844-b64c-8229-a0fe-0829f6273d9d",
+      "name": " ",
+      "type": "table",
+      "database": "Trading / Research",
+      "collectionId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "parentId": "c2032844-b64c-832a-bc46-018d0c8ee1d9",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "2c632844-b64c-82a4-b8cb-08ac79183399",
+      "name": "Mistakes",
+      "type": "table",
+      "database": "Trade Mistakes",
+      "collectionId": "74332844-b64c-8210-92fe-077091aa536a",
+      "parentId": "a2e32844-b64c-8229-a879-810cf8a849a6",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "0e432844-b64c-829a-b3ac-0898b4ede337",
+      "name": null,
+      "type": "table",
+      "database": "News Impact",
+      "collectionId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "parentId": "1b332844-b64c-8281-84ac-01865b0b020e",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "83132844-b64c-83fc-bcbd-88746bd65466",
+      "name": "Entry Performance",
+      "type": "table",
+      "database": "Entry Performance",
+      "collectionId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "parentId": "af532844-b64c-838b-a70b-81dd44d4c5c7",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "acf32844-b64c-8200-b15a-88ac2b2bb759",
+      "name": null,
+      "type": "table",
+      "database": "Markets",
+      "collectionId": "00532844-b64c-83a4-99f4-078bcee4616e",
+      "parentId": "5fc32844-b64c-8232-a138-01eee4be1af6",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "66132844-b64c-8303-8f78-08870200cecb",
+      "name": "Pre-Trade",
+      "type": "list",
+      "database": "Pre-Trade Checklist",
+      "collectionId": "ef332844-b64c-8317-bb9f-87e8cea56f3b",
+      "parentId": "60e32844-b64c-820b-83f0-01fee3de471d",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "ce332844-b64c-83a7-b830-081464c6106b",
+      "name": "Entry Rules",
+      "type": "list",
+      "database": "Entry Rules",
+      "collectionId": "afb32844-b64c-8389-aab5-07e641148104",
+      "parentId": "80d32844-b64c-828b-935e-01fc93f5f8b5",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "a8432844-b64c-8379-8718-0852a018e172",
+      "name": "Exit Rules",
+      "type": "list",
+      "database": "Exit Rules",
+      "collectionId": "8e332844-b64c-823b-a029-07307a805230",
+      "parentId": "73d32844-b64c-82e5-a6e0-81ee33430bec",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "51132844-b64c-8310-9c70-089981d36d65",
+      "name": "Setting",
+      "type": "table",
+      "database": "System Setting",
+      "collectionId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "parentId": "bd132844-b64c-8273-939f-81d080e95823",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "b9a32844-b64c-83a5-aef5-08989c464652",
+      "name": "Active Books",
+      "type": "gallery",
+      "database": "Books",
+      "collectionId": "63b32844-b64c-826a-b184-87803975f863",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "92f32844-b64c-825a-835a-8898d3b22e81",
+      "name": "Today’s Tasks",
+      "type": "gallery",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "e4032844-b64c-83c5-a2cf-8881baf2cc3c",
+      "name": "Today’s Habits",
+      "type": "list",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "5ee32844-b64c-830a-b493-08845f07c587",
+      "name": "Goals",
+      "type": "gallery",
+      "database": "Goals Tracker",
+      "collectionId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "96132844-b64c-837d-8fc5-884f56f42c92",
+      "name": "Pinned Notes",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "71432844-b64c-8359-819b-8891aaf88408",
+      "name": "Pinned Resources",
+      "type": "gallery",
+      "database": "Resources Items",
+      "collectionId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "04832844-b64c-832e-95b9-88d37cd969fe",
+      "name": "Researching",
+      "type": "gallery",
+      "database": "Trading / Research",
+      "collectionId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "feb32844-b64c-82f5-8334-88b62f750a0d",
+      "name": "Bias Reviews",
+      "type": "gallery",
+      "database": "Bias Review",
+      "collectionId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "8e832844-b64c-82e7-a819-8897bbba5798",
+      "name": "Pre-Trade Checklist",
+      "type": "list",
+      "database": "Pre-Trade Checklist",
+      "collectionId": "ef332844-b64c-8317-bb9f-87e8cea56f3b",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "9c132844-b64c-8372-a068-080df2786854",
+      "name": "Entry Rules",
+      "type": "list",
+      "database": "Entry Rules",
+      "collectionId": "afb32844-b64c-8389-aab5-07e641148104",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "f5f32844-b64c-82b9-b52f-8845c13b4de9",
+      "name": "Exit Rules",
+      "type": "list",
+      "database": "Exit Rules",
+      "collectionId": "8e332844-b64c-823b-a029-07307a805230",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "9ac32844-b64c-835b-968a-085573fe0dbf",
+      "name": "Hide",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "df832844-b64c-8395-ba6b-01a1ea44cfc1",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "75332844-b64c-836d-8f9c-88ad33f6f45e",
+      "name": null,
+      "type": "table",
+      "database": "Bias",
+      "collectionId": "20532844-b64c-830a-a965-078d9564e365",
+      "parentId": "dcf32844-b64c-83ac-8441-0132e4697fed",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "e0d32844-b64c-822d-aca6-08f51284e2fd",
+      "name": "Cumulative",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "f5a32844-b64c-8315-9ccd-81d3348ea577",
+      "filterCount": 3,
+      "inOriginal250": true
+    },
+    {
+      "id": "33832844-b64c-83aa-8791-8850f4eda57e",
+      "name": "Daily",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "f5a32844-b64c-8315-9ccd-81d3348ea577",
+      "filterCount": 3,
+      "inOriginal250": true
+    },
+    {
+      "id": "46032844-b64c-82cc-a325-8856b0358bd1",
+      "name": "Weekly",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "f5a32844-b64c-8315-9ccd-81d3348ea577",
+      "filterCount": 3,
+      "inOriginal250": true
+    },
+    {
+      "id": "53e32844-b64c-8329-bc8d-08abf4b33160",
+      "name": "Monthly",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "f5a32844-b64c-8315-9ccd-81d3348ea577",
+      "filterCount": 3,
+      "inOriginal250": true
+    },
+    {
+      "id": "04d32844-b64c-83ea-a532-8854b8702c25",
+      "name": "R/R",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "f5a32844-b64c-8315-9ccd-81d3348ea577",
+      "filterCount": 3,
+      "inOriginal250": true
+    },
+    {
+      "id": "d9c32844-b64c-838d-8fca-887a61bfa726",
+      "name": "Hide",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "f5a32844-b64c-8315-9ccd-81d3348ea577",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "0f732844-b64c-8384-bac4-8828e2c95bfb",
+      "name": "Trades",
+      "type": "table",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "60b32844-b64c-82e8-9b27-817fbaf69874",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "16f32844-b64c-82be-a2d8-0826fe4acf5c",
+      "name": "Open",
+      "type": "table",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "60b32844-b64c-82e8-9b27-817fbaf69874",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "87f32844-b64c-832a-9e73-88741b9e7a26",
+      "name": "Gallery",
+      "type": "gallery",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "60b32844-b64c-82e8-9b27-817fbaf69874",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "6ff32844-b64c-8332-841a-0873ba45c0a2",
+      "name": " ",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "60b32844-b64c-82e8-9b27-817fbaf69874",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "e7232844-b64c-83a1-a96b-08fb4360e7c6",
+      "name": "Today",
+      "type": "gallery",
+      "database": "Accounts",
+      "collectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentId": "e9e32844-b64c-83b8-adaf-8123cb22b0ee",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "10a32844-b64c-8224-8478-886caf2fc137",
+      "name": "Current Week",
+      "type": "gallery",
+      "database": "Weekly Report",
+      "collectionId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "parentId": "e9e32844-b64c-83b8-adaf-8123cb22b0ee",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "dfa32844-b64c-8236-8903-88faebceff8c",
+      "name": "This Month",
+      "type": "gallery",
+      "database": "Accounts",
+      "collectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentId": "e9e32844-b64c-83b8-adaf-8123cb22b0ee",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "04a32844-b64c-8295-a77b-8866b7512e00",
+      "name": "This Year",
+      "type": "gallery",
+      "database": "Accounts",
+      "collectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentId": "e9e32844-b64c-83b8-adaf-8123cb22b0ee",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "a5332844-b64c-8204-9051-88d81a3b59f8",
+      "name": " ",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "e9e32844-b64c-83b8-adaf-8123cb22b0ee",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "e7b32844-b64c-827a-833f-884ef86aa964",
+      "name": "today",
+      "type": "table",
+      "database": "Daily Reports",
+      "collectionId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "parentId": "65032844-b64c-8213-9f13-8137de0efaac",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "34f32844-b64c-8257-81e1-085feea35b4b",
+      "name": "Calendar",
+      "type": "calendar",
+      "database": "Daily Reports",
+      "collectionId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "parentId": "65032844-b64c-8213-9f13-8137de0efaac",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "b1a32844-b64c-8358-8fad-88e3392845b3",
+      "name": "Performance Rating",
+      "type": "board",
+      "database": "Daily Reports",
+      "collectionId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "parentId": "65032844-b64c-8213-9f13-8137de0efaac",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "25032844-b64c-82d7-b0bd-0897129ce08b",
+      "name": "All",
+      "type": "table",
+      "database": "Daily Reports",
+      "collectionId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "parentId": "65032844-b64c-8213-9f13-8137de0efaac",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "f2532844-b64c-83cf-b8d4-08aef9e0b580",
+      "name": "This Week",
+      "type": "table",
+      "database": "Weekly Report",
+      "collectionId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "parentId": "66632844-b64c-8267-9aed-815fe42f3395",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "a6032844-b64c-82ea-bafa-082b0b345827",
+      "name": "Current Month",
+      "type": "table",
+      "database": "Monthly Reports",
+      "collectionId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "parentId": "78232844-b64c-828c-a263-01cc4c7c131f",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "f0132844-b64c-82bc-aeed-08c94a064ede",
+      "name": "Gallery",
+      "type": "gallery",
+      "database": "Monthly Reports",
+      "collectionId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "parentId": "78232844-b64c-828c-a263-01cc4c7c131f",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "94432844-b64c-824b-8edb-886683e0d416",
+      "name": "Performance Rating",
+      "type": "board",
+      "database": "Monthly Reports",
+      "collectionId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "parentId": "78232844-b64c-828c-a263-01cc4c7c131f",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "1dd32844-b64c-8292-aeb5-88160bc6557c",
+      "name": "All",
+      "type": "table",
+      "database": "Monthly Reports",
+      "collectionId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "parentId": "78232844-b64c-828c-a263-01cc4c7c131f",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "c4032844-b64c-83f9-b6f4-084c7313874a",
+      "name": "Current Year",
+      "type": "table",
+      "database": "Yearly Reports",
+      "collectionId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "parentId": "52a32844-b64c-8385-9b18-81f2c35ef06b",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "1a732844-b64c-83c4-9d66-88d5a2dea504",
+      "name": "Gallery",
+      "type": "gallery",
+      "database": "Yearly Reports",
+      "collectionId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "parentId": "52a32844-b64c-8385-9b18-81f2c35ef06b",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "18732844-b64c-838b-ba47-081d3b2c0e1e",
+      "name": "Performance Rating",
+      "type": "board",
+      "database": "Yearly Reports",
+      "collectionId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "parentId": "52a32844-b64c-8385-9b18-81f2c35ef06b",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "1da32844-b64c-83cf-a4f9-0822fa27a7ae",
+      "name": "All",
+      "type": "table",
+      "database": "Yearly Reports",
+      "collectionId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "parentId": "52a32844-b64c-8385-9b18-81f2c35ef06b",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "5ed32844-b64c-8340-8dfd-88d36958db0b",
+      "name": "Top 5 Profit",
+      "type": "board",
+      "database": "LeaderBoard",
+      "collectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "parentId": "2cb32844-b64c-8322-a3df-81a8626ec983",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "c9c32844-b64c-8332-a0cb-08c214490176",
+      "name": "Top 5 R/R",
+      "type": "board",
+      "database": "LeaderBoard",
+      "collectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "parentId": "2cb32844-b64c-8322-a3df-81a8626ec983",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "5d032844-b64c-8271-9621-88e9880d83bf",
+      "name": "Top 5 Win Streak",
+      "type": "board",
+      "database": "LeaderBoard",
+      "collectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "parentId": "2cb32844-b64c-8322-a3df-81a8626ec983",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "36632844-b64c-83f4-9706-084cb8bf1672",
+      "name": "Top 5 Total Trades",
+      "type": "board",
+      "database": "LeaderBoard",
+      "collectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "parentId": "2cb32844-b64c-8322-a3df-81a8626ec983",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ef732844-b64c-82d2-b74a-08cf0e32d406",
+      "name": "Top 5 Win",
+      "type": "board",
+      "database": "LeaderBoard",
+      "collectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "parentId": "2cb32844-b64c-8322-a3df-81a8626ec983",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "c3732844-b64c-8258-94a7-8857ef332ff0",
+      "name": "Top 5 Losses",
+      "type": "board",
+      "database": "LeaderBoard",
+      "collectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "parentId": "2cb32844-b64c-8322-a3df-81a8626ec983",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "38132844-b64c-8360-a43e-8850b15e9f7d",
+      "name": "Top 5 Breakevens",
+      "type": "board",
+      "database": "LeaderBoard",
+      "collectionId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "parentId": "2cb32844-b64c-8322-a3df-81a8626ec983",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "1e832844-b64c-8252-a711-08060b515d53",
+      "name": "Daily Log",
+      "type": "table",
+      "database": "Psychology Tracker",
+      "collectionId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "parentId": "27532844-b64c-828d-8405-0154f56e474e",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "2a632844-b64c-82e0-9014-882b2670727b",
+      "name": "by Years",
+      "type": "table",
+      "database": "Date Year Report",
+      "collectionId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "parentId": "70532844-b64c-8202-9b27-01caf35d86f0",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "1db32844-b64c-83d4-9745-08fef228f9f1",
+      "name": "by Month",
+      "type": "table",
+      "database": "Date Month Report",
+      "collectionId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "parentId": "35e32844-b64c-8333-ae39-812eb027cb4e",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "44332844-b64c-8392-9bb0-087041c45ffe",
+      "name": "by Day",
+      "type": "table",
+      "database": "Date Day Report",
+      "collectionId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "parentId": "3d632844-b64c-823e-bfbe-015c39cfc46f",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "3bc32844-b64c-835d-a3ce-881ffbc5a0d5",
+      "name": "by Hour",
+      "type": "table",
+      "database": "Date Hour Report",
+      "collectionId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "parentId": "c0d32844-b64c-829b-a265-8167147314b5",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "81e32844-b64c-83b0-b38d-88c456863b5d",
+      "name": "Books",
+      "type": "table",
+      "database": "Books",
+      "collectionId": "63b32844-b64c-826a-b184-87803975f863",
+      "parentId": "57d32844-b64c-83b1-90cf-01ac9c4877e4",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "72032844-b64c-828b-807c-08fa4d44a284",
+      "name": "Books Gallery",
+      "type": "gallery",
+      "database": "Books",
+      "collectionId": "63b32844-b64c-826a-b184-87803975f863",
+      "parentId": "57d32844-b64c-83b1-90cf-01ac9c4877e4",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "75e32844-b64c-821b-b9bd-8836a27bf318",
+      "name": "Categories",
+      "type": "gallery",
+      "database": "Books Categories",
+      "collectionId": "ab432844-b64c-8307-924a-873ae1e577bb",
+      "parentId": "48d32844-b64c-8218-907c-012400f0aa25",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "23832844-b64c-823e-b12a-88c205350669",
+      "name": "Board",
+      "type": "board",
+      "database": "Books Categories",
+      "collectionId": "ab432844-b64c-8307-924a-873ae1e577bb",
+      "parentId": "48d32844-b64c-8218-907c-012400f0aa25",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "1d832844-b64c-8235-a7db-8810b09a4e76",
+      "name": "Authors",
+      "type": "gallery",
+      "database": "Book Authors",
+      "collectionId": "30632844-b64c-820b-ab48-07272fe4c474",
+      "parentId": "c0832844-b64c-8227-9fb3-81687a2e7b3f",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "43532844-b64c-8287-bdc9-882e925d422c",
+      "name": "Quotes",
+      "type": "gallery",
+      "database": "Books Quotes",
+      "collectionId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "parentId": "23032844-b64c-82a2-9026-8167a0e5864b",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "74532844-b64c-83a5-b98c-88b3ee9ab0d1",
+      "name": "Favorites",
+      "type": "gallery",
+      "database": "Books Quotes",
+      "collectionId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "parentId": "23032844-b64c-82a2-9026-8167a0e5864b",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "67932844-b64c-828e-a696-88974352204b",
+      "name": "Books",
+      "type": "gallery",
+      "database": "Books Quotes",
+      "collectionId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "parentId": "23032844-b64c-82a2-9026-8167a0e5864b",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "59132844-b64c-836a-ad6f-08a16016a527",
+      "name": null,
+      "type": "table",
+      "database": "Books Stats",
+      "collectionId": "5de32844-b64c-8322-896c-872977ee245f",
+      "parentId": "f7032844-b64c-8307-a2a8-01f40d82d00a",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "34132844-b64c-83d9-b5cc-883ef94d8d04",
+      "name": " ",
+      "type": "gallery",
+      "database": "Resources Categories",
+      "collectionId": "d0232844-b64c-8375-8a55-87cb6d496503",
+      "parentId": "7fa32844-b64c-8398-b9b1-01fdacc71cd9",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "c3632844-b64c-8266-b44b-881fef744a2f",
+      "name": "Type",
+      "type": "gallery",
+      "database": "Resources Type",
+      "collectionId": "81732844-b64c-83d7-a883-875cfbd8934a",
+      "parentId": "d2632844-b64c-8322-8491-81b7aafccf43",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "fd832844-b64c-836c-9d17-88bcbac3f75d",
+      "name": " ",
+      "type": "gallery",
+      "database": "Resources Items",
+      "collectionId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "parentId": "0c132844-b64c-82a2-bf7d-8119e3b3edc1",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "aa032844-b64c-83ba-abca-88796e06b3c7",
+      "name": " ",
+      "type": "table",
+      "database": "Resources Items",
+      "collectionId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "parentId": "0c132844-b64c-82a2-bf7d-8119e3b3edc1",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "cdf32844-b64c-829e-a292-88d56051c322",
+      "name": " ",
+      "type": "board",
+      "database": "Resources Items",
+      "collectionId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "parentId": "0c132844-b64c-82a2-bf7d-8119e3b3edc1",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ad132844-b64c-8372-8c07-885d08568ffd",
+      "name": "All Notebooks",
+      "type": "gallery",
+      "database": "Notebooks",
+      "collectionId": "8bc32844-b64c-82c4-88d7-072402c8ccbd",
+      "parentId": "96832844-b64c-8363-883d-8126d600393c",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "fc232844-b64c-82c2-937e-08f60cd1c938",
+      "name": "All Notes",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "d3b32844-b64c-837c-a40f-0158dd2adf3e",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "e4632844-b64c-82e1-bcb9-88ddb815c7ea",
+      "name": "New",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "d3b32844-b64c-837c-a40f-0158dd2adf3e",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "6f832844-b64c-82c3-88bd-0823f114f9f8",
+      "name": "In Progress",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "d3b32844-b64c-837c-a40f-0158dd2adf3e",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "0d232844-b64c-820d-b1e2-88b4ecd5e351",
+      "name": "Completed",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "d3b32844-b64c-837c-a40f-0158dd2adf3e",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "94732844-b64c-83ab-ad8e-08636583e8f6",
+      "name": "Archived",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "d3b32844-b64c-837c-a40f-0158dd2adf3e",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "57632844-b64c-8298-b4ad-0856ae4bcb5e",
+      "name": "Types",
+      "type": "gallery",
+      "database": "Note Type",
+      "collectionId": "24a32844-b64c-8221-b226-07e29e84f2fe",
+      "parentId": "33e32844-b64c-8313-86ee-81cdfecaefe0",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "4cb32844-b64c-8213-a99d-085dbe8f98d2",
+      "name": "Charts",
+      "type": "gallery",
+      "database": "Charts",
+      "collectionId": "4d232844-b64c-8245-a501-0759fe1123a6",
+      "parentId": "3e732844-b64c-822c-95f4-81781b5756ec",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "9b132844-b64c-82e8-8c78-08d7edc1b5ad",
+      "name": "Today",
+      "type": "table",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "3d132844-b64c-8240-9c89-019e53c82328",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "d9132844-b64c-8240-b530-881369372ae7",
+      "name": "Kanban",
+      "type": "board",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "3d132844-b64c-8240-9c89-019e53c82328",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "38c32844-b64c-83eb-b92b-8864754fec5c",
+      "name": null,
+      "type": "timeline",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "3d132844-b64c-8240-9c89-019e53c82328",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "40b32844-b64c-83f0-9b82-08ffbf47f5cf",
+      "name": "Calendar",
+      "type": "calendar",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "3d132844-b64c-8240-9c89-019e53c82328",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "69b32844-b64c-838b-96c5-08da380f3d56",
+      "name": "Archived",
+      "type": "table",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "3d132844-b64c-8240-9c89-019e53c82328",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "f8832844-b64c-82d2-89ec-888acd7cb9d1",
+      "name": " ",
+      "type": "table",
+      "database": "Task-Tags DataBase",
+      "collectionId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "parentId": "4c232844-b64c-8325-b874-8162356c1a41",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "d4232844-b64c-829e-ad28-08bee6e82b05",
+      "name": "Habits",
+      "type": "table",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "5ca32844-b64c-82ee-8cc1-01e899555bb2",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "e0c32844-b64c-831d-9e20-882b0590b009",
+      "name": "This Month",
+      "type": "gallery",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "5ca32844-b64c-82ee-8cc1-01e899555bb2",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "f8832844-b64c-83b4-9308-08881ab7970e",
+      "name": "This Year",
+      "type": "gallery",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "5ca32844-b64c-82ee-8cc1-01e899555bb2",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "b2132844-b64c-827d-8b0c-886294f6bbd5",
+      "name": "Archived",
+      "type": "table",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "5ca32844-b64c-82ee-8cc1-01e899555bb2",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "ed932844-b64c-8384-8e91-88cd96b9e135",
+      "name": "Records",
+      "type": "table",
+      "database": "Habits Records",
+      "collectionId": "e1532844-b64c-828d-a95f-87e940c1fd4d",
+      "parentId": "7de32844-b64c-83d4-936d-81bf192852b9",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "32032844-b64c-8203-a2fa-88fd93131128",
+      "name": "Setting",
+      "type": "table",
+      "database": "Habits Setting",
+      "collectionId": "e1332844-b64c-82f1-ace8-07cf3169e68a",
+      "parentId": "f7a32844-b64c-827b-b0e6-8159397b99a1",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ecc32844-b64c-82aa-9bdf-0834a7a3032b",
+      "name": "Goals",
+      "type": "gallery",
+      "database": "Goals Tracker",
+      "collectionId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "parentId": "3b832844-b64c-8372-a93a-0120b2b00431",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "47a32844-b64c-8206-811a-887375995de7",
+      "name": "Tasks",
+      "type": "list",
+      "database": "Goals Tracker / Tasks",
+      "collectionId": "78432844-b64c-830a-9240-87c803518341",
+      "parentId": "23932844-b64c-82e3-ae4a-8198f9b93341",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "56c32844-b64c-8252-859f-880b0d6bec1b",
+      "name": "Areas",
+      "type": "gallery",
+      "database": "Goals Tracker / Areas",
+      "collectionId": "49732844-b64c-820a-b668-87e4e9b7f9ec",
+      "parentId": "5c832844-b64c-8327-bb83-01489d201ab5",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ada32844-b64c-8222-9d34-88ff5f73b9e0",
+      "name": "Accounts",
+      "type": "gallery",
+      "database": "FinanceTracker / Accounts",
+      "collectionId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "parentId": "1f132844-b64c-83d8-a259-01a58a87bc8d",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "fae32844-b64c-82a4-8211-88b777e77c8f",
+      "name": "Recent",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "68d32844-b64c-8273-ac95-81127d87ff62",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "41632844-b64c-82da-aca1-08cc3efeb232",
+      "name": "Daily",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "68d32844-b64c-8273-ac95-81127d87ff62",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "21e32844-b64c-83f1-83bb-08420ea8a9cb",
+      "name": "Weekly",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "68d32844-b64c-8273-ac95-81127d87ff62",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "f3632844-b64c-831e-aa5d-080e02ffeb34",
+      "name": "Monthly",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "68d32844-b64c-8273-ac95-81127d87ff62",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "16e32844-b64c-82d0-a53c-08e3b19843fd",
+      "name": "Yearly",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "68d32844-b64c-8273-ac95-81127d87ff62",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "52b32844-b64c-8391-9213-88698f918745",
+      "name": "Recent",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "3df32844-b64c-8275-bad2-01835bbaa8fe",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "99232844-b64c-83c0-84ee-8833b409d482",
+      "name": "Daily",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "3df32844-b64c-8275-bad2-01835bbaa8fe",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "e1a32844-b64c-8288-a9d8-88fc8896a652",
+      "name": "Weekly",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "3df32844-b64c-8275-bad2-01835bbaa8fe",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "32132844-b64c-8282-abd1-88e3ac05ac85",
+      "name": "Monthly",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "3df32844-b64c-8275-bad2-01835bbaa8fe",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "aff32844-b64c-83b3-bd72-88f66f591295",
+      "name": "Yearly",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "3df32844-b64c-8275-bad2-01835bbaa8fe",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "b0b32844-b64c-8354-8ab0-88d53864070d",
+      "name": "Budgets",
+      "type": "gallery",
+      "database": "FinanceTracker / Categories",
+      "collectionId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "parentId": "1bb32844-b64c-820b-af50-01a9a2621c5e",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "1ec32844-b64c-8268-aa2c-8806091185aa",
+      "name": "Recent Account Transfers",
+      "type": "list",
+      "database": "FinanceTracker / Accounts Transfers",
+      "collectionId": "d3332844-b64c-834f-96c3-07ec39d083df",
+      "parentId": "0b032844-b64c-8333-8e05-019cff706ff3",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "23732844-b64c-8301-b434-0828b27156b2",
+      "name": "Planning",
+      "type": "gallery",
+      "database": "FinanceTracker / Goals",
+      "collectionId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "parentId": "72432844-b64c-82ce-aa02-0156c7ca0c80",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "60132844-b64c-835f-b496-881bc4cc5851",
+      "name": "In Progress",
+      "type": "gallery",
+      "database": "FinanceTracker / Goals",
+      "collectionId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "parentId": "72432844-b64c-82ce-aa02-0156c7ca0c80",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "23432844-b64c-8321-8270-08bb097fc75a",
+      "name": "Achieved",
+      "type": "list",
+      "database": "FinanceTracker / Goals",
+      "collectionId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "parentId": "72432844-b64c-82ce-aa02-0156c7ca0c80",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "67c32844-b64c-8316-a3a2-8843f427abd2",
+      "name": "Subscriptions",
+      "type": "gallery",
+      "database": "FinanceTracker / Subscriptions",
+      "collectionId": "1c132844-b64c-821d-95b0-07557ec114d0",
+      "parentId": "52032844-b64c-82da-b31b-0103f7dd2571",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "2d132844-b64c-83d7-9d0a-88fd2daf6e4e",
+      "name": "Hide",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "0c732844-b64c-82b3-aef6-81d0250b1845",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "db232844-b64c-833c-8d69-083193ada62c",
+      "name": "Accounts",
+      "type": "chart",
+      "database": "Accounts",
+      "collectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "2d832844-b64c-8276-a900-08fd61c1d8a7",
+      "name": "Models",
+      "type": "chart",
+      "database": "Models",
+      "collectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ae832844-b64c-8379-aec5-88faa31d932d",
+      "name": "Instruments",
+      "type": "chart",
+      "database": "Symbols",
+      "collectionId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "06932844-b64c-83c8-ae15-88338b2ca507",
+      "name": "Type of Trade",
+      "type": "chart",
+      "database": "Types of Trades",
+      "collectionId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "00432844-b64c-820b-b40d-8861da4f509f",
+      "name": "Sessions",
+      "type": "chart",
+      "database": "Market Sessions",
+      "collectionId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "1e532844-b64c-8386-a5cd-08b05ef7b60c",
+      "name": "Entry TF",
+      "type": "chart",
+      "database": "Time Frames",
+      "collectionId": "43732844-b64c-8397-af0b-0788c4106852",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "da532844-b64c-8379-a80a-080ca8a0099e",
+      "name": "Confluences",
+      "type": "chart",
+      "database": "Confluences",
+      "collectionId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "c0e32844-b64c-8263-b7ec-88613d7dac71",
+      "name": "Key Levels",
+      "type": "chart",
+      "database": "Key Levels",
+      "collectionId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "bbf32844-b64c-83db-a1d6-8804a2a48f53",
+      "name": "Entry Signal",
+      "type": "chart",
+      "database": "Entry Signal",
+      "collectionId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "08332844-b64c-8248-ba50-88b3cae5a7e9",
+      "name": "Order Type",
+      "type": "chart",
+      "database": "Trading Order Types",
+      "collectionId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "c8232844-b64c-83a1-ad6f-08eb62b59b1a",
+      "name": "SL Management",
+      "type": "chart",
+      "database": "SL Management",
+      "collectionId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ccf32844-b64c-83f7-8a27-88a26b16b3da",
+      "name": "TP Management",
+      "type": "chart",
+      "database": "TP Management",
+      "collectionId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "29932844-b64c-8370-ada9-08366c0e9a49",
+      "name": "Market Conditions",
+      "type": "chart",
+      "database": "Market Conditions",
+      "collectionId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "parentId": "60532844-b64c-83d7-8fbe-0170cdd943ea",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "d3a32844-b64c-8247-a56a-08c63cce62e5",
+      "name": "Daily",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "5f932844-b64c-83c1-a8ae-88c12576aba4",
+      "name": "Weekly",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "6f032844-b64c-8363-b393-88bc8900dbdd",
+      "name": "Accounts",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "23b32844-b64c-8362-b7fc-8888a8ed7d32",
+      "name": "Models",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "07b32844-b64c-8399-850d-88e3dd206594",
+      "name": "Instruments",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "0b432844-b64c-820e-9c00-084022c9b6de",
+      "name": "Week Day",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "90a32844-b64c-8307-a8c3-88324c0d54c0",
+      "name": "Hours",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "20232844-b64c-8208-aee0-8866f43d03ac",
+      "name": "Type of Trade",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "6dc32844-b64c-8218-8d6b-08980868ea3a",
+      "name": "News Impact",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "7bd32844-b64c-837a-9d25-08ab2a4fdfc7",
+      "name": "Confluences",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "c7832844-b64c-8388-a772-08bc3b577c93",
+      "name": "Key Levels",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "e9132844-b64c-830f-9ae0-88ce4bfcc8f8",
+      "name": "Entry Signal",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "fef32844-b64c-832c-9fcc-88dc498eb062",
+      "name": "Sessions",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "aeb32844-b64c-82a8-b431-88c6e683a298",
+      "name": "Entry TF",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "72d32844-b64c-8384-9dad-08c9b75690dc",
+      "name": "Order Type",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "b3232844-b64c-8344-bbb9-88d7c24d71cf",
+      "name": "Market Conditions",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "a5332844-b64c-8338-b4ab-0806ac7e81e0",
+      "name": "SL Management",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "4f632844-b64c-8317-90fb-88b4a4a78e75",
+      "name": "TP Management",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "3f832844-b64c-82e2-8b6a-81579f2d6398",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "b8932844-b64c-8284-8af8-88b9318a99b0",
+      "name": "Positon",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "1a732844-b64c-8230-a4f9-084dfd46eabc",
+      "name": "Accounts",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "b8932844-b64c-83b1-8e98-88a51de76c31",
+      "name": "Models",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "dec32844-b64c-8264-83f2-08a1ca04de16",
+      "name": "Instruments",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "add32844-b64c-8367-a57f-8875b772e115",
+      "name": "Week Day",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "1ae32844-b64c-83c7-9d56-88f175ee0625",
+      "name": "Hours",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "4d732844-b64c-8288-aa2a-885212e8733f",
+      "name": "Type of Trade",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "7e432844-b64c-83a2-ba38-081493af13ed",
+      "name": "News Impact",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "19b32844-b64c-8212-b9ff-08d0ffb1fb89",
+      "name": "Sessions",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "73132844-b64c-8219-b349-0863d11e3b20",
+      "name": "Entry TF",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "c2232844-b64c-8350-a8b6-8869501b2198",
+      "name": "Confluences",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "61b32844-b64c-82a4-858d-0850559a125f",
+      "name": "Key Levels",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "b1632844-b64c-820c-8645-08b161a9ce6f",
+      "name": "Entry Signal",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "cbc32844-b64c-8348-ac7f-8852f72ef07c",
+      "name": "Order Type",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "81232844-b64c-8202-96a4-08f9d805a42b",
+      "name": "Market Conditions",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "9f932844-b64c-83b5-bf87-810d3b519e83",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "dca32844-b64c-839a-9f84-0848ebc28798",
+      "name": "Accounts",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "59432844-b64c-827e-867c-01640a085836",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "15d32844-b64c-82f9-af1f-08911c647d19",
+      "name": "Models",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "59432844-b64c-827e-867c-01640a085836",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "e0d32844-b64c-83aa-b3cd-087c3f9d47e7",
+      "name": "Accounts",
+      "type": "table",
+      "database": "Accounts",
+      "collectionId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "1c632844-b64c-82fc-8cdc-8873c9cddd67",
+      "name": "Account Report",
+      "type": "table",
+      "database": "Advance Report",
+      "collectionId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ea832844-b64c-82e4-bcc4-085b1e94609d",
+      "name": "Models",
+      "type": "table",
+      "database": "Models",
+      "collectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "f0532844-b64c-83cb-829c-0826cb514d0d",
+      "name": "Sessions",
+      "type": "table",
+      "database": "Market Sessions",
+      "collectionId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "2ff32844-b64c-83ba-ac75-0879a9e5cb61",
+      "name": "Symbols",
+      "type": "table",
+      "database": "Symbols",
+      "collectionId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "fbc32844-b64c-8268-a6ba-08525be54ba1",
+      "name": "Entry TimeFrames",
+      "type": "table",
+      "database": "Time Frames",
+      "collectionId": "43732844-b64c-8397-af0b-0788c4106852",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "35332844-b64c-826e-a37e-881354096091",
+      "name": "Confluences",
+      "type": "table",
+      "database": "Confluences",
+      "collectionId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "fe832844-b64c-82f3-878d-88c9aeb1b4b3",
+      "name": "Key Levels",
+      "type": "table",
+      "database": "Key Levels",
+      "collectionId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "88c32844-b64c-836e-811b-88cdfe70d57f",
+      "name": "Entry Signal",
+      "type": "table",
+      "database": "Entry Signal",
+      "collectionId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "e8f32844-b64c-8294-b4ed-8891c419c183",
+      "name": "Market Conditions",
+      "type": "table",
+      "database": "Market Conditions",
+      "collectionId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ee432844-b64c-838c-b84a-0878bef5210b",
+      "name": "Entries Performance",
+      "type": "table",
+      "database": "Entry Performance",
+      "collectionId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "81e32844-b64c-82bd-92e9-08a92c6aa398",
+      "name": "SL Management",
+      "type": "table",
+      "database": "SL Management",
+      "collectionId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "fd732844-b64c-8261-920e-0867aee713f8",
+      "name": "TP Management",
+      "type": "table",
+      "database": "TP Management",
+      "collectionId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "0a232844-b64c-83e8-9666-88173427bc16",
+      "name": "News Impact",
+      "type": "table",
+      "database": "News Impact",
+      "collectionId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "4df32844-b64c-83d9-9df9-08339f4aa546",
+      "name": "Types of Trades",
+      "type": "table",
+      "database": "Types of Trades",
+      "collectionId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "96d32844-b64c-8298-9f96-0859734db21c",
+      "name": "Mistakes",
+      "type": "table",
+      "database": "Trade Mistakes",
+      "collectionId": "74332844-b64c-8210-92fe-077091aa536a",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "a1632844-b64c-8308-a6a8-8801b9e22b2b",
+      "name": "Order Types",
+      "type": "table",
+      "database": "Trading Order Types",
+      "collectionId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "50632844-b64c-8281-a215-88c80105432d",
+      "name": "Setup Grade",
+      "type": "table",
+      "database": "Setup Grade",
+      "collectionId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "b4932844-b64c-82fe-83d3-08a9f8688c60",
+      "name": "Markets",
+      "type": "table",
+      "database": "Markets",
+      "collectionId": "00532844-b64c-83a4-99f4-078bcee4616e",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "02e32844-b64c-8395-bfe9-0882c51fa33e",
+      "name": "by Years",
+      "type": "table",
+      "database": "Date Year Report",
+      "collectionId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "32a32844-b64c-83bd-9181-8803cfda82c5",
+      "name": "by Month",
+      "type": "table",
+      "database": "Date Month Report",
+      "collectionId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "27c32844-b64c-8241-8f02-88dbda3a8d01",
+      "name": "by Day",
+      "type": "table",
+      "database": "Date Day Report",
+      "collectionId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "ef732844-b64c-833e-847b-08e54049bea3",
+      "name": "by Hours",
+      "type": "table",
+      "database": "Date Hour Report",
+      "collectionId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "5f732844-b64c-83f8-a92d-082546872d57",
+      "name": "Today Report",
+      "type": "table",
+      "database": "Daily Reports",
+      "collectionId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "18032844-b64c-836c-b283-0823603f88bc",
+      "name": "Current Month Report",
+      "type": "table",
+      "database": "Monthly Reports",
+      "collectionId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "29c32844-b64c-8268-9ccd-08a1da32754f",
+      "name": "Current Year Report",
+      "type": "table",
+      "database": "Yearly Reports",
+      "collectionId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "76832844-b64c-83af-b1e5-88e35d9426b0",
+      "name": "Transactions",
+      "type": "table",
+      "database": "Transactions / Database",
+      "collectionId": "55232844-b64c-824c-89af-8736180e520f",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "bf532844-b64c-82bc-9101-88e995297a1c",
+      "name": "Setting",
+      "type": "table",
+      "database": "System Setting",
+      "collectionId": "20732844-b64c-838b-a702-0760251c2bbd",
+      "parentId": "04b32844-b64c-8273-9479-016247e9ed22",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "2e832844-b64c-8203-aeaa-08c7ab070767",
+      "name": "Backtest",
+      "type": "table",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "db032844-b64c-832d-b63e-81968e4c24f6",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "a0f32844-b64c-8338-bf39-88a45ae7a40e",
+      "name": "Open",
+      "type": "table",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "db032844-b64c-832d-b63e-81968e4c24f6",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "69432844-b64c-8396-9110-882e1a26c2f3",
+      "name": "Backtest Gallery",
+      "type": "gallery",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "db032844-b64c-832d-b63e-81968e4c24f6",
+      "filterCount": 1,
+      "inOriginal250": true
+    },
+    {
+      "id": "ee232844-b64c-83a5-9058-087ffb66716b",
+      "name": " ",
+      "type": "table",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "db032844-b64c-832d-b63e-81968e4c24f6",
+      "filterCount": 0,
+      "inOriginal250": true
+    },
+    {
+      "id": "49532844-b64c-83de-90b3-88ecfe31abe3",
+      "name": "Cumulative P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "c0232844-b64c-8250-ba0a-018fba8e82d9",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "39232844-b64c-83e9-bdd6-086b94e20f6a",
+      "name": "Daily P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "c0232844-b64c-8250-ba0a-018fba8e82d9",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "2ea32844-b64c-8261-a060-88f5873bf534",
+      "name": "Weekly P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "c0232844-b64c-8250-ba0a-018fba8e82d9",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "56d32844-b64c-83ba-86e9-08520c3083d6",
+      "name": "Monthly P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "c0232844-b64c-8250-ba0a-018fba8e82d9",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "45632844-b64c-833d-b92c-083224df34b9",
+      "name": "Position P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "4b932844-b64c-83b8-ad5b-88d5cdb299e1",
+      "name": "Account P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "d9632844-b64c-83d5-9bac-080f0774f7b9",
+      "name": "Model P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "73332844-b64c-828d-86f2-883634ac438d",
+      "name": "Instruments P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "40d32844-b64c-8293-a18d-08cd89b10e68",
+      "name": "Week Day P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "70732844-b64c-8362-8079-08b7041fffd4",
+      "name": "Hours P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "a6c32844-b64c-8354-838d-88c5563b61a6",
+      "name": "Type of Trade P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "21032844-b64c-832c-925f-88a606495ff0",
+      "name": "Entry-TF P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "e0d32844-b64c-8325-9cd0-08c8631474a7",
+      "name": "Session P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "62a32844-b64c-82b8-9487-8821f34a81c5",
+      "name": "Confluences P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "c8932844-b64c-828d-b77e-88ef3020f009",
+      "name": "Key Levels P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "c9032844-b64c-8275-9d70-08988e6961eb",
+      "name": "Entry-Signal P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "c9f32844-b64c-83c5-9710-089d2d36f518",
+      "name": "News-Impact P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "54b32844-b64c-837c-a6e8-0872740b347f",
+      "name": "Order-Type P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "fd632844-b64c-831d-b195-086322ade0b4",
+      "name": "Market Conditions P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "3b132844-b64c-8361-906e-88e088394693",
+      "name": "SL Management P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "84432844-b64c-8375-92a8-08ce12f880d8",
+      "name": "TP Management P/L",
+      "type": "chart",
+      "database": "Trades",
+      "collectionId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "parentId": "4fd32844-b64c-8302-87d0-8112603b0cf3",
+      "filterCount": 2,
+      "inOriginal250": true
+    },
+    {
+      "id": "f6732844-b64c-832c-b118-88ad78a50238",
+      "name": "Habits",
+      "type": "table",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "65032844-b64c-838c-88c5-01250d97f758",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "65b32844-b64c-8357-bef2-08d6ddb406e9",
+      "name": "This Month",
+      "type": "gallery",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "65032844-b64c-838c-88c5-01250d97f758",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "84d32844-b64c-8245-a493-085b4a04ea85",
+      "name": "This Year",
+      "type": "gallery",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "65032844-b64c-838c-88c5-01250d97f758",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "94a32844-b64c-8307-b0d1-0826df656e09",
+      "name": " ",
+      "type": "table",
+      "database": "Habits Setting",
+      "collectionId": "e1332844-b64c-82f1-ace8-07cf3169e68a",
+      "parentId": "65032844-b64c-838c-88c5-01250d97f758",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "d8132844-b64c-83e8-b662-08ae7abbfdf1",
+      "name": " ",
+      "type": "table",
+      "database": "Habits",
+      "collectionId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "parentId": "65032844-b64c-838c-88c5-01250d97f758",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "f6032844-b64c-8292-810c-08e34a7b4caf",
+      "name": "Goals",
+      "type": "gallery",
+      "database": "Goals Tracker",
+      "collectionId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "parentId": "94332844-b64c-8389-ad02-8162d5893a03",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "dc032844-b64c-83f2-a8ae-882c5f78bb48",
+      "name": "Areas",
+      "type": "gallery",
+      "database": "Goals Tracker / Areas",
+      "collectionId": "49732844-b64c-820a-b668-87e4e9b7f9ec",
+      "parentId": "94332844-b64c-8389-ad02-8162d5893a03",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "45732844-b64c-83f1-bb67-887d9965c980",
+      "name": " ",
+      "type": "list",
+      "database": "Goals Tracker",
+      "collectionId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "parentId": "94332844-b64c-8389-ad02-8162d5893a03",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "52f32844-b64c-83fb-98c7-887f9445e479",
+      "name": " ",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "94332844-b64c-8389-ad02-8162d5893a03",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "49532844-b64c-8247-b5d9-88574acc57a5",
+      "name": "Today",
+      "type": "table",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "c3532844-b64c-82cf-bf96-81927accc63a",
+      "filterCount": 2,
+      "inOriginal250": false
+    },
+    {
+      "id": "fa332844-b64c-8253-bdf6-8878cbc88714",
+      "name": "Kanban",
+      "type": "board",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "c3532844-b64c-82cf-bf96-81927accc63a",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "28432844-b64c-8356-a40c-08fc8c531b6a",
+      "name": null,
+      "type": "timeline",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "c3532844-b64c-82cf-bf96-81927accc63a",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "5ae32844-b64c-820b-bebf-0808acfd967e",
+      "name": null,
+      "type": "calendar",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "c3532844-b64c-82cf-bf96-81927accc63a",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "bf232844-b64c-82c2-b3ec-887b921e792c",
+      "name": "Tags",
+      "type": "table",
+      "database": "Task-Tags DataBase",
+      "collectionId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "parentId": "c3532844-b64c-82cf-bf96-81927accc63a",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "a1532844-b64c-82dc-9260-8843f6153f9b",
+      "name": "Archived",
+      "type": "table",
+      "database": "Tasks DataBase",
+      "collectionId": "be532844-b64c-83c9-8547-87574165e68a",
+      "parentId": "c3532844-b64c-82cf-bf96-81927accc63a",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "b2932844-b64c-8350-b20d-883f4ec5244d",
+      "name": "All Notebooks",
+      "type": "gallery",
+      "database": "Notebooks",
+      "collectionId": "8bc32844-b64c-82c4-88d7-072402c8ccbd",
+      "parentId": "91632844-b64c-83e2-a5ab-8135355042a3",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "9e232844-b64c-82cd-a76f-883162b8b67d",
+      "name": "All Notes",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "09c32844-b64c-8248-b253-812144dadc07",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "44432844-b64c-8209-8340-080245c3baad",
+      "name": " ",
+      "type": "gallery",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "09c32844-b64c-8248-b253-812144dadc07",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "0e432844-b64c-83d5-8676-08678a45bcc7",
+      "name": "Inbox",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "09c32844-b64c-8248-b253-812144dadc07",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "8bd32844-b64c-8287-8af7-888d5fae495a",
+      "name": "Processing",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "09c32844-b64c-8248-b253-812144dadc07",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "26032844-b64c-8343-851e-88ed46a43424",
+      "name": "Completed",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "09c32844-b64c-8248-b253-812144dadc07",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "ae732844-b64c-8241-857c-0849a66cf939",
+      "name": "Types",
+      "type": "gallery",
+      "database": "Note Type",
+      "collectionId": "24a32844-b64c-8221-b226-07e29e84f2fe",
+      "parentId": "09c32844-b64c-8248-b253-812144dadc07",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "a4f32844-b64c-82ac-883b-08f9cbc00b5d",
+      "name": "Archived",
+      "type": "list",
+      "database": "Notes",
+      "collectionId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "parentId": "09c32844-b64c-8248-b253-812144dadc07",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "ce432844-b64c-8275-acc6-08cc546cb24a",
+      "name": " ",
+      "type": "gallery",
+      "database": "Resources Items",
+      "collectionId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "parentId": "05d32844-b64c-822b-b4c2-81cdd8635fa1",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "b5632844-b64c-8371-8478-08d7eb6d15cd",
+      "name": " ",
+      "type": "table",
+      "database": "Resources Items",
+      "collectionId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "parentId": "05d32844-b64c-822b-b4c2-81cdd8635fa1",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "3a832844-b64c-8304-93c5-88215aac0f77",
+      "name": " ",
+      "type": "board",
+      "database": "Resources Items",
+      "collectionId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "parentId": "05d32844-b64c-822b-b4c2-81cdd8635fa1",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "7eb32844-b64c-826a-a98d-086a7bb45182",
+      "name": "Categories",
+      "type": "gallery",
+      "database": "Resources Categories",
+      "collectionId": "d0232844-b64c-8375-8a55-87cb6d496503",
+      "parentId": "b9a32844-b64c-828f-b523-011d698706df",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "46632844-b64c-82b8-9c33-88fc9eaef93b",
+      "name": "Types",
+      "type": "gallery",
+      "database": "Resources Type",
+      "collectionId": "81732844-b64c-83d7-a883-875cfbd8934a",
+      "parentId": "b9a32844-b64c-828f-b523-011d698706df",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "28632844-b64c-8218-b8bb-089601307bff",
+      "name": "Quotes",
+      "type": "gallery",
+      "database": "Books Quotes",
+      "collectionId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "parentId": "e9432844-b64c-83a0-829c-81b9e7bf8831",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "3cd32844-b64c-830c-b298-083c6e2cfd47",
+      "name": "Favorites",
+      "type": "gallery",
+      "database": "Books Quotes",
+      "collectionId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "parentId": "e9432844-b64c-83a0-829c-81b9e7bf8831",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "95b32844-b64c-8206-ae15-08274e527dd4",
+      "name": "Books",
+      "type": "table",
+      "database": "Books Quotes",
+      "collectionId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "parentId": "e9432844-b64c-83a0-829c-81b9e7bf8831",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "17c32844-b64c-82bd-9afe-889a7d6dd697",
+      "name": "Hide",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "e9432844-b64c-83a0-829c-81b9e7bf8831",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "9d832844-b64c-83b4-b403-0857f2230225",
+      "name": "Active Books",
+      "type": "gallery",
+      "database": "Books",
+      "collectionId": "63b32844-b64c-826a-b184-87803975f863",
+      "parentId": "d2b32844-b64c-8280-8fe0-813cdc2d885e",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "60632844-b64c-828e-b0bd-08d6ec39ad55",
+      "name": "Goals",
+      "type": "gallery",
+      "database": "Books",
+      "collectionId": "63b32844-b64c-826a-b184-87803975f863",
+      "parentId": "64c32844-b64c-826e-86bf-819b36fe44af",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "6f632844-b64c-8212-aea3-086b5320356a",
+      "name": "Hide",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "64c32844-b64c-826e-86bf-819b36fe44af",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "93c32844-b64c-8305-a8ce-082fbdb20fee",
+      "name": "This Month",
+      "type": "gallery",
+      "database": "FinanceTracker / Categories",
+      "collectionId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "parentId": "92e32844-b64c-8289-954f-016dc0c61df5",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "30b32844-b64c-83ad-b048-88a94ddeb5fe",
+      "name": "Hide",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "92e32844-b64c-8289-954f-016dc0c61df5",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "55432844-b64c-827f-96a4-081e4d15465c",
+      "name": "Accounts",
+      "type": "gallery",
+      "database": "FinanceTracker / Accounts",
+      "collectionId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "parentId": "a0332844-b64c-82de-b7c3-0137188fc033",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "ec132844-b64c-822e-82ca-888089e3fb86",
+      "name": "Recent Account Transfers",
+      "type": "list",
+      "database": "FinanceTracker / Accounts Transfers",
+      "collectionId": "d3332844-b64c-834f-96c3-07ec39d083df",
+      "parentId": "a0332844-b64c-82de-b7c3-0137188fc033",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "eee32844-b64c-82b3-b417-087daac7248e",
+      "name": " ",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "a0332844-b64c-82de-b7c3-0137188fc033",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "40332844-b64c-831f-b3a1-085526c15c29",
+      "name": "Recently",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "65532844-b64c-8216-a197-811da8b3a219",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "84e32844-b64c-82d8-a525-0867ff6633a3",
+      "name": "Daily",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "65532844-b64c-8216-a197-811da8b3a219",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "eb032844-b64c-83c8-8b11-88a0d8256254",
+      "name": "Weekly",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "65532844-b64c-8216-a197-811da8b3a219",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "df432844-b64c-8347-88e9-88d064841e1b",
+      "name": "Monthly",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "65532844-b64c-8216-a197-811da8b3a219",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "ae532844-b64c-82dd-923a-08d030b89642",
+      "name": "Yearly",
+      "type": "list",
+      "database": "FinanceTracker / Incomes",
+      "collectionId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "parentId": "65532844-b64c-8216-a197-811da8b3a219",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "c0332844-b64c-829e-af1d-8888cb701e21",
+      "name": " ",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "65532844-b64c-8216-a197-811da8b3a219",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "04b32844-b64c-83e5-b786-0813116ba3c8",
+      "name": "Recently",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "01232844-b64c-8231-b586-01607fd8d66d",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "1c232844-b64c-83a0-9d4f-88a5b5e00d04",
+      "name": "Daily",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "01232844-b64c-8231-b586-01607fd8d66d",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "10d32844-b64c-82eb-a360-88fd77eeb14a",
+      "name": "Weekly",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "01232844-b64c-8231-b586-01607fd8d66d",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "c5a32844-b64c-82da-a5a5-0855372c086f",
+      "name": "Monthly",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "01232844-b64c-8231-b586-01607fd8d66d",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "9e632844-b64c-8354-9611-88f4dfb642e8",
+      "name": "Yearly",
+      "type": "list",
+      "database": "FinanceTracker / Expenses",
+      "collectionId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "parentId": "01232844-b64c-8231-b586-01607fd8d66d",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "1a032844-b64c-82f8-9d46-883c08a50d71",
+      "name": " ",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "01232844-b64c-8231-b586-01607fd8d66d",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "69532844-b64c-8248-a57b-083f6130b2b6",
+      "name": "Total Balance",
+      "type": "chart",
+      "database": "FinanceTracker / Accounts",
+      "collectionId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "parentId": "4f532844-b64c-8313-8d67-012a054e971e",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "dcb32844-b64c-82ff-a8c6-0881b4deed40",
+      "name": "Planning",
+      "type": "gallery",
+      "database": "FinanceTracker / Goals",
+      "collectionId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "parentId": "86832844-b64c-82f0-b128-0132b01144a6",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "dab32844-b64c-82a5-b92a-08f32d8b5e4b",
+      "name": "In Progress",
+      "type": "gallery",
+      "database": "FinanceTracker / Goals",
+      "collectionId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "parentId": "86832844-b64c-82f0-b128-0132b01144a6",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "a8332844-b64c-826f-8541-08e9bbc0d0de",
+      "name": "Achieved",
+      "type": "list",
+      "database": "FinanceTracker / Goals",
+      "collectionId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "parentId": "86832844-b64c-82f0-b128-0132b01144a6",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "3d332844-b64c-836c-9d7f-08d84a1079c9",
+      "name": "Hide",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "86832844-b64c-82f0-b128-0132b01144a6",
+      "filterCount": 1,
+      "inOriginal250": false
+    },
+    {
+      "id": "1a432844-b64c-8275-ae3e-88f5cebaa8ab",
+      "name": "Subscriptions",
+      "type": "list",
+      "database": "FinanceTracker / Subscriptions",
+      "collectionId": "1c132844-b64c-821d-95b0-07557ec114d0",
+      "parentId": "2ce32844-b64c-82ce-9c05-01a4672569f1",
+      "filterCount": 0,
+      "inOriginal250": false
+    },
+    {
+      "id": "e0b32844-b64c-8226-9206-8897e433fef5",
+      "name": "Hide",
+      "type": "list",
+      "database": "Empty_DB",
+      "collectionId": "d5d32844-b64c-83c1-aba8-0725baf9b94e",
+      "parentId": "2ce32844-b64c-82ce-9c05-01a4672569f1",
+      "filterCount": 1,
+      "inOriginal250": false
+    }
+  ]
+}

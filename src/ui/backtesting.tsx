@@ -37,7 +37,9 @@ import {
   type RunRecord,
   type StudyRecord,
 } from "../domain/backtest-repository";
+import { calculatedGross } from "../domain/backtest-metrics";
 import { createSubmitGate } from "../domain/trade-repository";
+import { AnalyticsPanel } from "./analytics-panels";
 
 type View =
   | { name: "list" }
@@ -79,6 +81,12 @@ export function BacktestingHome() {
   const [runs, setRuns] = useState<RunRecord[]>([]);
   const [accounts, setAccounts] = useState<{ id: string; label: string | null }[]>([]);
   const [accountId, setAccountId] = useState("");
+  const [entryPrice, setEntryPrice] = useState("");
+  const [exitPrice, setExitPrice] = useState("");
+  const [quantity, setQuantity] = useState("");
+  const [multiplier, setMultiplier] = useState("");
+  const [priceCurrency, setPriceCurrency] = useState("");
+  const [writeGross, setWriteGross] = useState(false);
   const gate = useRef(createSubmitGate()).current;
 
   const refresh = useCallback(async () => {
@@ -156,6 +164,15 @@ export function BacktestingHome() {
         decision,
         skipReason: decision === "skipped" ? reason : null,
         trade: decision === "taken" ? { title: study?.title ?? "Backtest trade", status: "Open", accountId: accountId || null } : undefined,
+        prices: decision === "taken" && (entryPrice || exitPrice || quantity || multiplier || priceCurrency) ? {
+          mode: writeGross ? "calculated" : "manual",
+          applyCalculatedGross: writeGross,
+          entryPrice: entryPrice || null,
+          exitPrice: exitPrice || null,
+          quantity: quantity || null,
+          contractMultiplier: multiplier || null,
+          resultCurrency: priceCurrency || null,
+        } : undefined,
       });
       setObservedAt("");
       setReason("");
@@ -216,12 +233,16 @@ export function BacktestingHome() {
       ) : null}
       {view.name === "run" && run && report ? (
         <>
+          <AnalyticsPanel title="Run analytics" population="run" runId={run.id} phase={run.phase} locked />
           <SectionCard title={run.status}>
             <MetadataText>Snapshot {run.snapshotSha256.slice(0, 12)} · {run.phase}</MetadataText>
             <MetadataText>Open trades: {report.openTrades}. Taken {report.taken}. Skipped {report.skipped}.</MetadataText>
             <MetadataText>Take rate {availability(report.takeRate)}. Win rate {availability(report.winRate)}.</MetadataText>
             <MetadataText>Extension metrics. Net {availability(report.net)}. Profit factor {availability(report.profitFactor)}.</MetadataText>
             <MetadataText>Expectancy {availability(report.expectancy)}. Drawdown {availability(report.drawdown.money)}.</MetadataText>
+            <MetadataText>Average gain {availability(report.averageGain)}. Average loss {availability(report.averageLoss)}. Average fees {availability(report.averageFees)}.</MetadataText>
+            <MetadataText>Best {availability(report.bestTrade)}. Worst {availability(report.worstTrade)}. These are Net PnL extremes, not best decisions.</MetadataText>
+            <MetadataText>These numbers use the run relation. The source Backtest? formula is not rewritten.</MetadataText>
             {run.status === "Running" ? <SecondaryButton label="Pause" onPress={() => void pauseRun(connection, run.id).then(refresh).catch((error: unknown) => setMessage(error instanceof Error ? error.message : "The run stayed running."))} /> : null}
             {run.status === "Paused" ? <SecondaryButton label="Resume" onPress={() => void resumeRun(connection, run.id).then(refresh).catch((error: unknown) => setMessage(error instanceof Error ? error.message : "The run stayed paused."))} /> : null}
             {run.status === "Running" || run.status === "Paused" ? <SecondaryButton label="Finish run" onPress={() => void completeRun(connection, run.id).then(refresh).catch((error: unknown) => setMessage(error instanceof Error ? error.message : "The run stayed open."))} /> : null}
@@ -236,6 +257,13 @@ export function BacktestingHome() {
                   {accounts.map((item) => (
                     <PressableRow key={item.id} label={item.label ?? "Backtest account"} detail={accountId === item.id ? "Selected" : "Use this account"} onPress={() => setAccountId(item.id)} />
                   ))}
+                  {field("Entry price, only if you know it", entryPrice, setEntryPrice)}
+                  {field("Exit price, only if you know it", exitPrice, setExitPrice)}
+                  {field("Signed quantity", quantity, setQuantity)}
+                  {field("Contract multiplier, only if the contract states it", multiplier, setMultiplier)}
+                  {field("Result currency", priceCurrency, setPriceCurrency)}
+                  <MetadataText>{`Calculated gross: ${availability(calculatedGross({ entryPrice, exitPrice, quantity, contractMultiplier: multiplier, resultCurrency: priceCurrency }))}. An unknown multiplier stays incomplete.`}</MetadataText>
+                  <SecondaryButton label={writeGross ? "Gross PnL will be written" : "Do not write Gross PnL"} onPress={() => setWriteGross((value) => !value)} />
                 </>
               ) : null}
               {decision === "skipped" ? field("Reason, optional", reason, setReason) : null}

@@ -16,6 +16,7 @@ import { FinancialValueText, HeadingText, SupportingText } from "../../src/desig
 import { quickActions, type DestinationId } from "../../src/navigation/destinations";
 import { hrefForDestination } from "../../src/navigation/href";
 import { screenBlueprints } from "../../src/navigation/screen-blueprints";
+import { AnalyticsPanel } from "../../src/ui/analytics-panels";
 import { DatabaseStatusBanner } from "../../src/ui/empty-state";
 import { TradeSummaryCard } from "../../src/ui/trade-journal";
 
@@ -55,6 +56,7 @@ export default function DashboardScreen() {
           <PlaceholderPanel key={section.title} title={section.title} message={section.message} />
         ),
       )}
+      <AnalyticsPanel title="Live analytics" population="live" locked />
       <ElevatedCard>
         <HeadingText>Quick actions</HeadingText>
         <QuickActionPanel actions={actions} onPress={openAction} />
