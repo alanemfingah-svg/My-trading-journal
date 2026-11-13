@@ -10,7 +10,9 @@ The Android foundation already used four bottom tabs: Dashboard, Journal, Chart,
 
 ## Character
 
-The interface should feel precise, calm, and readable over long sessions. It is a private trading journal. It is not a social feed, a gambling screen, or a marketing dashboard.
+The interface should feel precise, calm, and readable over long sessions. Prompt 05 sets the preferred identity from the Notion journal page and the warm Canva references: ivory and cream paper, sand, a muted peach accent, a balanced blue for actions, muted green and red for later results, and amber for warnings. The dark theme uses warm brown-black surfaces rather than a black-and-neon trading screen. Those references supply qualities only. Their promotional layouts, stock photographs, and eBook pages are not journal screens.
+
+It is a private trading journal. It is not a social feed, a gambling screen, or a marketing dashboard.
 
 Accent color is reserved for the selected tab, the primary button, and the selected segment. Positive and negative colors exist for future financial results. They are not used to say that a decision was good or bad. Prompt 04 does not show a result, so those colors are not applied to sample numbers.
 

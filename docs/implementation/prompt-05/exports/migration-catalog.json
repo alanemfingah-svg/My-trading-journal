@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "prompt-05",
+  "migrations": [
+    {
+      "version": "001_foundation",
+      "createsBusinessTables": false
+    },
+    {
+      "version": "002_canonical_business",
+      "sha256": "22118c528ab13db7278060040c798c20916a500e8145fa982506fb686b59af1a",
+      "createsBusinessTables": true
+    }
+  ]
+}

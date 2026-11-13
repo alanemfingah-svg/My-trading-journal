@@ -20,6 +20,7 @@ function RootStack() {
       >
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="destination/[id]" />
+        <Stack.Screen name="configure/[table]" />
       </Stack>
     </AppRoot>
   );

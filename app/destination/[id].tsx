@@ -12,6 +12,8 @@ import {
   ScreenHeader,
   SecondaryButton,
 } from "../../src/design-system/components";
+import { ConfigurationEditor } from "../../src/ui/configuration-editor";
+import { ConfigurationIndex } from "../../src/ui/configuration-index";
 import { destinationById } from "../../src/navigation/destinations";
 import { screenBlueprints } from "../../src/navigation/screen-blueprints";
 
@@ -28,6 +30,9 @@ export default function DestinationScreen() {
     );
   }
 
+  if (destination.id === "accounts") return <ConfigurationEditor table="trading_accounts" />;
+  if (destination.id === "models") return <ConfigurationEditor table="models" />;
+  if (destination.id === "system") return <ConfigurationIndex />;
   const blueprint = screenBlueprints[destination.id];
   const inactive = destination.id.startsWith("new-");
 

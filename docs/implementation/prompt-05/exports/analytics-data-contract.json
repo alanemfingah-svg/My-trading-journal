@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "prompt-05",
+  "calculatedNow": false,
+  "consolidatedMoney": "unavailable-until-one-verified-currency",
+  "consolidatedWinRateRequiresApproval": true,
+  "executionClasses": ["Win", "Loss", "Break-even"],
+  "financialResults": ["positive", "negative", "zero", "unavailable"],
+  "streakDomains": {
+    "trading": "trading-win-loss-streak",
+    "model": "model-streak",
+    "habit": "habit-streak",
+    "browserWidget": "historical-browser-streak-widget"
+  },
+  "changeEvents": ["record.created", "record.updated", "record.deleted"],
+  "query": {
+    "identity": "listTradeIds",
+    "distinct": true,
+    "filters": ["accountId", "accountType", "status"],
+    "doesNotSumMoney": true
+  },
+  "summaryMetrics": [
+    {"id": "closed-trades", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "winning-trades", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "losing-trades", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "break-even-trades", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "win-rate", "classification": "source-formula-preserved", "calculatedIn": "prompt-06"},
+    {"id": "gross-pnl", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "fees", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "net-pnl", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "best-trade", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "worst-trade", "classification": "source-supported", "calculatedIn": "prompt-10"},
+    {"id": "actual-rr", "classification": "manual-source-value", "calculatedIn": "not-a-formula"}
+  ]
+}

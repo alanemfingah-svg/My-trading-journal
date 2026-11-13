@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prompt-05-exports",
+  "type": "object",
+  "required": ["business-schema", "source-property-mapping", "relation-implementation", "requirement-traceability", "analytics-data-contract", "migration-catalog"],
+  "properties": {
+    "business-schema": {
+      "type": "object",
+      "required": ["physicalTables", "junctionTables", "foreignKeys", "unresolvedRelations", "formulas", "formulaEdges", "functions", "views", "templates", "collections", "sqlSha256"],
+      "properties": {
+        "physicalTables": {"const": 74},
+        "junctionTables": {"const": 60},
+        "foreignKeys": {"const": 82},
+        "unresolvedRelations": {"const": 5},
+        "formulas": {"const": 423},
+        "formulaEdges": {"const": 3924},
+        "functions": {"const": 60},
+        "views": {"const": 309},
+        "templates": {"const": 69},
+        "collections": {"const": 75}
+      }
+    },
+    "requirement-traceability": {
+      "type": "object",
+      "required": ["requirements"],
+      "properties": {
+        "requirements": {
+          "type": "array",
+          "minItems": 50,
+          "maxItems": 50,
+          "items": {
+            "type": "object",
+            "required": ["id", "description", "source", "owningPrompt", "status", "verification", "ownerApprovalRequired"]
+          }
+        }
+      }
+    },
+    "analytics-data-contract": {
+      "type": "object",
+      "required": ["calculatedNow", "summaryMetrics", "streakDomains", "consolidatedWinRateRequiresApproval"],
+      "properties": {
+        "calculatedNow": {"const": false},
+        "consolidatedWinRateRequiresApproval": {"const": true}
+      }
+    },
+    "migration-catalog": {
+      "type": "object",
+      "required": ["migrations"],
+      "properties": {
+        "migrations": {"type": "array", "minItems": 2}
+      }
+    }
+  }
+}

@@ -1,0 +1,758 @@
+{
+  "schemaVersion": "prompt-05",
+  "foreignKeys": 82,
+  "junctions": [
+    {
+      "table": "symbols__setting",
+      "relationshipId": "rel:cb932844-b64c-83a2-9ae5-87aa4f204257/lgC;",
+      "sourceTable": "symbols",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "lgC;",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "time_frames__setting",
+      "relationshipId": "rel:43732844-b64c-8397-af0b-0788c4106852/If<|",
+      "sourceTable": "time_frames",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "If<|",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "models__setting",
+      "relationshipId": "rel:a0b32844-b64c-82f1-862e-079eaaae97ea/zMqH",
+      "sourceTable": "models",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "zMqH",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "confluences__live_trades",
+      "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/B@Sf__ae732844-b64c-83ac-bc3d-877f1583856a/QzM=",
+      "sourceTable": "confluences",
+      "targetTable": "trades",
+      "sourcePropertyId": "B@Sf",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "confluences__setting",
+      "relationshipId": "rel:2a832844-b64c-8346-9222-07db263cdc4e/F<NI",
+      "sourceTable": "confluences",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "F<NI",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "entry_signal__setting",
+      "relationshipId": "rel:dd132844-b64c-82bf-a07c-07e75ed68958/\\dAV",
+      "sourceTable": "entry_signal",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "\\dAV",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trading_order_types__setting",
+      "relationshipId": "rel:5eb32844-b64c-835c-8643-8726933e231a/nalm",
+      "sourceTable": "trading_order_types",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "nalm",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "types_of_trades__setting",
+      "relationshipId": "rel:c1332844-b64c-839c-bb3e-078af1de2437/<;Ta",
+      "sourceTable": "types_of_trades",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "<;Ta",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "bias_review__related_bias_review",
+      "relationshipId": "rel:fab32844-b64c-82e6-b60c-87f8b2ff0c43/XL?E",
+      "sourceTable": "bias_review",
+      "targetTable": "bias_review",
+      "sourcePropertyId": "XL?E",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "bias_stats_year__bias_review",
+      "relationshipId": "rel:07232844-b64c-8308-8ecf-875710804087/@H;b",
+      "sourceTable": "bias_stats_year",
+      "targetTable": "bias_review",
+      "sourcePropertyId": "@H;b",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "bias_stats_current_year__bias_review",
+      "relationshipId": "rel:0cb32844-b64c-82b7-9d41-87c6e702e670/@H;b",
+      "sourceTable": "bias_stats_current_year",
+      "targetTable": "bias_review",
+      "sourcePropertyId": "@H;b",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "bias_stats_month__bias_review",
+      "relationshipId": "rel:40e32844-b64c-8317-b13c-87d16117b5a1/@H;b",
+      "sourceTable": "bias_stats_month",
+      "targetTable": "bias_review",
+      "sourcePropertyId": "@H;b",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "bias_stats_current_month__bias_review",
+      "relationshipId": "rel:31c32844-b64c-826b-a492-0740d5b65feb/@H;b",
+      "sourceTable": "bias_stats_current_month",
+      "targetTable": "bias_review",
+      "sourcePropertyId": "@H;b",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "bias_stats_week_days__bias_review",
+      "relationshipId": "rel:ba832844-b64c-8246-bf27-87f0446a4767/@H;b",
+      "sourceTable": "bias_stats_week_days",
+      "targetTable": "bias_review",
+      "sourcePropertyId": "@H;b",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "bias_stats_current_week__bias_review",
+      "relationshipId": "rel:23732844-b64c-8284-b7c1-877eed494b4b/@H;b",
+      "sourceTable": "bias_stats_current_week",
+      "targetTable": "bias_review",
+      "sourcePropertyId": "@H;b",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "market_sessions__setting",
+      "relationshipId": "rel:82b32844-b64c-8348-8f54-07554f4e4b82/ckki",
+      "sourceTable": "market_sessions",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "ckki",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "key_levels__live_trades",
+      "relationshipId": "rel:18532844-b64c-83d4-8c4f-071b99d123d4/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/PqI~",
+      "sourceTable": "key_levels",
+      "targetTable": "trades",
+      "sourcePropertyId": "`\\\\k",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "key_levels__setting",
+      "relationshipId": "rel:18532844-b64c-83d4-8c4f-071b99d123d4/ckki",
+      "sourceTable": "key_levels",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "ckki",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "setup_grade__setting",
+      "relationshipId": "rel:54e32844-b64c-83e2-85e8-87b11b9c86fe/r~kp",
+      "sourceTable": "setup_grade",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "r~kp",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "market_conditions__setting",
+      "relationshipId": "rel:f5d32844-b64c-83da-bb11-07b9e5228135/Ed>G",
+      "sourceTable": "market_conditions",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "Ed>G",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "sl_management__setting",
+      "relationshipId": "rel:b5732844-b64c-83dc-8bae-07ecdf5c400a/Q@A>",
+      "sourceTable": "sl_management",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "Q@A>",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "tp_management__setting",
+      "relationshipId": "rel:6da32844-b64c-8213-9424-879e3983aa30/@|<j",
+      "sourceTable": "tp_management",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "@|<j",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "tp_management__live_trades",
+      "relationshipId": "rel:6da32844-b64c-8213-9424-879e3983aa30/`\\\\k__ae732844-b64c-83ac-bc3d-877f1583856a/PQkl",
+      "sourceTable": "tp_management",
+      "targetTable": "trades",
+      "sourcePropertyId": "`\\\\k",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trade_mistakes__setting",
+      "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/\\>>e",
+      "sourceTable": "trade_mistakes",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "\\>>e",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trade_mistakes__related_trade_mistakes",
+      "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/m`KI",
+      "sourceTable": "trade_mistakes",
+      "targetTable": "trade_mistakes",
+      "sourcePropertyId": "m`KI",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trade_mistakes__trades_stats",
+      "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/vcp?__ae732844-b64c-83ac-bc3d-877f1583856a/^{DJ",
+      "sourceTable": "trade_mistakes",
+      "targetTable": "trades",
+      "sourcePropertyId": "vcp?",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trade_mistakes__live_trades",
+      "relationshipId": "rel:74332844-b64c-8210-92fe-077091aa536a/yQ;`__ae732844-b64c-83ac-bc3d-877f1583856a/^g{[",
+      "sourceTable": "trade_mistakes",
+      "targetTable": "trades",
+      "sourcePropertyId": "yQ;`",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "news_impact__setting",
+      "relationshipId": "rel:9bb32844-b64c-8390-80d1-87e029b14b20/rPxj",
+      "sourceTable": "news_impact",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "rPxj",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "entry_performance__related_check_entries_don_t_change",
+      "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/UebD",
+      "sourceTable": "entry_performance",
+      "targetTable": "entry_performance",
+      "sourcePropertyId": "UebD",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "entry_performance__sl_management",
+      "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/W|Lu",
+      "sourceTable": "entry_performance",
+      "targetTable": "sl_management",
+      "sourcePropertyId": "W|Lu",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "entry_performance__key_levels",
+      "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/Ymh`",
+      "sourceTable": "entry_performance",
+      "targetTable": "key_levels",
+      "sourcePropertyId": "Ymh`",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "entry_performance__tp_management",
+      "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/b[[b",
+      "sourceTable": "entry_performance",
+      "targetTable": "tp_management",
+      "sourcePropertyId": "b[[b",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "entry_performance__market_conditions",
+      "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/e{\\J",
+      "sourceTable": "entry_performance",
+      "targetTable": "market_conditions",
+      "sourcePropertyId": "e{\\J",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "entry_performance__confluences",
+      "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/tF^>",
+      "sourceTable": "entry_performance",
+      "targetTable": "confluences",
+      "sourcePropertyId": "tF^>",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "entry_performance__setting",
+      "relationshipId": "rel:e4f32844-b64c-83da-80e3-070e592f78a1/vLnv",
+      "sourceTable": "entry_performance",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "vLnv",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "markets__setting",
+      "relationshipId": "rel:00532844-b64c-83a4-99f4-078bcee4616e/GLWK",
+      "sourceTable": "markets",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "GLWK",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trades__psychology_tracker",
+      "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/@@T~__e4f32844-b64c-83b1-8a90-87cf619cacfc/~R|t",
+      "sourceTable": "trades",
+      "targetTable": "psychology_tracker",
+      "sourcePropertyId": "@@T~",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trades__leaderboard",
+      "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/Vv_p__b9232844-b64c-8315-b227-87888cf1b299/HSvB",
+      "sourceTable": "trades",
+      "targetTable": "leaderboard",
+      "sourcePropertyId": "Vv_p",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trades__market_conditions",
+      "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/`snr__f5d32844-b64c-83da-bb11-07b9e5228135/`\\\\k",
+      "sourceTable": "trades",
+      "targetTable": "market_conditions",
+      "sourcePropertyId": "`snr",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trades__sl_management",
+      "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/mufL__b5732844-b64c-83dc-8bae-07ecdf5c400a/`\\\\k",
+      "sourceTable": "trades",
+      "targetTable": "sl_management",
+      "sourcePropertyId": "mufL",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trades__entry_signal",
+      "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/v}La__dd132844-b64c-82bf-a07c-07e75ed68958/B@Sf",
+      "sourceTable": "trades",
+      "targetTable": "entry_signal",
+      "sourcePropertyId": "v}La",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "trades__bias_review",
+      "relationshipId": "rel:ae732844-b64c-83ac-bc3d-877f1583856a/{:~j__fab32844-b64c-82e6-b60c-87f8b2ff0c43/Rqwc",
+      "sourceTable": "trades",
+      "targetTable": "bias_review",
+      "sourcePropertyId": "{:~j",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "weekly_report__related_weekly_report_db",
+      "relationshipId": "rel:b9e32844-b64c-8207-90a6-0765acd55916/loNf",
+      "sourceTable": "weekly_report",
+      "targetTable": "weekly_report",
+      "sourcePropertyId": "loNf",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "leaderboard__related_leaderboard",
+      "relationshipId": "rel:b9232844-b64c-8315-b227-87888cf1b299/ZJCQ",
+      "sourceTable": "leaderboard",
+      "targetTable": "leaderboard",
+      "sourcePropertyId": "ZJCQ",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "psychology_tracker__related_psychology_tracker",
+      "relationshipId": "rel:e4f32844-b64c-83b1-8a90-87cf619cacfc/RZgJ",
+      "sourceTable": "psychology_tracker",
+      "targetTable": "psychology_tracker",
+      "sourcePropertyId": "RZgJ",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "date_year_report__setting",
+      "relationshipId": "rel:1fa32844-b64c-83ac-ba77-075aceb4b619/rUS>",
+      "sourceTable": "date_year_report",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "rUS>",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "date_month_report__setting",
+      "relationshipId": "rel:8f232844-b64c-83e5-a1fe-87e82ff64a8e/yJUL",
+      "sourceTable": "date_month_report",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "yJUL",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "date_day_report__setting",
+      "relationshipId": "rel:f0132844-b64c-825e-b497-073a71997b4f/zEeM",
+      "sourceTable": "date_day_report",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "zEeM",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "date_hour_report__setting",
+      "relationshipId": "rel:fd432844-b64c-824f-a257-0717db958f4e/swqI",
+      "sourceTable": "date_hour_report",
+      "targetTable": "system_setting",
+      "sourcePropertyId": "swqI",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "books__categories",
+      "relationshipId": "rel:63b32844-b64c-826a-b184-87803975f863/<V`:__ab432844-b64c-8307-924a-873ae1e577bb/WymG",
+      "sourceTable": "books",
+      "targetTable": "books_categories",
+      "sourcePropertyId": "<V`:",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "books__quotes",
+      "relationshipId": "rel:63b32844-b64c-826a-b184-87803975f863/dvs[__daa32844-b64c-82e0-a0f6-07daef62f863/S;?R",
+      "sourceTable": "books",
+      "targetTable": "books_quotes",
+      "sourcePropertyId": "dvs[",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "books_stats__related_book_stats",
+      "relationshipId": "rel:5de32844-b64c-8322-896c-872977ee245f/GViu",
+      "sourceTable": "books_stats",
+      "targetTable": "books_stats",
+      "sourcePropertyId": "GViu",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "resources_type__resources",
+      "relationshipId": "rel:81732844-b64c-83d7-a883-875cfbd8934a/dcWe__82c32844-b64c-83ec-bf92-878c8c37790a/TV\\C",
+      "sourceTable": "resources_type",
+      "targetTable": "resources_items",
+      "sourcePropertyId": "dcWe",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "resources_items__categories",
+      "relationshipId": "rel:82c32844-b64c-83ec-bf92-878c8c37790a/HBy@__d0232844-b64c-8375-8a55-87cb6d496503/Ab;h",
+      "sourceTable": "resources_items",
+      "targetTable": "resources_categories",
+      "sourcePropertyId": "HBy@",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "habits__habits_records",
+      "relationshipId": "rel:89032844-b64c-8302-8e1e-87ae6d99a5ca/Ecll__e1532844-b64c-828d-a95f-87e940c1fd4d/Siwt",
+      "sourceTable": "habits",
+      "targetTable": "habits_records",
+      "sourcePropertyId": "Ecll",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "habits__habits_setting",
+      "relationshipId": "rel:89032844-b64c-8302-8e1e-87ae6d99a5ca/rKJq",
+      "sourceTable": "habits",
+      "targetTable": "habits_setting",
+      "sourcePropertyId": "rKJq",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "goals_tracker_tasks__goals_tracker",
+      "relationshipId": "rel:78432844-b64c-830a-9240-87c803518341/dp`S__a3a32844-b64c-82ff-8df2-0775e7508b45/<L]g",
+      "sourceTable": "goals_tracker_tasks",
+      "targetTable": "goals_tracker",
+      "sourcePropertyId": "dp`S",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "goals_tracker_areas__goals_tracker",
+      "relationshipId": "rel:49732844-b64c-820a-b668-87e4e9b7f9ec/:o@r__a3a32844-b64c-82ff-8df2-0775e7508b45/l_d\\",
+      "sourceTable": "goals_tracker_areas",
+      "targetTable": "goals_tracker",
+      "sourcePropertyId": ":o@r",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "finance_accounts__goals",
+      "relationshipId": "rel:1dd32844-b64c-8332-b29b-87b796bcd2a5/:<Sf__a8332844-b64c-8214-9060-8751c3e39f0a/PM]d",
+      "sourceTable": "finance_accounts",
+      "targetTable": "finance_goals",
+      "sourcePropertyId": ":<Sf",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    },
+    {
+      "table": "finance_expenses__categories_budgets",
+      "relationshipId": "rel:3ff32844-b64c-82ff-aa87-079c6b9e1371/CJON__40c32844-b64c-82aa-8483-0738b15178be/Y;hX",
+      "sourceTable": "finance_expenses",
+      "targetTable": "finance_categories",
+      "sourcePropertyId": "CJON",
+      "unique": [
+        "source_id",
+        "target_id"
+      ],
+      "targetSideUnique": false
+    }
+  ],
+  "unresolved": [
+    {
+      "collectionId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "propertyId": "E\\d}",
+      "name": "Market Direction",
+      "targetCollectionId": "3f0a8f99-d332-45d9-981d-403040854a4c"
+    },
+    {
+      "collectionId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "propertyId": "}aYm",
+      "name": "psychology",
+      "targetCollectionId": "aa6688a3-b329-42db-b550-f02248683b78"
+    },
+    {
+      "collectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "propertyId": "=Dy~",
+      "name": "Trading Plan",
+      "targetCollectionId": "2279a196-6e7d-80e1-970c-000b14c0f4cd"
+    },
+    {
+      "collectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "propertyId": "W=ee",
+      "name": "Market Direction",
+      "targetCollectionId": "3f0a8f99-d332-45d9-981d-403040854a4c"
+    },
+    {
+      "collectionId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "propertyId": "`pqG",
+      "name": "psychology",
+      "targetCollectionId": "aa6688a3-b329-42db-b550-f02248683b78"
+    }
+  ]
+}

@@ -1,0 +1,5899 @@
+{
+  "schemaVersion": "prompt-05",
+  "columns": [
+    {
+      "table": "advance_report",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "largest_average_p_l",
+      "sourcePropertyId": "GGV=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "goal",
+      "sourcePropertyId": "S^mo",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "in_out",
+      "sourcePropertyId": "VE|W",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "current_balance",
+      "sourcePropertyId": "^xDf",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "win_rate",
+      "sourcePropertyId": "aITL",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "account",
+      "sourcePropertyId": "unsL",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "drawdown",
+      "sourcePropertyId": "xN?R",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "pnl",
+      "sourcePropertyId": "}ZLY",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "trades_wr",
+      "sourcePropertyId": "~ADf",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "advance_report",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "trading_transactions",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trading_transactions",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trading_transactions",
+      "column": "amount",
+      "sourcePropertyId": "Cf`v",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trading_transactions",
+      "column": "created_time",
+      "sourcePropertyId": "Jrku",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "trading_transactions",
+      "column": "account",
+      "sourcePropertyId": "ZHbx",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trading_transactions",
+      "column": "notes",
+      "sourcePropertyId": "kg_A",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "trading_transactions",
+      "column": "date",
+      "sourcePropertyId": "}Jjz",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "trading_transactions",
+      "column": "type",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "total_deposited",
+      "sourcePropertyId": ":op}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "today_rr",
+      "sourcePropertyId": "=UsR",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "win_rate",
+      "sourcePropertyId": "=mCk",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "today_wr",
+      "sourcePropertyId": ">BqP",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_month_wr",
+      "sourcePropertyId": ">Dei",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "today_current_balance",
+      "sourcePropertyId": "?o^G",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "trades",
+      "sourcePropertyId": "Axam",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_month_current_balance",
+      "sourcePropertyId": "KCdR",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "goal",
+      "sourcePropertyId": "KgnL",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_month_trades",
+      "sourcePropertyId": "N[P{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "withdrawal_amount",
+      "sourcePropertyId": "SfgZ",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "goal_progress",
+      "sourcePropertyId": "U?LU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "deposit_amount",
+      "sourcePropertyId": "[l:\\",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "net_pnl",
+      "sourcePropertyId": "]hr;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_models",
+      "sourcePropertyId": "]j}v",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_trades",
+      "sourcePropertyId": "^^po",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "initial_balance",
+      "sourcePropertyId": "^{AR",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "today_best_trade",
+      "sourcePropertyId": "_xQ`",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "today_pnl",
+      "sourcePropertyId": "`;fQ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_current_balance",
+      "sourcePropertyId": "a{o?",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_best_trade",
+      "sourcePropertyId": "b~sE",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "today_trades",
+      "sourcePropertyId": "hPhJ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_worst_trade",
+      "sourcePropertyId": "iGcQ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "date_today",
+      "sourcePropertyId": "n<Er",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "current_balance",
+      "sourcePropertyId": "nAtk",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "date_this_month",
+      "sourcePropertyId": "o>Rg",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_month_pnl",
+      "sourcePropertyId": "qJ@B",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "current_balance_2",
+      "sourcePropertyId": "rPMc",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "date_this_year",
+      "sourcePropertyId": "tZ:A",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "total_withdrawn",
+      "sourcePropertyId": "uhi[",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_month_worst_trade",
+      "sourcePropertyId": "uxov",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_pnl",
+      "sourcePropertyId": "vM~~",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "today_worst_trade",
+      "sourcePropertyId": "vi\\C",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_wr",
+      "sourcePropertyId": "xcmq",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_month_best_trade",
+      "sourcePropertyId": "yf=i",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_best_month",
+      "sourcePropertyId": "y{SM",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_month_models",
+      "sourcePropertyId": "zxzY",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "type",
+      "sourcePropertyId": "|yEj",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_month_rr",
+      "sourcePropertyId": "}~gk",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "this_year_rr",
+      "sourcePropertyId": "~HFx",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_accounts",
+      "column": "account",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "total_r_r",
+      "sourcePropertyId": ";<h_",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "loss",
+      "sourcePropertyId": "EPkB",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "profit",
+      "sourcePropertyId": "T<Cc",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "outcomes",
+      "sourcePropertyId": "V|sA",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "win_rate",
+      "sourcePropertyId": "XFGK",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "captured_r_r",
+      "sourcePropertyId": "^MFB",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "_lBO",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "average_r_r",
+      "sourcePropertyId": "f|Rn",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "most_r_r",
+      "sourcePropertyId": "hQ|a",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "trades",
+      "sourcePropertyId": "l>K[",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "n^uh",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "p|Fy",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "market",
+      "sourcePropertyId": "{CoE",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "net_p_l",
+      "sourcePropertyId": "|mYU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "symbols",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "outcomes",
+      "sourcePropertyId": ">Nuq",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "most_r_r",
+      "sourcePropertyId": "D^<^",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "model",
+      "sourcePropertyId": "L>ek",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "S>=I",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "net_p_l",
+      "sourcePropertyId": "T{PA",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "trades",
+      "sourcePropertyId": "WNxu",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "average_r_r",
+      "sourcePropertyId": "WQQN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "YqId",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "loss",
+      "sourcePropertyId": "`;EZ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "dzXf",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "total_r_r",
+      "sourcePropertyId": "hxyu",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "win_rate",
+      "sourcePropertyId": "jfRI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "captured_r_r",
+      "sourcePropertyId": "o?<h",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "symbol",
+      "sourcePropertyId": "rhL@",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "profit",
+      "sourcePropertyId": "slIz",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "time_frames",
+      "column": "timeframe",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "statistical_edge",
+      "sourcePropertyId": ":`Iw",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "<<zW",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "h_trades",
+      "sourcePropertyId": "DRG~",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "lossing_streaks",
+      "sourcePropertyId": "FGO^",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "trade_outcomes",
+      "sourcePropertyId": "JFsQ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "win_rate_without_be",
+      "sourcePropertyId": "Nia|",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "pnl",
+      "sourcePropertyId": "Qv_y",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "h_trades_be",
+      "sourcePropertyId": "YitQ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "average_trades_duration",
+      "sourcePropertyId": "Y{Ay",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "symbol",
+      "sourcePropertyId": "_\\^X",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "sharpe_sortino_ratios",
+      "sourcePropertyId": "anAj",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "status",
+      "sourcePropertyId": "b:cr",
+      "role": "status",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "filter_by_date",
+      "sourcePropertyId": "b<=j",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "show_metrics",
+      "sourcePropertyId": "d?gi",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "winning_streaks",
+      "sourcePropertyId": "pJ_m",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "risk",
+      "sourcePropertyId": "q{MF",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "performance_summary",
+      "sourcePropertyId": "rvlW",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "trades_wr",
+      "sourcePropertyId": "yVfX",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "average_max_reached_r_r",
+      "sourcePropertyId": "yh:T",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "rr_summary",
+      "sourcePropertyId": "|`gz",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "models",
+      "column": "model",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "net_p_l",
+      "sourcePropertyId": "=B<<",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "average_trade_duration",
+      "sourcePropertyId": ">gya",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "average_r_r",
+      "sourcePropertyId": "HlB\\",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "total_r_r",
+      "sourcePropertyId": "KYh}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "model",
+      "sourcePropertyId": "RHwk",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "most_r_r",
+      "sourcePropertyId": "VONt",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "captured_r_r",
+      "sourcePropertyId": "YlJ|",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "loss",
+      "sourcePropertyId": "`wWV",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "trades",
+      "sourcePropertyId": "bLR?",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "win_rate",
+      "sourcePropertyId": "h>[T",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "h\\^E",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "symbol",
+      "sourcePropertyId": "mtJv",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "pNdv",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "outcomes",
+      "sourcePropertyId": "vTTH",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "profit",
+      "sourcePropertyId": "vo@_",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "confluences",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "captured_r_r",
+      "sourcePropertyId": "<Ufr",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "profit",
+      "sourcePropertyId": "HjiX",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "average_r_r",
+      "sourcePropertyId": "HlB\\",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "total_r_r",
+      "sourcePropertyId": "PGyq",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "model",
+      "sourcePropertyId": "RHwk",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "most_r_r",
+      "sourcePropertyId": "VONt",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "trades",
+      "sourcePropertyId": "bLR?",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "outcomes",
+      "sourcePropertyId": "c]{M",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "fAUy",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "win_rate",
+      "sourcePropertyId": "h>[T",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "loss",
+      "sourcePropertyId": "imqR",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "net_p_l",
+      "sourcePropertyId": "lJ^T",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "mptE",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "symbol",
+      "sourcePropertyId": "mtJv",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "pNdv",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_signal",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "captured_r_r",
+      "sourcePropertyId": "D^Tp",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "JJuL",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "net_p_l",
+      "sourcePropertyId": "JR_a",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "loss",
+      "sourcePropertyId": "NLoX",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "trades",
+      "sourcePropertyId": "Qib~",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "most_r_r",
+      "sourcePropertyId": "S{Q;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "XtEN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "outcomes",
+      "sourcePropertyId": "Xv~@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "profit",
+      "sourcePropertyId": "_{MH",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "wr",
+      "sourcePropertyId": "dRm}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "total_r_r",
+      "sourcePropertyId": "fN<I",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "symbol",
+      "sourcePropertyId": "ftWz",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "model",
+      "sourcePropertyId": "qH`A",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "average_r_r",
+      "sourcePropertyId": "rSNk",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "wtRe",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_order_types",
+      "column": "type",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "average_r_r",
+      "sourcePropertyId": ";Yzb",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "net_p_l",
+      "sourcePropertyId": "Id_e",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "h_trades_be",
+      "sourcePropertyId": "M\\l<",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "OcKb",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "symbol",
+      "sourcePropertyId": "SBny",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "captured_r_r",
+      "sourcePropertyId": "Tsl^",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "loss",
+      "sourcePropertyId": "fVEz",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "total_r_r",
+      "sourcePropertyId": "gdaQ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "most_r_r",
+      "sourcePropertyId": "keG\\",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "profit",
+      "sourcePropertyId": "m[Ma",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "trades",
+      "sourcePropertyId": "n~rf",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "win_rate",
+      "sourcePropertyId": "oJb\\",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "pKKN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "model",
+      "sourcePropertyId": "qij~",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "outcomes",
+      "sourcePropertyId": "zqIw",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "}fNe",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "types_of_trades",
+      "column": "trade_type",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "confidence",
+      "sourcePropertyId": "Ayp?",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "bias_correct",
+      "sourcePropertyId": "G]KD",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "instrument",
+      "sourcePropertyId": "HA~g",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "archived",
+      "sourcePropertyId": "MD|\\",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "date",
+      "sourcePropertyId": "l~IA",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "forecasted_bias",
+      "sourcePropertyId": "{D>n",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "bias_review",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "bias_stats_year",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_year",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_year",
+      "column": "total_bias_reviews",
+      "sourcePropertyId": "FTWY",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_year",
+      "column": "wrong_bias_reviews",
+      "sourcePropertyId": "MB[}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_year",
+      "column": "total_trades",
+      "sourcePropertyId": "OGI{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_year",
+      "column": "bias_accuracy",
+      "sourcePropertyId": "lZ;=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_year",
+      "column": "correct_bias_reviews",
+      "sourcePropertyId": "u[;b",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_year",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "current",
+      "sourcePropertyId": "=t_K",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "total_bias_reviews",
+      "sourcePropertyId": "FTWY",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "wrong_bias_reviews",
+      "sourcePropertyId": "MB[}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "total_trades",
+      "sourcePropertyId": "OGI{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "bias_accuracy",
+      "sourcePropertyId": "lZ;=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "correct_bias_reviews",
+      "sourcePropertyId": "u[;b",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_year",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "bias_stats_month",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_month",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_month",
+      "column": "total_bias_reviews",
+      "sourcePropertyId": "FTWY",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_month",
+      "column": "wrong_bias_reviews",
+      "sourcePropertyId": "MB[}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_month",
+      "column": "total_trades",
+      "sourcePropertyId": "OGI{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_month",
+      "column": "bias_accuracy",
+      "sourcePropertyId": "lZ;=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_month",
+      "column": "correct_bias_reviews",
+      "sourcePropertyId": "u[;b",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_month",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "current",
+      "sourcePropertyId": "=t_K",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "total_bias_reviews",
+      "sourcePropertyId": "FTWY",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "wrong_bias_reviews",
+      "sourcePropertyId": "MB[}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "total_trades",
+      "sourcePropertyId": "OGI{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "bias_accuracy",
+      "sourcePropertyId": "lZ;=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "correct_bias_reviews",
+      "sourcePropertyId": "u[;b",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_month",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "bias_stats_week_days",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_week_days",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_week_days",
+      "column": "total_bias_reviews",
+      "sourcePropertyId": "FTWY",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_week_days",
+      "column": "wrong_bias_reviews",
+      "sourcePropertyId": "MB[}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_week_days",
+      "column": "total_trades",
+      "sourcePropertyId": "OGI{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_week_days",
+      "column": "bias_accuracy",
+      "sourcePropertyId": "lZ;=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_week_days",
+      "column": "correct_bias_reviews",
+      "sourcePropertyId": "u[;b",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_week_days",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "current",
+      "sourcePropertyId": "=t_K",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "total_bias_reviews",
+      "sourcePropertyId": "FTWY",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "wrong_bias_reviews",
+      "sourcePropertyId": "MB[}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "total_trades",
+      "sourcePropertyId": "OGI{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "bias_accuracy",
+      "sourcePropertyId": "lZ;=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "correct_bias_reviews",
+      "sourcePropertyId": "u[;b",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "bias_stats_current_week",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "@bgT",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "outcomes",
+      "sourcePropertyId": "Akf}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "OKs}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "symbol",
+      "sourcePropertyId": "O{]~",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "profit",
+      "sourcePropertyId": "PN@N",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "model",
+      "sourcePropertyId": "PbFf",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "net_p_l",
+      "sourcePropertyId": "VlY?",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "average_r_r",
+      "sourcePropertyId": "YZox",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "captured_r_r",
+      "sourcePropertyId": "bMu@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "average_s_l_pips",
+      "sourcePropertyId": "pDY@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "loss",
+      "sourcePropertyId": "q:em",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "win_rate",
+      "sourcePropertyId": "vzDI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "most_r_r",
+      "sourcePropertyId": "wgxU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "trades",
+      "sourcePropertyId": "yvkF",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "total_r_r",
+      "sourcePropertyId": "{j_;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_sessions",
+      "column": "session",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "after_action_report",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "after_action_report",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "after_action_report",
+      "column": "created_time",
+      "sourcePropertyId": "Mw=R",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "after_action_report",
+      "column": "select",
+      "sourcePropertyId": "l>ta",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "after_action_report",
+      "column": "trade",
+      "sourcePropertyId": "wG|B",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "after_action_report",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "lesson_learned",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "lesson_learned",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "lesson_learned",
+      "column": "trade",
+      "sourcePropertyId": "OmeL",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "lesson_learned",
+      "column": "s",
+      "sourcePropertyId": "S\\wB",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "lesson_learned",
+      "column": "created_time",
+      "sourcePropertyId": "qYw<",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "lesson_learned",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "loss",
+      "sourcePropertyId": ">~gN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "@bgT",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "outcomes",
+      "sourcePropertyId": "Akf}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "OKs}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "symbol",
+      "sourcePropertyId": "O{]~",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "model",
+      "sourcePropertyId": "PbFf",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "average_r_r",
+      "sourcePropertyId": "YZox",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "net_p_l",
+      "sourcePropertyId": "aCAR",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "captured_r_r",
+      "sourcePropertyId": "bMu@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "average_s_l_pips",
+      "sourcePropertyId": "pDY@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "win_rate",
+      "sourcePropertyId": "vzDI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "most_r_r",
+      "sourcePropertyId": "wgxU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "profit",
+      "sourcePropertyId": "yJmu",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "trades",
+      "sourcePropertyId": "yvkF",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "total_r_r",
+      "sourcePropertyId": "{j_;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "key_levels",
+      "column": "key_level",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "action",
+      "sourcePropertyId": "Hi]G",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "emotion",
+      "sourcePropertyId": "JyK_",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "confidence",
+      "sourcePropertyId": "KwDn",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "trade",
+      "sourcePropertyId": "XFWy",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "reason",
+      "sourcePropertyId": "mB[`",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "stress",
+      "sourcePropertyId": "mjH@",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "trade_timeline",
+      "column": "time",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "@bgT",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "outcomes",
+      "sourcePropertyId": "Akf}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "profit",
+      "sourcePropertyId": "BfOc",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "OKs}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "symbol",
+      "sourcePropertyId": "O{]~",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "model",
+      "sourcePropertyId": "PbFf",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "average_r_r",
+      "sourcePropertyId": "YZox",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "loss",
+      "sourcePropertyId": "Y{`C",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "captured_r_r",
+      "sourcePropertyId": "bMu@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "net_p_l",
+      "sourcePropertyId": "fKNP",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "average_s_l_pips",
+      "sourcePropertyId": "pDY@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "win_rate",
+      "sourcePropertyId": "vzDI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "most_r_r",
+      "sourcePropertyId": "wgxU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "trades",
+      "sourcePropertyId": "yvkF",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "total_r_r",
+      "sourcePropertyId": "{j_;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "setup_grade",
+      "column": "setup_grade",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "outcomes",
+      "sourcePropertyId": "Akf}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "profit",
+      "sourcePropertyId": "Nhta",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "OKs}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "symbol",
+      "sourcePropertyId": "O{]~",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "model",
+      "sourcePropertyId": "PbFf",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "net_p_l",
+      "sourcePropertyId": "SBvz",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "average_r_r",
+      "sourcePropertyId": "YZox",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "captured_r_r",
+      "sourcePropertyId": "bMu@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "loss",
+      "sourcePropertyId": "gIDM",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "g}bD",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "average_s_l_pips",
+      "sourcePropertyId": "pDY@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "win_rate",
+      "sourcePropertyId": "vzDI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "most_r_r",
+      "sourcePropertyId": "wgxU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "trades",
+      "sourcePropertyId": "yvkF",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "total_r_r",
+      "sourcePropertyId": "{j_;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "market_conditions",
+      "column": "condition",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "outcomes",
+      "sourcePropertyId": "Akf}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "OKs}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "symbol",
+      "sourcePropertyId": "O{]~",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "model",
+      "sourcePropertyId": "PbFf",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "average_r_r",
+      "sourcePropertyId": "YZox",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "loss",
+      "sourcePropertyId": "Zi?}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "net_p_l",
+      "sourcePropertyId": "bFq_",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "captured_r_r",
+      "sourcePropertyId": "bMu@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "fZYk",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "profit",
+      "sourcePropertyId": "mSM[",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "average_s_l_pips",
+      "sourcePropertyId": "pDY@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "win_rate",
+      "sourcePropertyId": "vzDI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "most_r_r",
+      "sourcePropertyId": "wgxU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "trades",
+      "sourcePropertyId": "yvkF",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "total_r_r",
+      "sourcePropertyId": "{j_;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "sl_management",
+      "column": "sl",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "outcomes",
+      "sourcePropertyId": "Akf}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "net_p_l",
+      "sourcePropertyId": "D~Aw",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "OKs}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "symbol",
+      "sourcePropertyId": "O{]~",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "model",
+      "sourcePropertyId": "PbFf",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "average_r_r",
+      "sourcePropertyId": "YZox",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "captured_r_r",
+      "sourcePropertyId": "bMu@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "loss",
+      "sourcePropertyId": "llc|",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "average_s_l_pips",
+      "sourcePropertyId": "pDY@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "profit",
+      "sourcePropertyId": "qa:|",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "s`p@",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "win_rate",
+      "sourcePropertyId": "vzDI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "most_r_r",
+      "sourcePropertyId": "wgxU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "trades",
+      "sourcePropertyId": "yvkF",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "total_r_r",
+      "sourcePropertyId": "{j_;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tp_management",
+      "column": "tp",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "p",
+      "sourcePropertyId": "Ax[v",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "created_time",
+      "sourcePropertyId": "Cn:O",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "status",
+      "sourcePropertyId": "JMDN",
+      "role": "status",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "rr_planned",
+      "sourcePropertyId": "VltW",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "last_reviewed",
+      "sourcePropertyId": "W<DJ",
+      "role": "last_edited_time",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "target_tp_planned",
+      "sourcePropertyId": "f`NL",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "stop_loss_planned",
+      "sourcePropertyId": "o[bx",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "direction",
+      "sourcePropertyId": "qkpT",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "entry_price_planned",
+      "sourcePropertyId": "yNN[",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "model",
+      "sourcePropertyId": "yRxw",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "ticker",
+      "sourcePropertyId": "}FR{",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trading_research",
+      "column": "created_time_2",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "win_rate",
+      "sourcePropertyId": "ILy:",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "JOn;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "mistake_excluded_from_stats",
+      "sourcePropertyId": "M;^l",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "models_count_wr",
+      "sourcePropertyId": "O@ZL",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "show_stats",
+      "sourcePropertyId": "Q<p{",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "model",
+      "sourcePropertyId": "S[wt",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "symbol",
+      "sourcePropertyId": "TOl\\",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "symbols",
+      "sourcePropertyId": "kkc_",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "h_trades_be",
+      "sourcePropertyId": "oChu",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "trades",
+      "sourcePropertyId": "tGU[",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "outcomes",
+      "sourcePropertyId": "|aCk",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trade_mistakes",
+      "column": "mistake",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "trades",
+      "sourcePropertyId": "=LUL",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "average_trades_duration",
+      "sourcePropertyId": "?_fV",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "model",
+      "sourcePropertyId": "@mGc",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "average_r_r",
+      "sourcePropertyId": "Bi\\q",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "total_r_r",
+      "sourcePropertyId": "Idlu",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "net_p_l",
+      "sourcePropertyId": "J>bK",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "outcomes",
+      "sourcePropertyId": "M;|a",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "captured_r_r",
+      "sourcePropertyId": "Rock",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "profit",
+      "sourcePropertyId": "Yygm",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "h_trades_be",
+      "sourcePropertyId": "[CpA",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "win_rate",
+      "sourcePropertyId": "bGQ=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "ksQ`",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "most_r_r",
+      "sourcePropertyId": "oWZN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "oaPU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "symbol",
+      "sourcePropertyId": "yGEU",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "loss",
+      "sourcePropertyId": "yUVi",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "news_impact",
+      "column": "level",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "order_type",
+      "sourcePropertyId": ":XCv",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "loss",
+      "sourcePropertyId": "<y~r",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "news_impact",
+      "sourcePropertyId": "E|sd",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "outcomes",
+      "sourcePropertyId": "J<}E",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "net_p_l",
+      "sourcePropertyId": "S\\K?",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "wr",
+      "sourcePropertyId": "TGKi",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "symbol",
+      "sourcePropertyId": "XOdT",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "most_r_r",
+      "sourcePropertyId": "ZZae",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "session",
+      "sourcePropertyId": "Zj|<",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "captured_r_r",
+      "sourcePropertyId": "[]Au",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "entry_signal",
+      "sourcePropertyId": "\\bYd",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "^vSU",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "profit",
+      "sourcePropertyId": "^zAi",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "bziD",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "trades_percent_of_all_trades",
+      "sourcePropertyId": "eJl|",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "time_frame",
+      "sourcePropertyId": "f^jG",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "bais",
+      "sourcePropertyId": "h}q>",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "performance",
+      "sourcePropertyId": "klax",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "custom_date",
+      "sourcePropertyId": "oYFI",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "average_r_r",
+      "sourcePropertyId": "qZII",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "position",
+      "sourcePropertyId": "sIJg",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "s_l_pips_x",
+      "sourcePropertyId": "sydH",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "total_r_r",
+      "sourcePropertyId": "uGHN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "model",
+      "sourcePropertyId": "{HRU",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "s_l_pips",
+      "sourcePropertyId": "~xyV",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "entry_performance",
+      "column": "entry",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "markets",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "markets",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "markets",
+      "column": "wr",
+      "sourcePropertyId": "Gg=W",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "markets",
+      "column": "outcomes",
+      "sourcePropertyId": "Helc",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "markets",
+      "column": "trades",
+      "sourcePropertyId": "P[Gw",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "markets",
+      "column": "model",
+      "sourcePropertyId": "W^Nv",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "markets",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "pre_trade_checklist",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "pre_trade_checklist",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "pre_trade_checklist",
+      "column": "model",
+      "sourcePropertyId": "PXTa",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "pre_trade_checklist",
+      "column": "checkbox",
+      "sourcePropertyId": "ts@U",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "pre_trade_checklist",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "entry_rules",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "entry_rules",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "entry_rules",
+      "column": "model",
+      "sourcePropertyId": "PXTa",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "entry_rules",
+      "column": "checkbox",
+      "sourcePropertyId": "ts@U",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "entry_rules",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "exit_rules",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "exit_rules",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "exit_rules",
+      "column": "model",
+      "sourcePropertyId": "m<OP",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "exit_rules",
+      "column": "check",
+      "sourcePropertyId": "ts@U",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "exit_rules",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "system_setting",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "system_setting",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "system_setting",
+      "column": "display_trading_results",
+      "sourcePropertyId": "s<jY",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "system_setting",
+      "column": "display_backtesting_results",
+      "sourcePropertyId": "|_uQ",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "system_setting",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "bias",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "bias",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "hour",
+      "sourcePropertyId": "A:BQ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "news_impact",
+      "sourcePropertyId": "BTWG",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "position",
+      "sourcePropertyId": "Byrj",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "account",
+      "sourcePropertyId": "Dj<V",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "day",
+      "sourcePropertyId": "E=FZ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "status",
+      "sourcePropertyId": "G;>P",
+      "role": "status",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "setup_grade",
+      "sourcePropertyId": "GnHd",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "weekly_report",
+      "sourcePropertyId": "Jvg@",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "actual_rr_achieved_w_1_l_1_be_0",
+      "sourcePropertyId": "MB>A",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "created_time",
+      "sourcePropertyId": "TV^>",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "order_type",
+      "sourcePropertyId": "Tcs_",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "entry_performance",
+      "sourcePropertyId": "UtLc",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "s_l_pips",
+      "sourcePropertyId": "XsFQ",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "outcome",
+      "sourcePropertyId": "[SUI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "id_2",
+      "sourcePropertyId": "\\D[_",
+      "role": "auto_increment_id",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "entry_timeframe",
+      "sourcePropertyId": "`}wz",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "fees",
+      "sourcePropertyId": "b^>n",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "duration_in_minutes",
+      "sourcePropertyId": "f<cg",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "year",
+      "sourcePropertyId": "i_~`",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "type_of_trade",
+      "sourcePropertyId": "jGck",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "max_rr_reached",
+      "sourcePropertyId": "jmBO",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "risk",
+      "sourcePropertyId": "ky{}",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "bias",
+      "sourcePropertyId": "lP{z",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "entry_exit_date",
+      "sourcePropertyId": "n]~]",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "symbol",
+      "sourcePropertyId": "paAz",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "model",
+      "sourcePropertyId": "peir",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "session",
+      "sourcePropertyId": "tN>j",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "backtest",
+      "sourcePropertyId": "vb>f",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "month",
+      "sourcePropertyId": "wAqT",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "gross_pnl",
+      "sourcePropertyId": "x?vM",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "net_pnl",
+      "sourcePropertyId": "}u<f",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "trades",
+      "column": "trade",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "for_day",
+      "sourcePropertyId": ";erZ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "account",
+      "sourcePropertyId": "=ETv",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "worst_trade",
+      "sourcePropertyId": "F_|]",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "pnl",
+      "sourcePropertyId": "LmkN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "best_trade",
+      "sourcePropertyId": "YQkK",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "current_balance",
+      "sourcePropertyId": "o[|E",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "performance_rating",
+      "sourcePropertyId": "q=:e",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "notes",
+      "sourcePropertyId": "rS^z",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "total_trades",
+      "sourcePropertyId": "tsLw",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "wr",
+      "sourcePropertyId": "ufQX",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "report_date",
+      "sourcePropertyId": "z:RV",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "daily_reports",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "h_pnl",
+      "sourcePropertyId": "DV|S",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "h_account",
+      "sourcePropertyId": "Fmid",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "pnl",
+      "sourcePropertyId": "QhSN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "h_wr",
+      "sourcePropertyId": "Y>lL",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "live_trades",
+      "sourcePropertyId": "Ycvv",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "account",
+      "sourcePropertyId": "^<PL",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "h_trades",
+      "sourcePropertyId": "jkL=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "week",
+      "sourcePropertyId": "pM;l",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "wr",
+      "sourcePropertyId": "qQ{A",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "weekly_report",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "account",
+      "sourcePropertyId": "=ETv",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "worst_trade",
+      "sourcePropertyId": "F_|]",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "total_pnl",
+      "sourcePropertyId": "LmkN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "report_month",
+      "sourcePropertyId": "SLD:",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "best_trade",
+      "sourcePropertyId": "YQkK",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "models",
+      "sourcePropertyId": "ZD;y",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "in_out",
+      "sourcePropertyId": "dgk~",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "performance_rating",
+      "sourcePropertyId": "q=:e",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "notes",
+      "sourcePropertyId": "rS^z",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "total_trades",
+      "sourcePropertyId": "tsLw",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "wr",
+      "sourcePropertyId": "ufQX",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "report_created_time",
+      "sourcePropertyId": "z:RV",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "monthly_reports",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "account",
+      "sourcePropertyId": "=ETv",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "worsttradeyr",
+      "sourcePropertyId": "F_|]",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "total_pnl",
+      "sourcePropertyId": "LmkN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "report_year",
+      "sourcePropertyId": "SLD:",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "besttradeyr",
+      "sourcePropertyId": "YQkK",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "models",
+      "sourcePropertyId": "ZD;y",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "worstmonthyr",
+      "sourcePropertyId": "^GxL",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "in_out",
+      "sourcePropertyId": "dgk~",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "bestmonthyr",
+      "sourcePropertyId": "g{iW",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "performance_rating",
+      "sourcePropertyId": "q=:e",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "notes",
+      "sourcePropertyId": "rS^z",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "total_trades",
+      "sourcePropertyId": "tsLw",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "wr",
+      "sourcePropertyId": "ufQX",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "report_created_time",
+      "sourcePropertyId": "z:RV",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "yearly_reports",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "r_r",
+      "sourcePropertyId": "DxzN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "winning",
+      "sourcePropertyId": "K_A~",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "w_streak",
+      "sourcePropertyId": "Te|S",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "s",
+      "sourcePropertyId": "ZZp;",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "profit",
+      "sourcePropertyId": "``KV",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "b_e",
+      "sourcePropertyId": "vbPZ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "total_trades",
+      "sourcePropertyId": "wD\\`",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "lossing",
+      "sourcePropertyId": "|DFt",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "leaderboard",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "mood_before_trading",
+      "sourcePropertyId": "?z^d",
+      "role": "multi_select",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "trading_plan_followed",
+      "sourcePropertyId": "Bc^q",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "wr",
+      "sourcePropertyId": "CC}}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "mistakes_psych",
+      "sourcePropertyId": "E>[g",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "pnl",
+      "sourcePropertyId": "PCO^",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "notes_self_reflection",
+      "sourcePropertyId": "TNSI",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "my_performance",
+      "sourcePropertyId": "UN@B",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "models",
+      "sourcePropertyId": "Yq@E",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "mood_during_trading",
+      "sourcePropertyId": "[<Bk",
+      "role": "multi_select",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "date",
+      "sourcePropertyId": "b]\\_",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "trades_today",
+      "sourcePropertyId": "lROf",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "mistakes_trades",
+      "sourcePropertyId": "rS[L",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "trades",
+      "sourcePropertyId": "rwZ}",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "trades_2",
+      "sourcePropertyId": "y<PW",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "mood_after_trading",
+      "sourcePropertyId": "|I<O",
+      "role": "multi_select",
+      "included": true
+    },
+    {
+      "table": "psychology_tracker",
+      "column": "day",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "symbol",
+      "sourcePropertyId": ">Cf{",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "h_trades_be",
+      "sourcePropertyId": "CcP]",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "win_rate",
+      "sourcePropertyId": "TXbd",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "trades",
+      "sourcePropertyId": "`A?>",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "outcomes",
+      "sourcePropertyId": "rh@g",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "model",
+      "sourcePropertyId": "yvFk",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "date_year_report",
+      "column": "year",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "h_trades_be",
+      "sourcePropertyId": "EiBt",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "outcomes",
+      "sourcePropertyId": "R@ex",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "win_rate",
+      "sourcePropertyId": "[Xqp",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "trades",
+      "sourcePropertyId": "e?U|",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "symbol",
+      "sourcePropertyId": "gEi|",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "model",
+      "sourcePropertyId": "kgBn",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "date_month_report",
+      "column": "month",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "total_r_r",
+      "sourcePropertyId": "Am|H",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "average_r_r",
+      "sourcePropertyId": "C;i:",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "win_rate",
+      "sourcePropertyId": "H|B;",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "most_r_r",
+      "sourcePropertyId": "_W{F",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "c}Io",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "gyIG",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "model",
+      "sourcePropertyId": "mF~A",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "h_trades_be",
+      "sourcePropertyId": "rd:o",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "symbol",
+      "sourcePropertyId": "u[^?",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "outcomes",
+      "sourcePropertyId": "xeH?",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "trades",
+      "sourcePropertyId": "|ET`",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "captured_r_r",
+      "sourcePropertyId": "|~k{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_day_report",
+      "column": "day",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "captured_r_r",
+      "sourcePropertyId": "C@Dy",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "most_r_r",
+      "sourcePropertyId": "CG`q",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "outcomes",
+      "sourcePropertyId": "GIx>",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "total_r_r",
+      "sourcePropertyId": "KJej",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "win_loss_be_avg_streak",
+      "sourcePropertyId": "K}JJ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "wr",
+      "sourcePropertyId": "VPA_",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "symbol",
+      "sourcePropertyId": "WSIE",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "average_r_r",
+      "sourcePropertyId": "WzoH",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "be",
+      "sourcePropertyId": "g=tR",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "average_trade_duration",
+      "sourcePropertyId": "hJ^=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "trades",
+      "sourcePropertyId": "hZiM",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "average_sl_pips",
+      "sourcePropertyId": "m@Nl",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "model",
+      "sourcePropertyId": "}B>L",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "date_hour_report",
+      "column": "hours",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "h_pages",
+      "sourcePropertyId": ":Gdv",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "pages_read",
+      "sourcePropertyId": ">z={",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "started",
+      "sourcePropertyId": "?=\\k",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "h_author",
+      "sourcePropertyId": "CmrM",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "progress",
+      "sourcePropertyId": "DW>x",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "progress_stats",
+      "sourcePropertyId": "L]I`",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "pages",
+      "sourcePropertyId": "^]dl",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "status",
+      "sourcePropertyId": "`NrO",
+      "role": "status",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "favorite",
+      "sourcePropertyId": "gOci",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "books_stats",
+      "sourcePropertyId": "mA>u",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "rating",
+      "sourcePropertyId": "mQ<T",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "author",
+      "sourcePropertyId": "n|l<",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "yearly_reading_goal",
+      "sourcePropertyId": "yp_p",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "finished",
+      "sourcePropertyId": "{`s<",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "books",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "books_categories",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "books_categories",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "books_categories",
+      "column": "h_books",
+      "sourcePropertyId": "Smbg",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "books_categories",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "book_authors",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "book_authors",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "book_authors",
+      "column": "h_books",
+      "sourcePropertyId": "M@kw",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "book_authors",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "books_quotes",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "books_quotes",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "books_quotes",
+      "column": "favorite",
+      "sourcePropertyId": "Ht|j",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "books_quotes",
+      "column": "book",
+      "sourcePropertyId": "VnLt",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "books_quotes",
+      "column": "quote",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "books_stats",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "books_stats",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "books_stats",
+      "column": "stats",
+      "sourcePropertyId": "uSXv",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "books_stats",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "resources_categories",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "resources_categories",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "resources_categories",
+      "column": "total",
+      "sourcePropertyId": "rCgI",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "resources_categories",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "resources_type",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "resources_type",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "resources_type",
+      "column": "field",
+      "sourcePropertyId": "Zw>q",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "resources_type",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "resources_items",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "resources_items",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "resources_items",
+      "column": "pin",
+      "sourcePropertyId": "<PTE",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "resources_items",
+      "column": "resource_url",
+      "sourcePropertyId": "H?Cm",
+      "role": "url",
+      "included": true
+    },
+    {
+      "table": "resources_items",
+      "column": "created_time",
+      "sourcePropertyId": "KK{x",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "resources_items",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "notebooks",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "notebooks",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "notebooks",
+      "column": "total",
+      "sourcePropertyId": ":E{_",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "notebooks",
+      "column": "total_status",
+      "sourcePropertyId": "=QFN",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "notebooks",
+      "column": "total_notes",
+      "sourcePropertyId": "igf^",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "notebooks",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "notes",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "notes",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "notes",
+      "column": "last_edited_time",
+      "sourcePropertyId": "ADmj",
+      "role": "last_edited_time",
+      "included": true
+    },
+    {
+      "table": "notes",
+      "column": "status",
+      "sourcePropertyId": "DV`u",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "notes",
+      "column": "type",
+      "sourcePropertyId": "f?eD",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "notes",
+      "column": "notebook",
+      "sourcePropertyId": "hO]~",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "notes",
+      "column": "created_time",
+      "sourcePropertyId": "ytWv",
+      "role": "created_time",
+      "included": true
+    },
+    {
+      "table": "notes",
+      "column": "title",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "note_type",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "note_type",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "note_type",
+      "column": "field",
+      "sourcePropertyId": "zsb>",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "note_type",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "charts",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "charts",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "charts",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "hours",
+      "sourcePropertyId": "RD]=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "tag",
+      "sourcePropertyId": "S`bT",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "p",
+      "sourcePropertyId": "Ybrr",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "status",
+      "sourcePropertyId": "p]NO",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "priority",
+      "sourcePropertyId": "tKys",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "time",
+      "sourcePropertyId": "vPTT",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "minutes",
+      "sourcePropertyId": "wTcC",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "due_date",
+      "sourcePropertyId": "zNPl",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "tasks_database",
+      "column": "task",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "task_tags_database",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "task_tags_database",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "task_tags_database",
+      "column": "minutes",
+      "sourcePropertyId": "c:Ro",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "task_tags_database",
+      "column": "tasks",
+      "sourcePropertyId": "dMbS",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "task_tags_database",
+      "column": "done",
+      "sourcePropertyId": "ghm=",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "task_tags_database",
+      "column": "hours",
+      "sourcePropertyId": "hsT?",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "task_tags_database",
+      "column": "complete",
+      "sourcePropertyId": "zabB",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "task_tags_database",
+      "column": "tag",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "monthly_completion",
+      "sourcePropertyId": "Rs`:",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "today",
+      "sourcePropertyId": "ULvA",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "month",
+      "sourcePropertyId": "V?Fn",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "color",
+      "sourcePropertyId": "aojm",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "this_month",
+      "sourcePropertyId": "h\\b[",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "description",
+      "sourcePropertyId": "iWkC",
+      "role": "text",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "this_year",
+      "sourcePropertyId": "raVW",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "archived",
+      "sourcePropertyId": "rvZy",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "this_week",
+      "sourcePropertyId": "wraQ",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "stats",
+      "sourcePropertyId": "}bDy",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "streak",
+      "sourcePropertyId": "~<q{",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "habits",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "habits_records",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "habits_records",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "habits_records",
+      "column": "date",
+      "sourcePropertyId": ">aV<",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "habits_records",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "habits_setting",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "habits_setting",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "habits_setting",
+      "column": "icon",
+      "sourcePropertyId": "RbMV",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "habits_setting",
+      "column": "weeks_in_heatmap",
+      "sourcePropertyId": "el~F",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "habits_setting",
+      "column": "start_of_week",
+      "sourcePropertyId": "jeym",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "habits_setting",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "formula_1",
+      "sourcePropertyId": "AgpA",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "formula",
+      "sourcePropertyId": "BFyz",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "deadline",
+      "sourcePropertyId": "PkC<",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "id_2",
+      "sourcePropertyId": "RjdU",
+      "role": "auto_increment_id",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "deadline_2",
+      "sourcePropertyId": "T^m>",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "progress",
+      "sourcePropertyId": "Ta[k",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "archived",
+      "sourcePropertyId": "}FXX",
+      "role": "checkbox",
+      "included": true
+    },
+    {
+      "table": "goals_tracker",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_tasks",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_tasks",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_tasks",
+      "column": "status",
+      "sourcePropertyId": "RsOE",
+      "role": "status",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_tasks",
+      "column": "deadline",
+      "sourcePropertyId": "nK?r",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_tasks",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_areas",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_areas",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_areas",
+      "column": "field",
+      "sourcePropertyId": "ii@n",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_areas",
+      "column": "field_2",
+      "sourcePropertyId": "lORP",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "goals_tracker_areas",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "finance_accounts",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_accounts",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_accounts",
+      "column": "stats",
+      "sourcePropertyId": "<hyg",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_accounts",
+      "column": "current_balance",
+      "sourcePropertyId": "RJAH",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_accounts",
+      "column": "outamout",
+      "sourcePropertyId": "heYT",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_accounts",
+      "column": "initial_amount",
+      "sourcePropertyId": "l@nX",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "finance_accounts",
+      "column": "inamount",
+      "sourcePropertyId": "miUz",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_accounts",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "finance_expenses",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_expenses",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_expenses",
+      "column": "amount",
+      "sourcePropertyId": ":[p`",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "finance_expenses",
+      "column": "expenses_date",
+      "sourcePropertyId": "y\\Ho",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "finance_expenses",
+      "column": "account",
+      "sourcePropertyId": "~L;=",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "finance_expenses",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "finance_incomes",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_incomes",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_incomes",
+      "column": "amount",
+      "sourcePropertyId": ":[p`",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "finance_incomes",
+      "column": "categories",
+      "sourcePropertyId": "CJON",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "finance_incomes",
+      "column": "income_date",
+      "sourcePropertyId": "y\\Ho",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "finance_incomes",
+      "column": "account",
+      "sourcePropertyId": "~L;=",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "finance_incomes",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "finance_categories",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_categories",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_categories",
+      "column": "expenses_this_month",
+      "sourcePropertyId": "PCK?",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_categories",
+      "column": "useage_bar",
+      "sourcePropertyId": "\\oCm",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_categories",
+      "column": "monthly_budget",
+      "sourcePropertyId": "efKv",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "finance_categories",
+      "column": "hint",
+      "sourcePropertyId": "yF\\d",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_categories",
+      "column": "usage",
+      "sourcePropertyId": "{y<e",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_categories",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "finance_transfers",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_transfers",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_transfers",
+      "column": "amount",
+      "sourcePropertyId": "SZIw",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "finance_transfers",
+      "column": "fromaccount",
+      "sourcePropertyId": "X=lD",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "finance_transfers",
+      "column": "date",
+      "sourcePropertyId": "^Oz_",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "finance_transfers",
+      "column": "toaccount",
+      "sourcePropertyId": "nNQz",
+      "role": "foreign_key",
+      "included": true
+    },
+    {
+      "table": "finance_transfers",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "days_left",
+      "sourcePropertyId": "PxUa",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "progress",
+      "sourcePropertyId": "YmXi",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "status",
+      "sourcePropertyId": "\\Eg|",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "target_date",
+      "sourcePropertyId": "jQww",
+      "role": "date",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "target_amount",
+      "sourcePropertyId": "t=HK",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "saving_amount",
+      "sourcePropertyId": "t];p",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_goals",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    },
+    {
+      "table": "finance_subscriptions",
+      "column": "id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_subscriptions",
+      "column": "source_page_id",
+      "sourcePropertyId": null,
+      "role": "system",
+      "included": true
+    },
+    {
+      "table": "finance_subscriptions",
+      "column": "monthly_cost",
+      "sourcePropertyId": "JLMh",
+      "role": "formula_cache",
+      "included": true
+    },
+    {
+      "table": "finance_subscriptions",
+      "column": "status",
+      "sourcePropertyId": "o>z{",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "finance_subscriptions",
+      "column": "cost",
+      "sourcePropertyId": "xooR",
+      "role": "number",
+      "included": true
+    },
+    {
+      "table": "finance_subscriptions",
+      "column": "billing",
+      "sourcePropertyId": "{TaY",
+      "role": "select",
+      "included": true
+    },
+    {
+      "table": "finance_subscriptions",
+      "column": "name",
+      "sourcePropertyId": "title",
+      "role": "title",
+      "included": true
+    }
+  ]
+}
