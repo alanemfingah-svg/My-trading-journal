@@ -1,7 +1,7 @@
 import { sha256 } from "@noble/hashes/sha2.js";
 import { bytesToHex } from "@noble/hashes/utils.js";
 
-import { CANONICAL_MIGRATION_SQL, CANONICAL_MIGRATION_VERSION, FOUNDATION_MIGRATIONS } from "./migrations";
+import { CANONICAL_MIGRATION_SQL, CANONICAL_MIGRATION_VERSION, FORMULA_CACHE_MIGRATION_SQL, FORMULA_CACHE_MIGRATION_VERSION, FOUNDATION_MIGRATIONS } from "./migrations";
 import type { SqlConnection, UnlockResult } from "./types";
 
 const HEX_KEY = /^[0-9a-f]{64}$/;
@@ -68,6 +68,7 @@ export async function unlockDatabase(input: {
 const MIGRATIONS = [
   ...FOUNDATION_MIGRATIONS,
   { version: CANONICAL_MIGRATION_VERSION, sql: CANONICAL_MIGRATION_SQL },
+  { version: FORMULA_CACHE_MIGRATION_VERSION, sql: FORMULA_CACHE_MIGRATION_SQL },
 ] as const;
 
 function migrationSeal(sql: string): string {

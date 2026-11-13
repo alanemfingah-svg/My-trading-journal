@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "prompt-06",
+  "formulas": [
+    {
+      "collectionId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "propertyId": "Ax[v",
+      "token": "~DIU",
+      "substituteRefused": "Direction qkpT"
+    }
+  ],
+  "relationTargets": [
+    {
+      "name": "Market Direction",
+      "id": "3f0a8f99-d332-45d9-981d-403040854a4c"
+    },
+    {
+      "name": "Trading Plan",
+      "id": "2279a196-6e7d-80e1-970c-000b14c0f4cd"
+    },
+    {
+      "name": "psychology",
+      "id": "aa6688a3-b329-42db-b550-f02248683b78"
+    }
+  ],
+  "timezone": "Workspace timezone was not read. Evaluation requires an explicit timezone. Tests use UTC."
+}

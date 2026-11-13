@@ -1,0 +1,487 @@
+{
+  "schemaVersion": "prompt-06",
+  "accessedOn": "2026-11-13",
+  "source": "https://www.notion.com/help/formula-syntax",
+  "functions": [
+    {
+      "name": "abs",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "and",
+      "family": "logical",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "at",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "ceil",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "concat",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "contains",
+      "family": "text",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "date",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "documented-example-verified",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "dateAdd",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "dateBetween",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "dateEnd",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "dateStart",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "dateSubtract",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "day",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "documented-example-verified",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "divide",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "documented-example-verified",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "empty",
+      "family": "logical",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "documented-example-verified",
+      "nullBehavior": "0, empty text, and [] are empty. false is not empty. Other null cases are not fully documented.",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "every",
+      "family": "logical",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "filter",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "first",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "flat",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "floor",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "format",
+      "family": "formatting",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "formatDate",
+      "family": "formatting",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "formatNumber",
+      "family": "formatting",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "if",
+      "family": "conditional",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "ifs",
+      "family": "conditional",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "includes",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "join",
+      "family": "text",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "last",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "length",
+      "family": "text",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "let",
+      "family": "binding",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "lets",
+      "family": "binding",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "map",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "max",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "mean",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "median",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "min",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "mod",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "month",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "multiply",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "not",
+      "family": "logical",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "now",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "or",
+      "family": "logical",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "parseDate",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "repeat",
+      "family": "text",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "replace",
+      "family": "text",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "replaceAll",
+      "family": "text",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "reverse",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "round",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "documented-example-verified",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "slice",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "sort",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "split",
+      "family": "text",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "sqrt",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "style",
+      "family": "styling",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "substring",
+      "family": "text",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "sum",
+      "family": "arithmetic",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "toNumber",
+      "family": "conversion",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "today",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "unique",
+      "family": "array",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "week",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "documented-example-verified",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    },
+    {
+      "name": "year",
+      "family": "date",
+      "implementationStatus": "implemented",
+      "compatibilityStatus": "partial",
+      "nullBehavior": "not fully established; the engine returns a structured error or empty rather than a guessed Notion result",
+      "tests": "src/calculations/formula/engine.test.ts"
+    }
+  ]
+}

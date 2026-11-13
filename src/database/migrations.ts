@@ -25,3 +25,24 @@ export const FOUNDATION_MIGRATIONS = [
 ] as const;
 
 export { CANONICAL_MIGRATION_SQL, CANONICAL_MIGRATION_VERSION } from "./generated/canonical-migration-sql";
+
+export const FORMULA_CACHE_MIGRATION_VERSION = "003_formula_cache";
+
+export const FORMULA_CACHE_MIGRATION_SQL = `
+CREATE TABLE IF NOT EXISTS formula_result_cache (
+  collection_id TEXT NOT NULL,
+  record_id TEXT NOT NULL,
+  property_id TEXT NOT NULL,
+  formula_version TEXT NOT NULL,
+  ast_version TEXT NOT NULL,
+  result_json TEXT,
+  dependency_version TEXT NOT NULL,
+  evaluation_status TEXT NOT NULL,
+  evaluated_at TEXT NOT NULL,
+  error_category TEXT,
+  PRIMARY KEY (collection_id, record_id, property_id)
+);
+
+CREATE INDEX IF NOT EXISTS ix_formula_cache_property
+  ON formula_result_cache (collection_id, property_id);
+`;

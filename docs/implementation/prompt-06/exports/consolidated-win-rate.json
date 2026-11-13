@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "prompt-06",
+  "label": "[OWNER-REQUESTED ANALYTICS EXTENSION]",
+  "definition": "Winning closed trades / (Winning closed trades + Losing closed trades) × 100",
+  "excludes": [
+    "open trades",
+    "break-even trades",
+    "unclassified trades"
+  ],
+  "denominatorZero": "unavailable",
+  "replacesSourceFormulas": false
+}

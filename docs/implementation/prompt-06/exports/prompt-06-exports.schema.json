@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "prompt-06-exports",
+  "type": "object",
+  "required": ["formula-coverage", "function-runtime-registry", "dependency-runtime-graph", "unresolved-formulas", "consolidated-win-rate"],
+  "properties": {
+    "formula-coverage": {
+      "type": "object",
+      "required": ["loaded", "parsed", "executable", "blocked"],
+      "properties": {
+        "loaded": { "const": 423 },
+        "parsed": { "const": 423 },
+        "executable": { "const": 422 },
+        "blocked": { "const": 1 }
+      }
+    },
+    "function-runtime-registry": {
+      "type": "object",
+      "required": ["count", "functions"],
+      "properties": { "count": { "const": 60 } }
+    },
+    "dependency-runtime-graph": {
+      "type": "object",
+      "required": ["edgeCount", "cycleCount"],
+      "properties": {
+        "edgeCount": { "const": 3924 },
+        "cycleCount": { "const": 0 }
+      }
+    }
+  }
+}

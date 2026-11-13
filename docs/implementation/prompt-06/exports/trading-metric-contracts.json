@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "prompt-06",
+  "dimensions": [
+    "execution-classification",
+    "financial-result",
+    "decision-quality"
+  ],
+  "sourceFormulas": {
+    "netPnl": {
+      "propertyId": "}u<f",
+      "expression": "Gross PnL-Fees",
+      "status": "verified-subtraction"
+    },
+    "backtest": {
+      "propertyId": "vb>f",
+      "expression": "Account.map(current.Type).format() == \"Backtest\"",
+      "status": "compiled"
+    },
+    "outcome": {
+      "propertyId": "[SUI",
+      "status": "source-preserved; one branch verified"
+    },
+    "actualRrMarker": {
+      "propertyId": "MB>A",
+      "type": "manual-number",
+      "status": "not-inferred-from-net-pnl"
+    },
+    "dayName": {
+      "propertyId": "E=FZ",
+      "expression": "formatDate(Entry / Exit Date, \"dddd\")",
+      "status": "compiled"
+    },
+    "duration": {
+      "status": "compiled",
+      "note": "dateBetween end and start in minutes"
+    },
+    "drawdown": {
+      "propertyId": "xN?R",
+      "status": "compiled-not-replaced"
+    }
+  },
+  "proposedWithoutDefinition": [
+    "expectancy",
+    "profit factor",
+    "average R",
+    "winning streak",
+    "losing streak"
+  ]
+}
