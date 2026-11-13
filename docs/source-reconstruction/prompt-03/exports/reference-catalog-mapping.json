@@ -1,0 +1,232 @@
+{
+  "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+  "verificationDate": "2026-11-13",
+  "readingState": "Personal pages-read, ratings, status, favorite, yearly-goal, and started or finished dates were seen on book pages and are excluded from this package and from the seed.",
+  "books": [
+    {
+      "title": "The Intelligent Investor",
+      "pages": 640,
+      "pageId": "d3c32844-b64c-8215-bd28-01b5d0464999",
+      "author": "Benjamin Graham",
+      "authorPageId": "e6732844-b64c-82fe-8dc6-0165acf55966",
+      "categories": [],
+      "cover": "present_in_notion_not_copied",
+      "quotes": []
+    },
+    {
+      "title": "Trade Your Way to Financial Freedom",
+      "pages": 636,
+      "pageId": "ff032844-b64c-8366-8339-013384b13ecb",
+      "author": "Van K. Tharp",
+      "authorPageId": "e6c32844-b64c-8203-87f2-01091b2fb078",
+      "categories": [],
+      "cover": "present_in_notion_not_copied",
+      "quotes": []
+    },
+    {
+      "title": "The Disciplined Trader",
+      "pages": 256,
+      "pageId": "37932844-b64c-83de-9a0d-8129516d6f0d",
+      "author": "Mark Douglas",
+      "authorPageId": "42c32844-b64c-8381-a762-01a315b15b76",
+      "categories": [],
+      "cover": "present_in_notion_not_copied",
+      "quotes": []
+    },
+    {
+      "title": "Trading In The Zone",
+      "pages": 240,
+      "pageId": "f8532844-b64c-8256-b15d-8148e694b783",
+      "author": "Mark Douglas",
+      "authorPageId": "42c32844-b64c-8381-a762-01a315b15b76",
+      "categories": [],
+      "cover": "present_in_notion_not_copied",
+      "quotes": [
+        "b7932844-b64c-8384-b99a-812c70fa8b0f"
+      ]
+    }
+  ],
+  "authors": [
+    {
+      "name": "Benjamin Graham",
+      "pageId": "e6732844-b64c-82fe-8dc6-0165acf55966",
+      "image": "present_in_notion_not_copied"
+    },
+    {
+      "name": "Van K. Tharp",
+      "pageId": "e6c32844-b64c-8203-87f2-01091b2fb078",
+      "image": "absent"
+    },
+    {
+      "name": "Mark Douglas",
+      "pageId": "42c32844-b64c-8381-a762-01a315b15b76",
+      "image": "present_in_notion_not_copied"
+    }
+  ],
+  "quotes": [
+    {
+      "text": "The key to successful trading is emotional control.",
+      "pageId": "b7932844-b64c-8384-b99a-812c70fa8b0f",
+      "bookPageId": "f8532844-b64c-8256-b15d-8148e694b783"
+    }
+  ],
+  "excludedBookPage": {
+    "pageId": "0fb32844-b64c-83c4-a6aa-819e75222c2f",
+    "title": "",
+    "reason": "Untitled Books page. Not part of the reference seed."
+  },
+  "resources": [
+    {
+      "name": "Barchart",
+      "pageId": "4b532844-b64c-82b0-af4c-81c2f5e96776",
+      "url": "https://www.barchart.com/",
+      "categories": [
+        {
+          "name": "Charting Tools",
+          "pageId": "63832844-b64c-83d2-85ba-819ecd3005e5"
+        }
+      ],
+      "types": [
+        {
+          "name": "Website",
+          "pageId": "f9f32844-b64c-82cd-af10-010aa8df7792"
+        }
+      ]
+    },
+    {
+      "name": "TradingView",
+      "pageId": "ac032844-b64c-83dd-8c09-01644920b7f4",
+      "url": "Tradingview.com",
+      "categories": [
+        {
+          "name": "Charting Tools",
+          "pageId": "63832844-b64c-83d2-85ba-819ecd3005e5"
+        }
+      ],
+      "types": [
+        {
+          "name": "Website",
+          "pageId": "f9f32844-b64c-82cd-af10-010aa8df7792"
+        }
+      ]
+    },
+    {
+      "name": "ForexFactory",
+      "pageId": "92532844-b64c-8376-ac4f-81f0cf788ef2",
+      "url": "forexfactory.com",
+      "categories": [
+        {
+          "name": "Economic Calendars",
+          "pageId": "ccc32844-b64c-821d-a98f-014d0f461242"
+        }
+      ],
+      "types": [
+        {
+          "name": "Website",
+          "pageId": "f9f32844-b64c-82cd-af10-010aa8df7792"
+        }
+      ]
+    },
+    {
+      "name": "Treasury Auctions",
+      "pageId": "90b32844-b64c-8236-afec-81047de1b33a",
+      "url": "https://treasurydirect.gov/auctions/upcoming/",
+      "categories": [
+        {
+          "name": "Bond Market",
+          "pageId": "71e32844-b64c-82ac-b8fe-01658410c27e"
+        }
+      ],
+      "types": [
+        {
+          "name": "Website",
+          "pageId": "f9f32844-b64c-82cd-af10-010aa8df7792"
+        }
+      ]
+    },
+    {
+      "name": "Excalidraw",
+      "pageId": "8f832844-b64c-83ef-96a2-01ae09aa5e15",
+      "url": "",
+      "embed": "https://excalidraw.com/",
+      "categories": [],
+      "types": [
+        {
+          "name": "Tool",
+          "pageId": "b2332844-b64c-82c9-9c9d-01bcc79aab5e"
+        }
+      ]
+    },
+    {
+      "name": "Myfxbook",
+      "pageId": "a2b32844-b64c-836b-b93f-01cdcde65579",
+      "url": "https://www.myfxbook.com/",
+      "categories": [],
+      "types": [
+        {
+          "name": "Website",
+          "pageId": "f9f32844-b64c-82cd-af10-010aa8df7792"
+        }
+      ]
+    },
+    {
+      "name": "",
+      "pageId": "6ec32844-b64c-8354-b4b6-815eec54531d",
+      "url": "",
+      "categories": [],
+      "types": [],
+      "note": "Empty resource row. Preserve it as empty. Do not invent a name."
+    }
+  ],
+  "resourceCategories": [
+    {
+      "name": "Charting Tools",
+      "pageId": "63832844-b64c-83d2-85ba-819ecd3005e5",
+      "resourcePageIds": [
+        "ac032844-b64c-83dd-8c09-01644920b7f4",
+        "4b532844-b64c-82b0-af4c-81c2f5e96776"
+      ]
+    },
+    {
+      "name": "Economic Calendars",
+      "pageId": "ccc32844-b64c-821d-a98f-014d0f461242",
+      "resourcePageIds": [
+        "92532844-b64c-8376-ac4f-81f0cf788ef2"
+      ]
+    },
+    {
+      "name": "Bond Market",
+      "pageId": "71e32844-b64c-82ac-b8fe-01658410c27e",
+      "resourcePageIds": [
+        "90b32844-b64c-8236-afec-81047de1b33a"
+      ]
+    },
+    {
+      "name": "News & Analysis",
+      "pageId": "6be32844-b64c-8242-b28a-01073e48bb68",
+      "resourcePageIds": []
+    }
+  ],
+  "resourceTypes": [
+    "Book",
+    "Video",
+    "Course",
+    "Article",
+    "PDF",
+    "Tool",
+    "Project",
+    "Notes",
+    "Podcast",
+    "Website",
+    "YouTube"
+  ],
+  "pin": "The Pin property exists. Personal pin values are excluded from the seed.",
+  "seed": {
+    "version": "reference-seed-2026-11-13",
+    "idempotent": true,
+    "executed": false,
+    "startsReadingProgressAtZero": true,
+    "copiesCovers": false,
+    "includesUntitledRows": false
+  }
+}

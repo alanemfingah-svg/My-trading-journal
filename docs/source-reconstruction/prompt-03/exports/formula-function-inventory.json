@@ -1,0 +1,1213 @@
+{
+  "functionCount": 59,
+  "functions": [
+    {
+      "name": "filter",
+      "family": "arrays",
+      "occurrences": 1073,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "map",
+      "family": "arrays",
+      "occurrences": 1034,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "style",
+      "family": "styling",
+      "occurrences": 978,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        }
+      ],
+      "androidFaithful": false,
+      "note": "style changes presentation and must not become the numeric value."
+    },
+    {
+      "name": "not",
+      "family": "boolean",
+      "occurrences": 835,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "Net PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "Current Balance"
+        },
+        {
+          "database": "Accounts",
+          "property": "Current Balance"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "empty",
+      "family": "boolean",
+      "occurrences": 766,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Goal"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "first",
+      "family": "arrays",
+      "occurrences": 734,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "Net PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "Initial Balance"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Year / Worst-Trade"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "if",
+      "family": "conditional",
+      "occurrences": 648,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "length",
+      "family": "arrays",
+      "occurrences": 635,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "lets",
+      "family": "binding",
+      "occurrences": 507,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Current Balance"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "format",
+      "family": "formatting",
+      "occurrences": 444,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "round",
+      "family": "arithmetic",
+      "occurrences": 347,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "flat",
+      "family": "arrays",
+      "occurrences": 321,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "contains",
+      "family": "text",
+      "occurrences": 281,
+      "examples": [
+        {
+          "database": "Entry Performance",
+          "property": "S/L PIPS"
+        },
+        {
+          "database": "Weekly Report",
+          "property": "PnL"
+        },
+        {
+          "database": "Weekly Report",
+          "property": "PnL"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "formatDate",
+      "family": "dates",
+      "occurrences": 268,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!Today / RR"
+        },
+        {
+          "database": "Accounts",
+          "property": "!Today / RR"
+        },
+        {
+          "database": "Accounts",
+          "property": "!Today / WR"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "sum",
+      "family": "statistical",
+      "occurrences": 249,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "or",
+      "family": "boolean",
+      "occurrences": 231,
+      "examples": [
+        {
+          "database": "Symbols",
+          "property": "Total R/R"
+        },
+        {
+          "database": "Symbols",
+          "property": "Loss"
+        },
+        {
+          "database": "Symbols",
+          "property": "Profit"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "and",
+      "family": "boolean",
+      "occurrences": 226,
+      "examples": [
+        {
+          "database": "Symbols",
+          "property": "Total R/R"
+        },
+        {
+          "database": "Symbols",
+          "property": "Loss"
+        },
+        {
+          "database": "Symbols",
+          "property": "Profit"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "ifs",
+      "family": "conditional",
+      "occurrences": 224,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Accounts",
+          "property": "Goal Progress"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "mean",
+      "family": "statistical",
+      "occurrences": 190,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "last",
+      "family": "arrays",
+      "occurrences": 173,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!This Year / Best-Trade"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Month / Best-Trade"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Year / Best-Month"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "sort",
+      "family": "arrays",
+      "occurrences": 161,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        },
+        {
+          "database": "Accounts",
+          "property": "Net PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "Initial Balance"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "join",
+      "family": "text",
+      "occurrences": 140,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!This Year / Models"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Month / Models"
+        },
+        {
+          "database": "Symbols",
+          "property": "Win / Loss / BE > Avg Streak"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "unique",
+      "family": "arrays",
+      "occurrences": 125,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!This Year / Models"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Year / Best-Month"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Month / Models"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "floor",
+      "family": "arithmetic",
+      "occurrences": 118,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "Goal Progress"
+        },
+        {
+          "database": "Symbols",
+          "property": "Average Trade Duration"
+        },
+        {
+          "database": "Symbols",
+          "property": "Average Trade Duration"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "reverse",
+      "family": "arrays",
+      "occurrences": 104,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "Initial Balance"
+        },
+        {
+          "database": "Trade Mistakes",
+          "property": "Models > Count (WR%)"
+        },
+        {
+          "database": "Trade Mistakes",
+          "property": "Symbols"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "slice",
+      "family": "arrays",
+      "occurrences": 94,
+      "examples": [
+        {
+          "database": "LeaderBoard",
+          "property": "R/R"
+        },
+        {
+          "database": "LeaderBoard",
+          "property": "R/R"
+        },
+        {
+          "database": "LeaderBoard",
+          "property": "R/R"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "dateStart",
+      "family": "dates",
+      "occurrences": 92,
+      "examples": [
+        {
+          "database": "Models",
+          "property": "Statistical Edge"
+        },
+        {
+          "database": "Models",
+          "property": "Statistical Edge"
+        },
+        {
+          "database": "Models",
+          "property": "Statistical Edge"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "dateEnd",
+      "family": "dates",
+      "occurrences": 87,
+      "examples": [
+        {
+          "database": "Models",
+          "property": "Statistical Edge"
+        },
+        {
+          "database": "Models",
+          "property": "Statistical Edge"
+        },
+        {
+          "database": "Models",
+          "property": "Statistical Edge"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "now",
+      "family": "dates",
+      "occurrences": 85,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!Today / RR"
+        },
+        {
+          "database": "Accounts",
+          "property": "!Today / WR"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Month / WR"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "formatNumber",
+      "family": "formatting",
+      "occurrences": 81,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Current Balance"
+        },
+        {
+          "database": "Accounts",
+          "property": "Goal Progress"
+        },
+        {
+          "database": "Accounts",
+          "property": "Net PnL"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "includes",
+      "family": "arrays",
+      "occurrences": 73,
+      "examples": [
+        {
+          "database": "Trade Mistakes",
+          "property": "Models > Count (WR%)"
+        },
+        {
+          "database": "Trade Mistakes",
+          "property": "Models > Count (WR%)"
+        },
+        {
+          "database": "Trade Mistakes",
+          "property": "Symbols"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "split",
+      "family": "text",
+      "occurrences": 68,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!This Year / Best-Month"
+        },
+        {
+          "database": "Symbols",
+          "property": "Win / Loss / BE > Avg Streak"
+        },
+        {
+          "database": "Symbols",
+          "property": "Win / Loss / BE > Avg Streak"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "every",
+      "family": "arrays",
+      "occurrences": 65,
+      "examples": [
+        {
+          "database": "Entry Performance",
+          "property": "Loss"
+        },
+        {
+          "database": "Entry Performance",
+          "property": "Loss"
+        },
+        {
+          "database": "Entry Performance",
+          "property": "Loss"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "replaceAll",
+      "family": "text",
+      "occurrences": 63,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!Today / Current-Balance"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Month / Current-Balance"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Year / Current-Balance"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "abs",
+      "family": "arithmetic",
+      "occurrences": 57,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "In/Out"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "dateBetween",
+      "family": "dates",
+      "occurrences": 32,
+      "examples": [
+        {
+          "database": "Models",
+          "property": "Statistical Edge"
+        },
+        {
+          "database": "Models",
+          "property": "Average SL (Pips)"
+        },
+        {
+          "database": "Models",
+          "property": "Lossing Streaks"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "let",
+      "family": "binding",
+      "occurrences": 26,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        },
+        {
+          "database": "Accounts",
+          "property": "Current Balance"
+        },
+        {
+          "database": "Symbols",
+          "property": "Average Trade Duration"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "at",
+      "family": "arrays",
+      "occurrences": 19,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "toNumber",
+      "family": "arithmetic",
+      "occurrences": 18,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "Goal Progress"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Year / Best-Month"
+        },
+        {
+          "database": "Models",
+          "property": "Performance Summary"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "dateSubtract",
+      "family": "dates",
+      "occurrences": 17,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!This Month / PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Month / PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Year / PnL"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "parseDate",
+      "family": "dates",
+      "occurrences": 17,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!Today / PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "!Today / PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Month / PnL"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "substring",
+      "family": "text",
+      "occurrences": 14,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "Goal Progress"
+        },
+        {
+          "database": "Accounts",
+          "property": "Goal Progress"
+        },
+        {
+          "database": "Books",
+          "property": "Progress (%)"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "ceil",
+      "family": "arithmetic",
+      "occurrences": 12,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "Goal Progress"
+        },
+        {
+          "database": "Bias STATS / Current Month",
+          "property": "Current?"
+        },
+        {
+          "database": "Bias STATS / Current Month",
+          "property": "Total Bias Reviews"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "dateAdd",
+      "family": "dates",
+      "occurrences": 12,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!This Month / PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Month / PnL"
+        },
+        {
+          "database": "Accounts",
+          "property": "!This Year / PnL"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "repeat",
+      "family": "text",
+      "occurrences": 10,
+      "examples": [
+        {
+          "database": "LeaderBoard",
+          "property": "R/R"
+        },
+        {
+          "database": "LeaderBoard",
+          "property": "Winning"
+        },
+        {
+          "database": "LeaderBoard",
+          "property": "W Streak"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "today",
+      "family": "dates",
+      "occurrences": 9,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "!Date Today"
+        },
+        {
+          "database": "Accounts",
+          "property": "!Date Today"
+        },
+        {
+          "database": "Accounts",
+          "property": "!Date This Month"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "date",
+      "family": "dates",
+      "occurrences": 8,
+      "examples": [
+        {
+          "database": "Bias STATS / Current Month",
+          "property": "Current?"
+        },
+        {
+          "database": "Bias STATS / Current Month",
+          "property": "Total Bias Reviews"
+        },
+        {
+          "database": "Bias STATS / Current Month",
+          "property": "Wrong Bias Reviews"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "month",
+      "family": "dates",
+      "occurrences": 8,
+      "examples": [
+        {
+          "database": "Weekly Report",
+          "property": "PnL"
+        },
+        {
+          "database": "Weekly Report",
+          "property": "PnL"
+        },
+        {
+          "database": "Weekly Report",
+          "property": "PnL"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "year",
+      "family": "dates",
+      "occurrences": 8,
+      "examples": [
+        {
+          "database": "Weekly Report",
+          "property": "PnL"
+        },
+        {
+          "database": "Weekly Report",
+          "property": "PnL"
+        },
+        {
+          "database": "Weekly Report",
+          "property": "PnL"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "max",
+      "family": "statistical",
+      "occurrences": 5,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        },
+        {
+          "database": "Accounts",
+          "property": "!Today / Best-Trade"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "min",
+      "family": "statistical",
+      "occurrences": 4,
+      "examples": [
+        {
+          "database": "Advance Report",
+          "property": "Largest & Average P/L"
+        },
+        {
+          "database": "Advance Report",
+          "property": "Drawdown"
+        },
+        {
+          "database": "Accounts",
+          "property": "!Today / Worst-Trade"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "mod",
+      "family": "arithmetic",
+      "occurrences": 4,
+      "examples": [
+        {
+          "database": "Models",
+          "property": "Average Trades Duration"
+        },
+        {
+          "database": "Models",
+          "property": "Average Trades Duration"
+        },
+        {
+          "database": "Models",
+          "property": "Average Trades Duration"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "day",
+      "family": "dates",
+      "occurrences": 3,
+      "examples": [
+        {
+          "database": "Weekly Report",
+          "property": "week"
+        },
+        {
+          "database": "Habits",
+          "property": "This Year"
+        },
+        {
+          "database": "Habits",
+          "property": "This Week"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "multiply",
+      "family": "arithmetic",
+      "occurrences": 3,
+      "examples": [
+        {
+          "database": "Task-Tags DataBase",
+          "property": "Hours"
+        },
+        {
+          "database": "FinanceTracker / Accounts",
+          "property": "Current Balance"
+        },
+        {
+          "database": "FinanceTracker / Accounts",
+          "property": "outAmout"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "replace",
+      "family": "text",
+      "occurrences": 2,
+      "examples": [
+        {
+          "database": "Accounts",
+          "property": "Net PnL"
+        },
+        {
+          "database": "Models",
+          "property": "Performance Summary"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "sqrt",
+      "family": "arithmetic",
+      "occurrences": 2,
+      "examples": [
+        {
+          "database": "Models",
+          "property": "Performance Summary"
+        },
+        {
+          "database": "Models",
+          "property": "Performance Summary"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "concat",
+      "family": "text",
+      "occurrences": 1,
+      "examples": [
+        {
+          "database": "Habits",
+          "property": "Streak"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "divide",
+      "family": "arithmetic",
+      "occurrences": 1,
+      "examples": [
+        {
+          "database": "Task-Tags DataBase",
+          "property": "Hours"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    },
+    {
+      "name": "median",
+      "family": "statistical",
+      "occurrences": 1,
+      "examples": [
+        {
+          "database": "Models",
+          "property": "%Risk"
+        }
+      ],
+      "androidFaithful": true,
+      "note": "Implement with Notion null semantics. Do not use eval."
+    }
+  ],
+  "verificationDate": "2026-11-13"
+}

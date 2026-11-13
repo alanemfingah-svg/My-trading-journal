@@ -1,0 +1,4341 @@
+{
+  "templateCount": 69,
+  "withBodyBlocks": 21,
+  "emptyBody": 48,
+  "templates": [
+    {
+      "database": "Advance Report",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "templatePageId": "c8d32844-b64c-8301-89f7-01d79ecf74ad",
+      "isTemplate": true,
+      "title": "Report #",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "QYKv",
+          "propertyName": null,
+          "propertyType": null,
+          "value": "0.02"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Transactions / Database",
+      "databaseId": "55232844-b64c-824c-89af-8736180e520f",
+      "templatePageId": "0d432844-b64c-8383-a8d9-01efa691a858",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Accounts",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "templatePageId": "6ff32844-b64c-82ff-8623-81b01b4aa5bd",
+      "isTemplate": true,
+      "title": "account",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Symbols",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "templatePageId": "8c432844-b64c-8345-a18f-01fcb8568580",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 7,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "lgC;",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "45732844-b64c-82b9-a0b9-01a9224bf910",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "4fe32844-b64c-83a3-8012-81612374d90e",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "f8532844-b64c-836b-b242-016ca325f591",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "97e32844-b64c-826b-9272-814bc25aaf9c",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "4bf32844-b64c-8372-ae55-01cfef1a7e12",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "91d32844-b64c-83eb-a7e5-01e7458fb1ae",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "06432844-b64c-830c-853e-0192820bff05",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "65a32844-b64c-8239-bbc8-01c3cad12b36",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "d5932844-b64c-82c3-a6cf-8138ad201af4",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "8ad32844-b64c-82cc-8869-01383137aded",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "b7a32844-b64c-8230-b184-819fa80e317d",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "a6632844-b64c-83aa-ac3d-0176d0a6b403",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "f4932844-b64c-8326-9c43-81cab13e6e25",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "32d32844-b64c-8388-8967-01acde779f79",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "a2b32844-b64c-82d9-b60a-81070fd7f0f4",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "f8c32844-b64c-8244-b89f-0166287aada8",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Time Frames",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "templatePageId": "b2f32844-b64c-83f7-8baf-8198cf229d03",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 7,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "If<|",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "a3832844-b64c-821e-81a2-8199fcc3d2b8",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "e6832844-b64c-83a9-a9e2-01b5e53722b1",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "3bc32844-b64c-8279-9e57-81059ddb13e7",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "46532844-b64c-8227-81e7-016f745d2d72",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "53432844-b64c-8369-9bd5-01352dde9ddf",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "01b32844-b64c-82e1-b871-81ec7deb09a1",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "6f232844-b64c-8249-a915-01d733c917a2",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "10632844-b64c-8220-a0ea-814321460dd6",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "76f32844-b64c-83ed-9eda-81b435aa4332",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "9df32844-b64c-82ce-bacd-81bfa27c3884",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "09232844-b64c-8289-958e-01d5ab2fad40",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "34632844-b64c-831a-98ca-0158e15b65c2",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "65d32844-b64c-83f3-9341-011d0f08a00b",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "19032844-b64c-8243-b595-010aa4d1c756",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "27232844-b64c-822e-a90b-81aca015cba1",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "d7732844-b64c-8225-aa24-81ff6f123a25",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Models",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "templatePageId": "99832844-b64c-83da-9a4b-01b7cfce721f",
+      "isTemplate": true,
+      "title": "Model #",
+      "contentCount": 6,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "ZFVb",
+          "propertyName": null,
+          "propertyType": null,
+          "value": "0.02"
+        },
+        {
+          "propertyId": "d?gi",
+          "propertyName": "Show Metrics",
+          "propertyType": "checkbox",
+          "value": "No"
+        },
+        {
+          "propertyId": "zMqH",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "31232844-b64c-824a-9ef5-8162a28f9d24",
+          "type": "table",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "c6d32844-b64c-82c4-89f3-810afdf34c81",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "c6032844-b64c-82b2-93b4-81393445683a",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "d4732844-b64c-83a5-b918-814dc2da5392",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "e2432844-b64c-82a1-91d6-01605a58b693",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "4a332844-b64c-8257-b345-014b567c3673",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "17032844-b64c-8223-a328-013fa07bba61",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "4e132844-b64c-822b-a6eb-81f2dc39f176",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "a2b32844-b64c-8226-bb09-015209309463",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "d5132844-b64c-8293-a847-01a63bf3c8b8",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "67c32844-b64c-8320-bdfd-019ebf575a5c",
+              "type": "table_row",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "25532844-b64c-829f-a2e7-81caba5e6380",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "eca32844-b64c-8301-8032-01479b18340b",
+              "type": "sub_sub_header",
+              "text": "Pre-Trade",
+              "childCount": 1
+            }
+          ]
+        },
+        {
+          "id": "4b432844-b64c-8280-85db-812e4d62de06",
+          "type": "column_list",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "d7732844-b64c-8244-8360-01cfe0eb92cb",
+              "type": "column",
+              "text": "",
+              "childCount": 1
+            },
+            {
+              "id": "45a32844-b64c-8286-9521-81b188872b5b",
+              "type": "column",
+              "text": "",
+              "childCount": 1
+            }
+          ]
+        },
+        {
+          "id": "b2832844-b64c-83aa-8ea4-018d7147e697",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "0d732844-b64c-8328-aff8-81be167d9fc0",
+              "type": "sub_sub_header",
+              "text": "Setup Definitions",
+              "childCount": 5
+            }
+          ]
+        },
+        {
+          "id": "76732844-b64c-82a8-bb87-01afaca9bf8c",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "97632844-b64c-825c-96de-01200e103dd8",
+          "type": "collection_view",
+          "text": "",
+          "collectionId": "25232844-b64c-8215-91a3-876f6678836a",
+          "viewId": "fa432844-b64c-82dd-8070-0819eaea635a",
+          "children": []
+        }
+      ],
+      "limitations": [
+        "A linked collection view is present. Its rows were not read."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "Pre-Trade",
+          "Setup Definitions"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Confluences",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "templatePageId": "98832844-b64c-8347-ad03-0103bd0cd296",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 7,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "F<NI",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "c6b32844-b64c-82d2-b3cd-01e7e0c1e22b",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "19d32844-b64c-8208-9ed1-8168c87fb5ec",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "1ec32844-b64c-82fd-b119-815f232736a3",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "93b32844-b64c-8369-a33c-81c4e84484c6",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "02a32844-b64c-8231-b8c7-81e4b5e006b6",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "ec932844-b64c-82f9-b15a-01a08df7426a",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "93f32844-b64c-83df-99cb-019067188740",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "c5d32844-b64c-839b-a656-8156ea13850c",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "e5b32844-b64c-8328-9e08-01b2f098915d",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "25332844-b64c-82c4-9f96-01ec42125626",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "56d32844-b64c-82ba-a2f6-815228c917b7",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "6e832844-b64c-832e-a614-81dc510781cc",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "4db32844-b64c-83f1-9c49-0104b1fb04e3",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "c0e32844-b64c-82d3-bf21-8158960ea006",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "22b32844-b64c-8256-b2c2-015d5ad967f3",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "d4b32844-b64c-82cb-bc93-81d0d5863e68",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Entry Signal",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "templatePageId": "75632844-b64c-831c-a935-01c67c751fe3",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 7,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "\\dAV",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "18f32844-b64c-8272-9826-0176f5cb8ec0",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "82b32844-b64c-8324-a3da-01f668a3e12e",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "ab432844-b64c-839f-866c-817b4bc5b607",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "73a32844-b64c-8251-b957-015fa7cfd71f",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "3f132844-b64c-827c-8070-01a2d3c5cf9d",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "e9532844-b64c-8348-a31a-01f0839babfa",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "e1e32844-b64c-8269-9b37-01eb0731d326",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "76432844-b64c-8263-8729-816b40ee90db",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "08b32844-b64c-83d2-996d-816ddea8a2f3",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "50f32844-b64c-822a-b3b2-018d43903526",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "24a32844-b64c-82f4-a781-81bade77bd99",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "0da32844-b64c-834e-abc7-81690cf0f276",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "3c032844-b64c-8359-a3ac-812b2b0d4199",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "48a32844-b64c-83aa-8750-81e3407483a7",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "5eb32844-b64c-8381-9be3-81ccca9d70c8",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "81032844-b64c-8350-b512-01cf0422dcea",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Trading Order Types",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "templatePageId": "41632844-b64c-8261-9366-81b7b05844e1",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "nalm",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Types of Trades",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "templatePageId": "d6732844-b64c-82f1-9f3c-01b1e2f37177",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 8,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "<;Ta",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "f8732844-b64c-82cc-8ac8-019e1197319f",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "7a832844-b64c-8202-a9f8-0140d2fcca3b",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "27732844-b64c-8321-a3b8-0188ba8a54de",
+              "type": "text",
+              "text": "When to Use It",
+              "childCount": 0
+            },
+            {
+              "id": "f7232844-b64c-821b-8f77-01d87725736b",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "a0032844-b64c-82af-9112-01c5e5047edf",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "be832844-b64c-83bb-a29e-01964daae50c",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "87932844-b64c-83f0-96f0-01813ef1d197",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "d6032844-b64c-82c0-a13d-01c9135e7467",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "a8d32844-b64c-8295-999d-8184efb5e5a1",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "0c932844-b64c-8242-9068-01f3426d8e4c",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "08832844-b64c-83f7-851f-81e348d34a4b",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "d1232844-b64c-8344-8dd9-019c08eeea6a",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "07c32844-b64c-83b9-acac-01d9aef37b8a",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "c7532844-b64c-82dd-8d15-817f38ae1500",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "e3d32844-b64c-82c5-ab23-814a45f2f2bf",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "30532844-b64c-83a1-ac53-817c8befd5c4",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "56b32844-b64c-826b-af64-018561074824",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "78332844-b64c-8245-901a-0159065b04c0",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "09632844-b64c-8395-ad7c-01816f603b59",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "d1032844-b64c-8237-81b4-81ff5e76a478",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "When to Use It",
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Bias Review",
+      "databaseId": "fab32844-b64c-82e6-b60c-87f8b2ff0c43",
+      "templatePageId": "cce32844-b64c-8244-9c3e-0170afa2d6cb",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 5,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "XL?E",
+          "propertyName": "Related Bias Review",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "15032844-b64c-8232-8664-013fccdfca67",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "l~IA",
+          "propertyName": "Date",
+          "propertyType": "date",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "81432844-b64c-8220-a6fe-812b3d7826c0",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "f5832844-b64c-8398-bf4e-81189d091b05",
+              "type": "sub_sub_header",
+              "text": " Bias Reason",
+              "childCount": 0
+            },
+            {
+              "id": "a9032844-b64c-8391-880f-01194f40754e",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "50332844-b64c-8229-9ad5-01e86373c413",
+              "type": "text",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "d8232844-b64c-8369-82ca-01e4a2fb5101",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "fac32844-b64c-83ee-b907-013165531be9",
+              "type": "sub_sub_header",
+              "text": " Actual Price Action",
+              "childCount": 0
+            },
+            {
+              "id": "dc132844-b64c-82be-b561-0141efeb00f6",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "4d632844-b64c-8373-a9b6-8130d8f78f54",
+              "type": "text",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "b3232844-b64c-833f-af3f-8177c5a47532",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "23f32844-b64c-83cf-88ac-014d6c55b75f",
+              "type": "sub_sub_header",
+              "text": " Review Notes",
+              "childCount": 0
+            },
+            {
+              "id": "b3a32844-b64c-8290-826c-8173178999bc",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "b6932844-b64c-8213-9c51-81f365c00d39",
+              "type": "text",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "edf32844-b64c-8383-b0a3-81bf18a9cdd7",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "ab032844-b64c-837b-8318-019ed298dd49",
+              "type": "sub_sub_header",
+              "text": " Screenshots",
+              "childCount": 0
+            },
+            {
+              "id": "82832844-b64c-83fa-bd78-0127b2abe314",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "97732844-b64c-8220-becf-010ffa0800c9",
+              "type": "collection_view",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "89432844-b64c-8363-97c6-815f79b549fb",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        }
+      ],
+      "limitations": [
+        "A linked collection view is present. Its rows were not read."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          " Bias Reason",
+          " Actual Price Action",
+          " Review Notes",
+          " Screenshots"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Bias STATS / Year",
+      "databaseId": "07232844-b64c-8308-8ecf-875710804087",
+      "templatePageId": "f8a32844-b64c-837a-b332-0131603ed0b2",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "@H;b",
+          "propertyName": "Bias Review",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "15032844-b64c-8232-8664-013fccdfca67",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Bias STATS / Current Year",
+      "databaseId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "templatePageId": "d1132844-b64c-8291-9d30-019e497d64cb",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "@H;b",
+          "propertyName": "Bias Review",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "15032844-b64c-8232-8664-013fccdfca67",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Bias STATS / Month",
+      "databaseId": "40e32844-b64c-8317-b13c-87d16117b5a1",
+      "templatePageId": "8ed32844-b64c-8254-b42d-81861a4f5b5e",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "@H;b",
+          "propertyName": "Bias Review",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "15032844-b64c-8232-8664-013fccdfca67",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Bias STATS / Current Month",
+      "databaseId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "templatePageId": "27932844-b64c-824c-9d74-016a1a0f7016",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "@H;b",
+          "propertyName": "Bias Review",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "15032844-b64c-8232-8664-013fccdfca67",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Bias STATS / Week Days",
+      "databaseId": "ba832844-b64c-8246-bf27-87f0446a4767",
+      "templatePageId": "77c32844-b64c-831c-be66-019ed62a69cb",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "@H;b",
+          "propertyName": "Bias Review",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "15032844-b64c-8232-8664-013fccdfca67",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Bias STATS / Current Week",
+      "databaseId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "templatePageId": "5b532844-b64c-83a8-8c24-817f41a217ec",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "@H;b",
+          "propertyName": "Bias Review",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "15032844-b64c-8232-8664-013fccdfca67",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Market Sessions",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "templatePageId": "e1032844-b64c-8268-8b9a-016fcc5e60dd",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 7,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "ckki",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "77732844-b64c-835c-a475-01e7e4c8164c",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "26132844-b64c-8268-bed9-011b7170970e",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "dc232844-b64c-8339-aeed-814e1204dc7e",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "50732844-b64c-83c2-a8dc-8151864ac13c",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "a3832844-b64c-83c0-9ac0-01cf30150262",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "fc932844-b64c-8204-8e98-019369958616",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "35032844-b64c-826e-976f-01aa72671a86",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "c5332844-b64c-82d2-9ace-01a504665566",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "70a32844-b64c-8270-9f9b-015d8f4b44a4",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "b5632844-b64c-82e9-867b-818b0adcce64",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "98232844-b64c-82c9-9399-01e7a9d96b61",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "67432844-b64c-8391-872b-8106094d4672",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "2b332844-b64c-8371-80be-0186b4f9c788",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "97732844-b64c-821e-8130-01be36b09db1",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "48432844-b64c-82cf-a1b6-812d2a11cc3e",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "93f32844-b64c-82f0-9e08-8174a16133dd",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "After-Action Report",
+      "databaseId": "cfa32844-b64c-837e-9c49-0772b00dadd7",
+      "templatePageId": "8a032844-b64c-8201-b48c-810ec8f90582",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Lesson Learned",
+      "databaseId": "2f232844-b64c-82ba-b3e9-87be0f1b76ae",
+      "templatePageId": "b6f32844-b64c-8307-923e-01c49e717bd3",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Key Levels",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "templatePageId": "f0232844-b64c-8268-9eec-81585b5caa1e",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 7,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "ckki",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "05c32844-b64c-820e-a188-819811f2043b",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "e8532844-b64c-825b-abfb-01477ee65624",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "4b132844-b64c-83e5-be3b-0161e4de6de6",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "b4832844-b64c-82fd-a63c-8176e9bdba19",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "ef932844-b64c-8327-b601-01a68e35bb92",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "88632844-b64c-8308-b814-81b37f96a2a9",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "d0132844-b64c-8299-a4d6-81e509491286",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "35332844-b64c-82ce-8fc1-817dde9252a0",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "ee132844-b64c-835c-b648-018f2e0fd369",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "f2f32844-b64c-82b3-814b-010d74c9fa5c",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "91632844-b64c-8306-ae4d-01245afd123c",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "de032844-b64c-8272-8148-818cc0e1872e",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "a5d32844-b64c-82b6-9d2d-01908e34e64c",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "b8632844-b64c-83b5-8fa9-015b2c13fd36",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "b3432844-b64c-832f-ba03-0164401c0345",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "e4a32844-b64c-827d-acd9-81741dfde724",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Trade Timeline",
+      "databaseId": "f0632844-b64c-8217-93e9-87560ec35b1d",
+      "templatePageId": "a2232844-b64c-82b9-b3eb-01218af25712",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Setup Grade",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "templatePageId": "49832844-b64c-8271-9ed5-810047c3ddb2",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 8,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "r~kp",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "8ed32844-b64c-82bd-8f6a-016c579b345d",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "c6d32844-b64c-8284-9fa7-0125de901c94",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "16b32844-b64c-826a-a49c-8147e07b22de",
+              "type": "text",
+              "text": "When to Use It",
+              "childCount": 0
+            },
+            {
+              "id": "e1c32844-b64c-83c1-a161-01f5875ab330",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "bff32844-b64c-837b-85dd-017867ed2dc9",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "cd032844-b64c-8298-a204-011dbe694b0f",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "feb32844-b64c-8374-bd97-81cecff3ab3c",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "5ac32844-b64c-824d-8b7e-815c848eabe5",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "07e32844-b64c-8396-bbda-01d9b16faf2d",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "26832844-b64c-83c0-80ca-81bca6906f2a",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "24b32844-b64c-821e-8558-8112912ada13",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "11932844-b64c-8306-b3c9-01ed8e767b70",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "37332844-b64c-8381-9a62-81d77bb0d959",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "9fd32844-b64c-83d9-904e-01aa769e581e",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "54e32844-b64c-82ff-8f08-81493330b7a9",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "56132844-b64c-83ff-a316-01ed5a8cbcca",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "bba32844-b64c-8232-8864-81dd1a0dcedb",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "afc32844-b64c-82f8-8e61-012ba2f75306",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "f3f32844-b64c-8360-a5dc-81f1d7a6fa38",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "65a32844-b64c-8249-9695-01736dcbdd20",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "When to Use It",
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Market Conditions",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "templatePageId": "24332844-b64c-83c2-889c-81ddd3ba8a33",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 7,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "Ed>G",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "ebd32844-b64c-82f9-8417-8165096f03ac",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "81d32844-b64c-82bc-84fd-01c1e90846b8",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "10032844-b64c-826a-b08d-81142cf4e2c4",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "61232844-b64c-8331-a6ab-81b70a501ccd",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "51032844-b64c-830d-a0a6-010f328c56c0",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "91032844-b64c-82ef-ba61-8128711334c1",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "a9332844-b64c-83cb-bd78-817bc6ced4e4",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "ed932844-b64c-8322-a97f-81f9ca93e2ea",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "41232844-b64c-8200-b097-81b73ef3fe86",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "b4632844-b64c-8392-8274-01793474b151",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "49032844-b64c-82bb-9595-01314bdabf36",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "e1732844-b64c-8265-b628-81ae70186bed",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "b7f32844-b64c-8395-90d6-01480f89c482",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "c7f32844-b64c-82c9-99d9-01916123acf4",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "81f32844-b64c-8320-8d8c-013949e0b441",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "0f432844-b64c-8261-9a1f-8119ae0029b2",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "SL Management",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "templatePageId": "bf132844-b64c-8222-a726-0164bb26eb05",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 8,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "Q@A>",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "23a32844-b64c-83fa-9723-01935519cfc2",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "10332844-b64c-83db-a6e5-8177fd0ebd1d",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "0f432844-b64c-8306-989c-8119af9946c0",
+              "type": "text",
+              "text": "When to Use It",
+              "childCount": 0
+            },
+            {
+              "id": "6b832844-b64c-837a-a528-815e8137b209",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "4a832844-b64c-829a-99e9-811da2fc1fcc",
+              "type": "bulleted_list",
+              "text": "A rule break. You moved your stop loss further away from your entry to \"give the trade more room,\" usually out of fear.",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "5f432844-b64c-823f-84be-01771381eb5e",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "4b432844-b64c-8386-91e2-8136f624434e",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "69732844-b64c-82c3-8bd9-0189962f426e",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "70a32844-b64c-83c1-86bd-01cf53419eb5",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "47632844-b64c-83e5-b09c-0172c259cb93",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "5de32844-b64c-824a-a60b-81ad3724ff87",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "1ab32844-b64c-83fe-a12c-81592c99e26a",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "7a932844-b64c-83a9-b15d-010027824e1d",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "ccc32844-b64c-8313-b335-81b538a63653",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "e7532844-b64c-8312-b18f-01f0bcab1d24",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "85232844-b64c-8218-ac72-8116d7a462d8",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "48b32844-b64c-8288-91ec-01eb2863a352",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "98c32844-b64c-833f-9751-81bf491bea3f",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "84332844-b64c-8252-97d5-81894c6bb846",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "ad932844-b64c-83ff-9038-816128687d23",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "When to Use It",
+          "A rule break. You moved your stop loss further away from your entry to \"give the trade more room,\" usually out of fear.",
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "TP Management",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "templatePageId": "10c32844-b64c-8215-9952-8184c0e4119f",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 8,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "@|<j",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "2f032844-b64c-826e-88a1-01bf2d5afa38",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "5be32844-b64c-8331-8bb6-01a6928ff1f9",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "68c32844-b64c-82ed-a348-014c67160748",
+              "type": "text",
+              "text": "When to Use It",
+              "childCount": 0
+            },
+            {
+              "id": "46332844-b64c-83ef-b376-81a06b553ae0",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "e4832844-b64c-8274-8f8f-81c56f17e76b",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "20432844-b64c-83e2-8c78-8115e3d10251",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "9a832844-b64c-8391-925f-8100eb5301cb",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "2ba32844-b64c-835e-a633-8189cafb1a6f",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "e8032844-b64c-8229-8880-81319d693fec",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "75632844-b64c-8328-80ef-01e9f360dcb6",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "b7532844-b64c-82c0-b3d6-816b32849248",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "bf632844-b64c-8292-8a04-8168affa07d8",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "56932844-b64c-8288-9e80-81eb65fd36f9",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "3e332844-b64c-822a-8625-01655d790861",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "e0132844-b64c-83c2-8ad9-01f6aa01c396",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "ed432844-b64c-821c-b396-8179ea7ad68d",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "80532844-b64c-83a3-a01d-01edfd990d81",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "66e32844-b64c-8397-9582-815ddfc4d0c1",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "d4532844-b64c-83b3-85b5-8191645400b3",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "76c32844-b64c-83bd-919c-01847bed51c8",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "When to Use It",
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Trading / Research",
+      "databaseId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "templatePageId": "39b32844-b64c-8327-acea-814e91a11bd0",
+      "isTemplate": true,
+      "title": "‣",
+      "contentCount": 4,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [],
+      "blocks": [
+        {
+          "id": "9fb32844-b64c-8280-8f96-0165e3cede1c",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "92b32844-b64c-8392-b4e1-813ab3f87bfd",
+              "type": "sub_sub_header",
+              "text": "The Trade Plan",
+              "childCount": 0
+            },
+            {
+              "id": "d2d32844-b64c-8211-8fa9-0180252817d5",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "e5a32844-b64c-83fa-b748-01f71be0063b",
+              "type": "text",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "15a32844-b64c-83c0-9f3a-01323cc8e656",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "f7232844-b64c-8269-8398-0146953ec447",
+              "type": "sub_sub_header",
+              "text": "Why",
+              "childCount": 0
+            },
+            {
+              "id": "b0732844-b64c-8326-98bb-01899e30f728",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "77c32844-b64c-82c0-8f32-01df76899e21",
+              "type": "text",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "ef732844-b64c-8328-8b67-8120d258f188",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "a5932844-b64c-83da-a6d9-01f18b4d1577",
+              "type": "sub_sub_header",
+              "text": "What",
+              "childCount": 0
+            },
+            {
+              "id": "03d32844-b64c-82e6-a000-012d3f28cf67",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "cba32844-b64c-832d-bb21-01dc0b16feab",
+              "type": "text",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "77032844-b64c-83ad-8805-01a3d7461b52",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "c0232844-b64c-8347-88e1-017116e6bff2",
+              "type": "sub_sub_header",
+              "text": "When",
+              "childCount": 0
+            },
+            {
+              "id": "50632844-b64c-83c3-be7b-817573dc9bbe",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "6d532844-b64c-835b-8918-815ce4751abf",
+              "type": "text",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "The Trade Plan",
+          "Why",
+          "What",
+          "When"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Trade Mistakes",
+      "databaseId": "74332844-b64c-8210-92fe-077091aa536a",
+      "templatePageId": "fdf32844-b64c-831e-b1f1-01c76bfd91c9",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 8,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "\\>>e",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "m`KI",
+          "propertyName": "Related Trade Mistakes",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "4e732844-b64c-8243-acc3-01dd3157b011",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "36c32844-b64c-8297-ada8-01545b0386cd",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "81332844-b64c-82d3-8f63-011d1318f4d1",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "9f732844-b64c-8338-8878-81055bd79a5b",
+              "type": "text",
+              "text": "When to Use It",
+              "childCount": 0
+            },
+            {
+              "id": "85a32844-b64c-8351-a76e-01bfd6871045",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "b7632844-b64c-8346-82e3-818307043c2e",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "5c932844-b64c-83d6-a586-01673283dc31",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "fd532844-b64c-83d3-9e50-8117e30179ea",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "89132844-b64c-83d3-a4d9-01a51eeabb0c",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "50a32844-b64c-82bb-a83f-01e03179786b",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "56132844-b64c-83d4-8c7f-8150eb814fe2",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "02332844-b64c-82bb-98a6-014b5f5bf042",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "19332844-b64c-824a-b0e7-81815f6a19d0",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "86832844-b64c-832a-b52a-014036f0b4c6",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "ddb32844-b64c-82a5-87b1-81453d39d77d",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "04232844-b64c-828a-8731-81a6c3f68b55",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "b3032844-b64c-8336-84d9-011ed7464ef4",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "df532844-b64c-8260-8909-019eaa618d31",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "01c32844-b64c-83e0-82b1-011608470168",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "39032844-b64c-8291-a062-01bfa4522a40",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "d6d32844-b64c-82d8-9c12-81dc5371b012",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "When to Use It",
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "News Impact",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "templatePageId": "9c432844-b64c-8379-8682-817d94735dbb",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 8,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "rPxj",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "2cc32844-b64c-824c-8b1e-8171fff487dc",
+          "type": "divider",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "48532844-b64c-8200-ad0c-011b2d1bffb8",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "2f232844-b64c-8389-a156-01bdd4b6eae8",
+              "type": "text",
+              "text": "When to Use It",
+              "childCount": 0
+            },
+            {
+              "id": "25a32844-b64c-83c3-82ce-01f90dffaa00",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "4b232844-b64c-82c7-8767-81d961a05762",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "f8032844-b64c-8376-a82d-8122da46b207",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "c2f32844-b64c-83c2-9234-813961d92e04",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "ee232844-b64c-83de-b4f6-81f44e225d4c",
+              "type": "text",
+              "text": "📝 Definition",
+              "childCount": 0
+            },
+            {
+              "id": "cf732844-b64c-8286-a29f-8196bfa6dd6d",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "c5632844-b64c-83f6-b49f-8138d35fe7f4",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "48b32844-b64c-823d-a8e1-01e32db94898",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "e6032844-b64c-8346-b60b-81d0c58af50d",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "bc432844-b64c-8302-8fd0-017f1195a049",
+              "type": "text",
+              "text": "💡 Key Insights & Notes",
+              "childCount": 0
+            },
+            {
+              "id": "1bf32844-b64c-837e-a910-81bd162866e0",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "6b032844-b64c-82cc-bd5d-8134fd8283ce",
+              "type": "bulleted_list",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        },
+        {
+          "id": "14d32844-b64c-8249-8a8e-015385e49378",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "c3932844-b64c-83e9-b060-016a8857e7dd",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "85e32844-b64c-827c-b946-01c95fc049af",
+              "type": "text",
+              "text": "🖼️ Visual Examples",
+              "childCount": 0
+            },
+            {
+              "id": "98532844-b64c-8340-87ae-81a974c68272",
+              "type": "divider",
+              "text": "",
+              "childCount": 0
+            },
+            {
+              "id": "7f432844-b64c-832a-907b-819c3ca168e8",
+              "type": "image",
+              "text": "",
+              "childCount": 0
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Image blocks were identified and not copied."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "When to Use It",
+          "📝 Definition",
+          "💡 Key Insights & Notes",
+          "🖼️ Visual Examples"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Entry Performance",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "templatePageId": "eb832844-b64c-828f-9402-81c6bf7b99e8",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "UebD",
+          "propertyName": "Related check_entries (don't change)",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "0f432844-b64c-833f-b185-815a5b1ab719",
+              "title": "Don't Remove This Row",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "vLnv",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Markets",
+      "databaseId": "00532844-b64c-83a4-99f4-078bcee4616e",
+      "templatePageId": "caa32844-b64c-83e0-879f-814ff0e1dc74",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "GLWK",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Pre-Trade Checklist",
+      "databaseId": "ef332844-b64c-8317-bb9f-87e8cea56f3b",
+      "templatePageId": "1e032844-b64c-820b-bf4b-01822b93484b",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Entry Rules",
+      "databaseId": "afb32844-b64c-8389-aab5-07e641148104",
+      "templatePageId": "83432844-b64c-8254-9e95-01364c782bbf",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Exit Rules",
+      "databaseId": "8e332844-b64c-823b-a029-07307a805230",
+      "templatePageId": "02632844-b64c-8394-ac45-012a1bfc7025",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "a~HU",
+          "propertyName": null,
+          "propertyType": null,
+          "value": "General"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Trades",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "templatePageId": "7ad32844-b64c-83b1-b088-01f45c33c9c5",
+      "isTemplate": true,
+      "title": "Trade",
+      "contentCount": 3,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "@@T~",
+          "propertyName": "Psychology Tracker",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "69d32844-b64c-8219-a6b0-0150c5eb584b",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "G;>P",
+          "propertyName": "Status",
+          "propertyType": "status",
+          "value": "Open"
+        },
+        {
+          "propertyId": "Jvg@",
+          "propertyName": "Weekly Report",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "80f32844-b64c-8338-94b0-01c3f188ecfb",
+              "title": "all",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "MXIZ",
+          "propertyName": null,
+          "propertyType": null,
+          "relations": [
+            {
+              "pageId": "25a9a196-6e7d-8080-8cf0-fcc5d78207eb",
+              "title": null,
+              "status": "title_unresolved"
+            }
+          ]
+        },
+        {
+          "propertyId": "UtLc",
+          "propertyName": "Entry Performance",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "0f432844-b64c-833f-b185-815a5b1ab719",
+              "title": "Don't Remove This Row",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "Vv_p",
+          "propertyName": "LeaderBoard",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "a7e32844-b64c-8383-a386-01807714741a",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "^{DJ",
+          "propertyName": "Trade Mistakes STATS",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "4e732844-b64c-8243-acc3-01dd3157b011",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "dUXA",
+          "propertyName": null,
+          "propertyType": null,
+          "relations": [
+            {
+              "pageId": "25a9a196-6e7d-8047-a3c1-e7e2e48dff34",
+              "title": null,
+              "status": "title_unresolved"
+            }
+          ]
+        },
+        {
+          "propertyId": "{:~j",
+          "propertyName": "Bias Review",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "15032844-b64c-8232-8664-013fccdfca67",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "09c32844-b64c-83c4-84de-81ec530c1ecd",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "85832844-b64c-8242-9fb0-81d5005253d4",
+              "type": "sub_sub_header",
+              "text": "Before Trading",
+              "childCount": 3
+            }
+          ]
+        },
+        {
+          "id": "c4132844-b64c-8373-bafc-019954428cf1",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "6a432844-b64c-8201-ab1a-01406182e202",
+              "type": "sub_sub_header",
+              "text": "During Trading",
+              "childCount": 3
+            }
+          ]
+        },
+        {
+          "id": "da832844-b64c-8288-8d9c-01c7f4ed49ea",
+          "type": "callout",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "14d32844-b64c-838a-aa64-01f9e529f585",
+              "type": "sub_sub_header",
+              "text": "After Trading",
+              "childCount": 2
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "One or more default relations point at a page whose title could not be read."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [
+          "Before Trading",
+          "During Trading",
+          "After Trading"
+        ],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Daily Reports",
+      "databaseId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "templatePageId": "93132844-b64c-8360-8d07-01d1c3ea8881",
+      "isTemplate": true,
+      "title": "Daily Report",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "KiyS",
+          "propertyName": "Cover",
+          "propertyType": "file",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Weekly Report",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "templatePageId": "93332844-b64c-83e9-82d6-81c8de75200a",
+      "isTemplate": true,
+      "title": "Ignore",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Monthly Reports",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "templatePageId": "40132844-b64c-82c5-a2cf-815e30ca7b6b",
+      "isTemplate": true,
+      "title": "Monthly Report",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "jio]",
+          "propertyName": "Cover",
+          "propertyType": "file",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Yearly Reports",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "templatePageId": "d5c32844-b64c-830a-9631-019bca3fdebd",
+      "isTemplate": true,
+      "title": "Yearly Report",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": ">zlN",
+          "propertyName": "Cover",
+          "propertyType": "file",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "LeaderBoard",
+      "databaseId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "templatePageId": "b3832844-b64c-836c-b0d2-81627cb3508c",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "ZJCQ",
+          "propertyName": "Related LeaderBoard",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "a7e32844-b64c-8383-a386-01807714741a",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Psychology Tracker",
+      "databaseId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "templatePageId": "a0932844-b64c-8366-9a8b-013c6788e5bc",
+      "isTemplate": true,
+      "title": "‣",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "RZgJ",
+          "propertyName": "Related Psychology Tracker",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "69d32844-b64c-8219-a6b0-0150c5eb584b",
+              "title": "do not remove this row",
+              "status": "title_recovered"
+            }
+          ]
+        },
+        {
+          "propertyId": "b]\\_",
+          "propertyName": "Date",
+          "propertyType": "date",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Date Year Report",
+      "databaseId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "templatePageId": "da532844-b64c-8251-ad1f-815a820cc328",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "rUS>",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Date Month Report",
+      "databaseId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "templatePageId": "bdd32844-b64c-8320-96aa-81d4bce0c5ce",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "yJUL",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Date Day Report",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "templatePageId": "06232844-b64c-8231-964f-01b28d31c3c4",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "zEeM",
+          "propertyName": "Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "46b32844-b64c-8381-a62f-01d04d6c145c",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Books",
+      "databaseId": "63b32844-b64c-826a-b184-87803975f863",
+      "templatePageId": "0fb32844-b64c-83c4-a6aa-819e75222c2f",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 2,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": ">z={",
+          "propertyName": "Pages Read",
+          "propertyType": "number",
+          "value": "0"
+        },
+        {
+          "propertyId": "mA>u",
+          "propertyName": "Books Stats",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "d0632844-b64c-832d-8f3c-01618751c551",
+              "title": "All",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [
+        {
+          "id": "1e432844-b64c-8254-bf7d-01702f31ec51",
+          "type": "column_list",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "4a432844-b64c-829e-ada7-8143a822decc",
+              "type": "column",
+              "text": "",
+              "childCount": 3
+            },
+            {
+              "id": "ba532844-b64c-820e-bf70-01f97b52e72f",
+              "type": "column",
+              "text": "",
+              "childCount": 2
+            }
+          ]
+        },
+        {
+          "id": "92132844-b64c-82e7-a779-017a91a43dcc",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        }
+      ],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Books Categories",
+      "databaseId": "ab432844-b64c-8307-924a-873ae1e577bb",
+      "templatePageId": "15b32844-b64c-8293-9139-81a2d3deac0c",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Book Authors",
+      "databaseId": "30632844-b64c-820b-ab48-07272fe4c474",
+      "templatePageId": "cbb32844-b64c-821a-8a49-811e522e5a61",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Books Quotes",
+      "databaseId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "templatePageId": "2cb32844-b64c-83a0-9aca-810940d5f461",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "Ht|j",
+          "propertyName": "Favorite",
+          "propertyType": "checkbox",
+          "value": "No"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Books Stats",
+      "databaseId": "5de32844-b64c-8322-896c-872977ee245f",
+      "templatePageId": "f4032844-b64c-8201-a71e-813c450549ff",
+      "isTemplate": true,
+      "title": "Ignore",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Resources Categories",
+      "databaseId": "d0232844-b64c-8375-8a55-87cb6d496503",
+      "templatePageId": "b4a32844-b64c-82fc-980c-01f0f035789c",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Resources Type",
+      "databaseId": "81732844-b64c-83d7-a883-875cfbd8934a",
+      "templatePageId": "0f932844-b64c-824a-94c1-81bd6073e36c",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Resources Items",
+      "databaseId": "82c32844-b64c-83ec-bf92-878c8c37790a",
+      "templatePageId": "6ec32844-b64c-8354-b4b6-815eec54531d",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 3,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "H?Cm",
+          "propertyName": "Resource URL",
+          "propertyType": "url",
+          "value": ""
+        }
+      ],
+      "blocks": [
+        {
+          "id": "8f532844-b64c-838b-98d9-017a8daeaed2",
+          "type": "text",
+          "text": "Notes",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "0ed32844-b64c-825a-ac83-0136aa5ca404",
+          "type": "bulleted_list",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        },
+        {
+          "id": "f6732844-b64c-8380-97b4-017dd02c269b",
+          "type": "bulleted_list",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        }
+      ],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Notebooks",
+      "databaseId": "8bc32844-b64c-82c4-88d7-072402c8ccbd",
+      "templatePageId": "81b32844-b64c-825e-b674-01066ba0d18e",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "`N=N",
+          "propertyName": "Cover",
+          "propertyType": "file",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Notes",
+      "databaseId": "39632844-b64c-82a4-b69c-07c446493cdc",
+      "templatePageId": "13732844-b64c-82d6-88ff-01406d16dc31",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "DV`u",
+          "propertyName": "Status",
+          "propertyType": "select",
+          "value": "📥 Inbox"
+        },
+        {
+          "propertyId": "hO]~",
+          "propertyName": "Notebook",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "41632844-b64c-83fd-ad65-8123f04161d1",
+              "title": "General Notes",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Note Type",
+      "databaseId": "24a32844-b64c-8221-b226-07e29e84f2fe",
+      "templatePageId": "47532844-b64c-8377-81a3-01a9bf914c19",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Tasks DataBase",
+      "databaseId": "be532844-b64c-83c9-8547-87574165e68a",
+      "templatePageId": "4a732844-b64c-82fa-be23-012e275147b6",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 2,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "p]NO",
+          "propertyName": "Status",
+          "propertyType": "select",
+          "value": "To Do"
+        },
+        {
+          "propertyId": "zNPl",
+          "propertyName": "Due Date",
+          "propertyType": "date",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "ca932844-b64c-8305-a88a-81bdd9313c89",
+          "type": "column_list",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": [
+            {
+              "id": "ff032844-b64c-82b7-982d-01fa938cfe14",
+              "type": "column",
+              "text": "",
+              "childCount": 4
+            },
+            {
+              "id": "3a532844-b64c-83ab-8c88-818d8230d0a4",
+              "type": "column",
+              "text": "",
+              "childCount": 4
+            }
+          ]
+        },
+        {
+          "id": "95132844-b64c-8209-82d6-014cb1d5af00",
+          "type": "text",
+          "text": "",
+          "collectionId": null,
+          "viewId": null,
+          "children": []
+        }
+      ],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Task-Tags DataBase",
+      "databaseId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "templatePageId": "35e32844-b64c-8273-bec4-8114d3a4d6ed",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Habits",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "templatePageId": "c1932844-b64c-8379-a252-01fb180542cb",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "aojm",
+          "propertyName": "Color",
+          "propertyType": "select",
+          "value": "red"
+        },
+        {
+          "propertyId": "rKJq",
+          "propertyName": "Habits Setting",
+          "propertyType": "relation",
+          "relations": [
+            {
+              "pageId": "44632844-b64c-827e-ad70-01ea4c9dee7e",
+              "title": "Setting",
+              "status": "title_recovered"
+            }
+          ]
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Habits Setting",
+      "databaseId": "e1332844-b64c-82f1-ace8-07cf3169e68a",
+      "templatePageId": "57f32844-b64c-8366-aeb4-814cb2cb096f",
+      "isTemplate": true,
+      "title": "Ignore",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Goals Tracker",
+      "databaseId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "templatePageId": "d1432844-b64c-83fb-b4e9-01ab8af32b4c",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 1,
+      "bodyInspected": true,
+      "bodyEmpty": false,
+      "defaultProperties": [
+        {
+          "propertyId": "T^m>",
+          "propertyName": "Deadline",
+          "propertyType": "date",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [
+        {
+          "id": "b8a32844-b64c-8260-a514-81bbbe5bc62b",
+          "type": "collection_view",
+          "text": "",
+          "collectionId": null,
+          "viewId": "04c32844-b64c-8319-bf88-8803c7e4e519",
+          "children": []
+        }
+      ],
+      "limitations": [
+        "A linked collection view is present. Its rows were not read."
+      ],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Goals Tracker / Tasks",
+      "databaseId": "78432844-b64c-830a-9240-87c803518341",
+      "templatePageId": "18a32844-b64c-8227-92d3-81cf601ee667",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "Goals Tracker / Areas",
+      "databaseId": "49732844-b64c-820a-b668-87e4e9b7f9ec",
+      "templatePageId": "49932844-b64c-82c4-93f4-8138dba5d857",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "FinanceTracker / Accounts",
+      "databaseId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "templatePageId": "95932844-b64c-82c7-bc3a-01ef9efc47d0",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "FinanceTracker / Expenses",
+      "databaseId": "3ff32844-b64c-82ff-aa87-079c6b9e1371",
+      "templatePageId": "75232844-b64c-8391-8087-019d65830eaa",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "y\\Ho",
+          "propertyName": "Expenses Date",
+          "propertyType": "date",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "FinanceTracker / Incomes",
+      "databaseId": "9a832844-b64c-8264-a17d-87cd05af9f5d",
+      "templatePageId": "42f32844-b64c-8350-b390-0116128a73ae",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "y\\Ho",
+          "propertyName": "Income Date",
+          "propertyType": "date",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "FinanceTracker / Categories",
+      "databaseId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "templatePageId": "c5832844-b64c-8336-8fb2-013bafb27dbc",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "FinanceTracker / Accounts Transfers",
+      "databaseId": "d3332844-b64c-834f-96c3-07ec39d083df",
+      "templatePageId": "51832844-b64c-83d8-90ea-819813055776",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "^Oz_",
+          "propertyName": "Date",
+          "propertyType": "date",
+          "valueStatus": "present_not_a_short_scalar"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "FinanceTracker / Goals",
+      "databaseId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "templatePageId": "ab832844-b64c-83fd-ba92-012500a99104",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "\\Eg|",
+          "propertyName": "Status",
+          "propertyType": "select",
+          "value": "🗓️ Planning"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    },
+    {
+      "database": "FinanceTracker / Subscriptions",
+      "databaseId": "1c132844-b64c-821d-95b0-07557ec114d0",
+      "templatePageId": "24132844-b64c-82f4-b4da-01450dea2204",
+      "isTemplate": true,
+      "title": "",
+      "contentCount": 0,
+      "bodyInspected": true,
+      "bodyEmpty": true,
+      "defaultProperties": [
+        {
+          "propertyId": "o>z{",
+          "propertyName": "Status",
+          "propertyType": "select",
+          "value": "Inactive"
+        }
+      ],
+      "blocks": [],
+      "limitations": [],
+      "evidence": "[DIRECTLY VERIFIED IN NOTION UI]",
+      "verificationDate": "2026-11-13",
+      "android": {
+        "formDefaults": "Apply recovered default property values when creating a record from this database.",
+        "sections": [],
+        "doesNotCreateProperties": true
+      }
+    }
+  ],
+  "verificationDate": "2026-11-13"
+}
