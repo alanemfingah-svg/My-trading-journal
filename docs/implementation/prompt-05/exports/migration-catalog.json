@@ -17,6 +17,10 @@
     {
       "version": "004_trade_evidence",
       "createsBusinessTables": false
+    },
+    {
+      "version": "005_evidence_metadata",
+      "createsBusinessTables": false
     }
   ]
 }

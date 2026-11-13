@@ -166,6 +166,28 @@ describe("trade journal", () => {
     await connection.close();
   });
 
+  it("keeps single relations, blank reviews, and real calendar dates", async () => {
+    const connection = await database();
+    const session = crypto.randomUUID();
+    await connection.run("INSERT INTO market_sessions (id, session) VALUES (?, ?)", [session, "London"]);
+    const id = await createTrade(connection, { title: "Trade", relations: { "tN>j": [session] }, review: { lesson_learned: "" } });
+    const trade = await readTrade(connection, id);
+    expect(trade?.relations["tN>j"]).toEqual([session]);
+    expect(await connection.get("SELECT id FROM decision_review WHERE trade_id = ?", [id])).toBeNull();
+    await deleteTrade(connection, id);
+    await expect(createTrade(connection, { title: "Bad date", entry: { start: "2026-02-31", end: null, isDateTime: false } })).rejects.toThrow(/calendar/);
+    await expect(createTrade(connection, { title: "Bad time", entry: { start: "2026-02-28T99:99", end: null, isDateTime: true } })).rejects.toThrow(/time/);
+    const open = await createTrade(connection, { title: "Open" });
+    await expect(updateTrade(connection, open, { title: "Changed" })).rejects.toThrow(/Reload/);
+    const shown = (await readTrade(connection, open))?.formulas.find((formula) => formula.propertyId === "[SUI");
+    expect(shown?.display ?? "").not.toContain("Loss");
+    const dated = await createTrade(connection, { title: "Dated", entry: { start: "2026-01-15", end: null, isDateTime: false } });
+    const formulas = (await readTrade(connection, dated))?.formulas ?? [];
+    expect(formulas.find((formula) => formula.propertyId === "A:BQ")?.display).toBe("0");
+    expect(formulas.find((formula) => formula.propertyId === "i_~`")?.display).toBe("2026");
+    await connection.close();
+  });
+
   it("lists a thousand synthetic trades without repeating ids", async () => {
     const connection = await database();
     const started = performance.now();

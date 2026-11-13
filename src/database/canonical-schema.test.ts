@@ -94,6 +94,7 @@ describe("canonical business schema", () => {
       "002_canonical_business",
       "003_formula_cache",
       "004_trade_evidence",
+      "005_evidence_metadata",
     ]);
     expect(migrations.migrations[1].sha256).toBe(business.sqlSha256);
   });

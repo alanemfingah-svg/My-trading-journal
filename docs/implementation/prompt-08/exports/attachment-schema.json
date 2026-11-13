@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "prompt-08",
+  "tables": [
+    "attachment",
+    "trade_screenshot_link",
+    "annotation_document",
+    "attachment_derivative"
+  ],
+  "sourcePropertyId": "DUhU",
+  "sourceType": "file",
+  "cardinality": "many"
+}

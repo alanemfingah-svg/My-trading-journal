@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "prompt-08",
+  "includes": [
+    "id",
+    "relativePath",
+    "sha256",
+    "byteSize",
+    "mimeType",
+    "links",
+    "annotations"
+  ],
+  "includesBytes": false,
+  "drive": false,
+  "fileEncryption": false
+}

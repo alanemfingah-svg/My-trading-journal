@@ -43,7 +43,7 @@ export function datePartsOf(value: FormulaValue): DateParts | null {
   return null;
 }
 
-export function formatDate(date: DateParts, pattern: string): string {
+export function formatDate(date: DateParts, pattern: string, hour = 0): string {
   const weekday = WEEKDAYS[weekdayIndex(date) - 1] ?? "";
   return pattern
     .replaceAll("YYYY", String(date.year))
@@ -54,6 +54,8 @@ export function formatDate(date: DateParts, pattern: string): string {
     .replaceAll("dddd", weekday)
     .replaceAll("W", String(isoWeek(date)))
     .replaceAll("D", String(date.day))
+    .replaceAll("Y", String(date.year))
+    .replaceAll("H", String(hour))
     .replaceAll("L", `${date.year}-${String(date.month).padStart(2, "0")}-${String(date.day).padStart(2, "0")}`);
 }
 

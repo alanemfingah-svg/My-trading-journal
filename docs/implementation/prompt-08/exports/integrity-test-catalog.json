@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "prompt-08",
+  "checks": [
+    "signature",
+    "sha256",
+    "duplicate-bytes",
+    "unlink-keeps-file",
+    "delete-after-last-link",
+    "annotation-does-not-change-original"
+  ]
+}

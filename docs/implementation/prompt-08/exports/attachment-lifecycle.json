@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "prompt-08",
+  "states": [
+    "selected",
+    "validating",
+    "copying",
+    "verifying",
+    "ready",
+    "attached",
+    "failed",
+    "cancelled"
+  ],
+  "maxBytes": 20971520,
+  "maxFiles": 25
+}

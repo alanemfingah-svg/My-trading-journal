@@ -291,6 +291,14 @@ function binary(op: string, left: FormulaValue, right: FormulaValue): FormulaVal
     const result = op === "-" ? numberFrom(a).minus(b) : op === "*" ? numberFrom(a).times(b) : op === "/" ? numberFrom(a).dividedBy(b) : op === "%" ? numberFrom(a).mod(b) : numberFrom(a).pow(b);
     return { type: "number", value: canonicalNumber(result) };
   }
+  const leftRaw = unwrap(left);
+  const rightRaw = unwrap(right);
+  if (leftRaw.type === "empty" || rightRaw.type === "empty") {
+    const bothEmpty = leftRaw.type === "empty" && rightRaw.type === "empty";
+    if (op === "==") return { type: "boolean", value: bothEmpty };
+    if (op === "!=") return { type: "boolean", value: !bothEmpty };
+    if (op === ">" || op === ">=" || op === "<" || op === "<=") return { type: "boolean", value: false };
+  }
   const compared = compare(left, right);
   if (op === "==") return { type: "boolean", value: compared === 0 };
   if (op === "!=") return { type: "boolean", value: compared !== 0 };
@@ -375,9 +383,11 @@ function formatDateCall(values: readonly FormulaValue[]): FormulaValue {
   const value = values[0];
   const pattern = values[1];
   if (!value || !pattern || unwrap(pattern).type !== "text") return failure("invalid-argument", "formatDate requires a date and a pattern.");
-  const date = datePartsOf(unwrap(value));
+  const raw = unwrap(value);
+  const date = datePartsOf(raw);
   if (!date) return failure("invalid-date", "formatDate did not receive a date.");
-  return { type: "text", value: formatDate(date, (unwrap(pattern) as { value: string }).value) };
+  const hour = raw.type === "datetime" ? Number(/^(\d{4})-(\d{2})-(\d{2})T(\d{2})/.exec(raw.iso)?.[4] ?? "0") : 0;
+  return { type: "text", value: formatDate(date, (unwrap(pattern) as { value: string }).value, hour) };
 }
 
 function formatNumberCall(values: readonly FormulaValue[]): FormulaValue {
