@@ -226,7 +226,16 @@ async function writeReview(connection: SqlConnection, tradeId: string, review: T
     .map((field) => [field.column, blank(review[field.column])] as const);
   if (assignments.length === 0) return;
   if (assignments.every(([, value]) => value === null)) {
-    if (existing) await connection.run("DELETE FROM decision_review WHERE id = ?", [existing.id]);
+    if (!existing) return;
+    const structured = await connection.get<{ document_json: string | null }>("SELECT document_json FROM decision_review WHERE id = ?", [existing.id]);
+    if (structured?.document_json) {
+      await connection.run(
+        `UPDATE decision_review SET ${assignments.map(([column]) => `${quote(column)} = ?`).join(", ")} WHERE id = ?`,
+        [...assignments.map(([, value]) => value), existing.id],
+      );
+      return;
+    }
+    await connection.run("DELETE FROM decision_review WHERE id = ?", [existing.id]);
     return;
   }
   if (!existing) {

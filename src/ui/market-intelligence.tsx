@@ -182,7 +182,7 @@ export function MarketIntelligenceScreen() {
           ) : null}
           {selected.id === "treasury-auctions" ? (
             <View style={{ gap: theme.space.sm }}>
-              <PrimaryButton label="Refresh official auctions" onPress={() => { void loadAuctions(); }} />
+              <PrimaryButton label="Refresh official auctions" onPress={() => { void loadAuctions(true); }} />
               {auctions ? (
                 <SupportingText>
                   {auctionCacheState(auctions, new Date().toISOString()) === "stale" ? "Stale cache" : "Fetched"} {auctions.fetchedAt}. {auctions.page.records.length} rows.

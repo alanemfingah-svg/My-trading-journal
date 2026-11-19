@@ -57,3 +57,16 @@ export function decisionScore(document: DecisionDocument): { readonly score: str
 export function checklistBlocksTradeSave(): false {
   return false;
 }
+
+export function reviewHasContent(document: DecisionDocument, lesson: string): boolean {
+  if (lesson.trim().length > 0) return true;
+  if (document.before.note.trim() || document.during.note.trim() || document.after.note.trim()) return true;
+  if (document.before.tags.length > 0 || document.during.tags.length > 0 || document.after.tags.length > 0) return true;
+  if (document.before.mood !== null || document.during.discipline !== null || document.after.process !== null) return true;
+  if (document.checklist.some((item) => item.checked)) return true;
+  if (document.planSnapshot) return true;
+  return decisionCriteria.some((criterion) => {
+    const mark = document.criteria[criterion.id];
+    return Boolean(mark && (mark.notApplicable || mark.score !== null));
+  });
+}

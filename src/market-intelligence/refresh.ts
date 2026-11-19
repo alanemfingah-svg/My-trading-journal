@@ -9,12 +9,16 @@ export function planResourceRefresh(input: {
   readonly fetchedAt: string | null;
   readonly now: string;
   readonly lastError: string | null;
+  readonly manual?: boolean;
 }): { readonly action: RefreshAction; readonly reason: string } {
   if (input.resource.integration === "external_link" || input.resource.provider === "barchart" || input.resource.provider === "forexfactory" || input.resource.provider === "escape" || input.resource.provider === "excalidraw") {
     return { action: "open-external", reason: "This provider stays an official external page. The app does not fetch or embed it." };
   }
   if (!input.online) {
     return { action: "stay-offline", reason: input.fetchedAt ? "Offline. The last successful response stays visible and is marked stale when its age exceeds 24 hours." : "Offline. No feed is fetched and no value is invented." };
+  }
+  if (input.manual) {
+    return { action: "refresh", reason: "A manual refresh loads the first official page again, including after an error." };
   }
   if (input.lastError) {
     return { action: "hold-error", reason: input.lastError };
@@ -34,6 +38,7 @@ export async function refreshTreasury(input: {
   readonly cache: AuctionCache | null;
   readonly now: string;
   readonly lastError: string | null;
+  readonly force?: boolean;
   readonly fetcher: (url: string) => Promise<{ ok: boolean; json: () => Promise<unknown> }>;
 }): Promise<{ readonly cache: AuctionCache | null; readonly action: RefreshAction; readonly message: string; readonly calls: number }> {
   const plan = planResourceRefresh({
@@ -41,10 +46,11 @@ export async function refreshTreasury(input: {
     online: input.online,
     fetchedAt: input.cache?.fetchedAt ?? null,
     now: input.now,
-    lastError: input.lastError,
+    lastError: input.force ? null : input.lastError,
+    manual: input.force === true,
   });
   if (plan.action !== "refresh") return { cache: input.cache, action: plan.action, message: plan.reason, calls: 0 };
-  const result = await fetchAuctionPage(input.fetcher, (input.cache?.page.page ?? 0) + 1 || 1);
+  const result = await fetchAuctionPage(input.fetcher, 1);
   if (!result.ok) {
     return { cache: input.cache, action: "hold-error", message: result.message, calls: 1 };
   }

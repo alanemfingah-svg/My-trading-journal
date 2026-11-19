@@ -20,7 +20,8 @@ export function DecisionReviewPanel(props: { tradeId: string }) {
     if (!connection) return;
     void readDecisionReview(connection, props.tradeId).then((stored) => {
       if (!stored) return;
-      setDocument(stored);
+      setDocument(stored.document);
+      setLesson(stored.lesson);
       setMessage("The saved review is independent of Net PnL.");
     });
     void connection.all<{ id: string; name: string }>("SELECT id, name FROM bias WHERE name IS NOT NULL ORDER BY name").then(setBiases);

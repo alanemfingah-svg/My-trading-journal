@@ -62,6 +62,10 @@ export async function addFinanceMovement(
     if (error instanceof FinanceError) throw error;
     throw new FinanceError("The finance movement could not be saved.");
   }
-  publishJournalChange({ type: "record.created", table: "finance_accounts", id: input.accountId });
+  publishJournalChange({ type: "record.created", table, id });
+  publishJournalChange({ type: "record.updated", table: "finance_accounts", id: input.accountId });
+  if (input.kind === "transfer" && input.toAccountId) {
+    publishJournalChange({ type: "record.updated", table: "finance_accounts", id: input.toAccountId });
+  }
   return id;
 }

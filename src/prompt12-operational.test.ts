@@ -15,6 +15,7 @@ import { initializeFoundation } from "./database/open-journal";
 import { dataRevision, publishJournalChange } from "./domain/analytics-contract";
 import { createConfiguration } from "./domain/configuration-repository";
 import { addFinanceMovement, createFinanceAccount } from "./domain/finance-repository";
+import { deleteTrade, readTrade, updateTrade } from "./domain/trade-repository";
 import { decisionScore, emptyDecisionDocument } from "./domain/psychology";
 import { readDecisionReview, saveDecisionReview } from "./domain/psychology-repository";
 import { MARKET_RESOURCES } from "./market-intelligence/catalog";
@@ -138,11 +139,19 @@ describe("prompt 12 operations", () => {
     await reopened.run("INSERT INTO trades (id, trade, status, actual_rr_achieved_w_1_l_1_be_0, gross_pnl, fees) VALUES ('loss', 'Loss', 'Closed', '-1', '-20', '0')");
     await saveDecisionReview(reopened, "win", winning, "Poor process");
     await saveDecisionReview(reopened, "loss", losing, "Sound process");
-    expect((await readDecisionReview(reopened, "win"))?.criteria["setup-quality"]?.score).toBe(1);
+    const storedWin = await readDecisionReview(reopened, "win");
+    expect(storedWin?.document.criteria["setup-quality"]?.score).toBe(1);
+    expect(storedWin?.lesson).toBe("Poor process");
     await reopened.close();
     const persisted = openNodeFileDatabase(path);
     expect((await loadFinanceBalances(persisted))[0]?.balance).toBe("60");
     expect(await readDecisionReview(persisted, "loss")).not.toBeNull();
+    const current = await readTrade(persisted, "win");
+    await updateTrade(persisted, "win", { review: { lesson_learned: null }, expectedFingerprint: current?.fingerprint });
+    expect((await readDecisionReview(persisted, "win"))?.document.criteria["setup-quality"]?.score).toBe(1);
+    await saveDecisionReview(persisted, "win", emptyDecisionDocument(), "");
+    expect(await persisted.get("SELECT id FROM decision_review WHERE trade_id = 'win'")).toBeNull();
+    await deleteTrade(persisted, "win");
     const log = await persisted.get<{ n: number }>("SELECT COUNT(*) AS n FROM local_change_log");
     expect(Number(log?.n)).toBeGreaterThan(0);
     await persisted.close();
@@ -185,6 +194,7 @@ describe("prompt 12 operations", () => {
     expect(stale.action).toBe("refresh");
     expect(stale.calls).toBe(1);
     expect(stale.cache?.page.records[0]?.auctionDate).toBe("2026-11-12");
+    expect(calls[0]).toContain("page%5Bnumber%5D=1");
     const fresh = await refreshTreasury({ online: true, cache: stale.cache, now: "2026-11-13T01:00:00.000Z", lastError: null, fetcher });
     expect(fresh.action).toBe("use-cache");
     expect(fresh.calls).toBe(0);
@@ -194,11 +204,17 @@ describe("prompt 12 operations", () => {
     const failed = await refreshTreasury({ online: true, cache: null, now: "2026-11-13T00:00:00.000Z", lastError: null, fetcher: async () => ({ ok: false, json: async () => null }) });
     expect(failed.action).toBe("hold-error");
     expect(failed.cache).toBeNull();
+    const held = await refreshTreasury({ online: true, cache: null, now: "2026-11-13T00:00:00.000Z", lastError: "The Treasury feed returned an error.", fetcher });
+    expect(held.action).toBe("hold-error");
+    expect(held.calls).toBe(0);
+    const retried = await refreshTreasury({ online: true, cache: null, now: "2026-11-13T00:00:00.000Z", lastError: "The Treasury feed returned an error.", force: true, fetcher });
+    expect(retried.action).toBe("refresh");
+    expect(retried.calls).toBe(1);
     const external = MARKET_RESOURCES.filter((item) => item.integration === "external_link");
     expect(external.length).toBeGreaterThan(0);
     for (const resource of external) {
       expect(planResourceRefresh({ resource, online: true, fetchedAt: null, now: "2026-11-13T00:00:00.000Z", lastError: null }).action).toBe("open-external");
     }
-    expect(calls).toHaveLength(1);
+    expect(calls).toHaveLength(2);
   });
 });

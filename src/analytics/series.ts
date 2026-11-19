@@ -280,9 +280,11 @@ export function chartFromFacts(
       ? "Sum of Max RR reached. It stays separate from the Actual RR classification."
       : spec.cumulative
         ? "Cumulative Net PnL. This is not a capital curve."
-        : excluded > 0
-          ? `${excluded} trades are excluded from the drawn values.`
-          : "Every selected trade is included.";
+        : multiGroups.has(spec.localGroup)
+          ? "A trade linked to several values is counted in each value. The groups are not added into one total."
+          : excluded > 0
+            ? `${excluded} trades are excluded from the drawn values.`
+            : "Every selected trade is included.";
   return { status, message, unit, series, included, excluded };
 }
 

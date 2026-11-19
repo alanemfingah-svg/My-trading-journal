@@ -1,27 +1,33 @@
 import type { SqlConnection } from "../database/types";
 import { publishJournalChange } from "./analytics-contract";
 import { recordChange } from "./change-log";
-import type { DecisionDocument } from "./psychology";
+import { reviewHasContent, type DecisionDocument } from "./psychology";
 
 export async function saveDecisionReview(connection: SqlConnection, tradeId: string, document: DecisionDocument, lesson: string): Promise<void> {
   const existing = await connection.get<{ id: string }>("SELECT id FROM decision_review WHERE trade_id = ?", [tradeId]);
+  const filled = reviewHasContent(document, lesson);
+  if (!filled && !existing) return;
   const id = existing?.id ?? crypto.randomUUID();
   const now = new Date().toISOString();
   const json = JSON.stringify(document);
   await connection.exec("BEGIN IMMEDIATE");
   try {
-    if (existing) {
+    if (!filled && existing) {
+      await connection.run("DELETE FROM decision_review WHERE id = ?", [existing.id]);
+      await recordChange(connection, { entity: "decision_review", entityId: existing.id, operation: "delete", payload: { tradeId }, tombstone: true });
+    } else if (existing) {
       await connection.run("UPDATE decision_review SET document_json = ?, lesson_learned = ?, updated_at = ? WHERE id = ?", [json, lesson, now, id]);
+      await recordChange(connection, { entity: "decision_review", entityId: id, operation: "update", payload: { tradeId, lesson } });
     } else {
       await connection.run("INSERT INTO decision_review (id, trade_id, document_json, lesson_learned, updated_at) VALUES (?, ?, ?, ?, ?)", [id, tradeId, json, lesson, now]);
+      await recordChange(connection, { entity: "decision_review", entityId: id, operation: "create", payload: { tradeId, lesson } });
     }
-    await recordChange(connection, { entity: "decision_review", entityId: id, operation: existing ? "update" : "create", payload: { tradeId, lesson } });
     await connection.exec("COMMIT");
   } catch (error) {
     await connection.exec("ROLLBACK");
     throw error;
   }
-  publishJournalChange({ type: existing ? "record.updated" : "record.created", table: "decision_review", id });
+  publishJournalChange({ type: filled ? (existing ? "record.updated" : "record.created") : "record.deleted", table: "decision_review", id });
 }
 
 export async function markTradeBias(connection: SqlConnection, tradeId: string, biasId: string): Promise<void> {
@@ -58,8 +64,11 @@ export async function markTradeMistake(connection: SqlConnection, tradeId: strin
   publishJournalChange({ type: "record.created", table: "trade_mistake_mark", id });
 }
 
-export async function readDecisionReview(connection: SqlConnection, tradeId: string): Promise<DecisionDocument | null> {
-  const row = await connection.get<{ document_json: string | null }>("SELECT document_json FROM decision_review WHERE trade_id = ?", [tradeId]);
+export async function readDecisionReview(connection: SqlConnection, tradeId: string): Promise<{ readonly document: DecisionDocument; readonly lesson: string } | null> {
+  const row = await connection.get<{ document_json: string | null; lesson_learned: string | null }>(
+    "SELECT document_json, lesson_learned FROM decision_review WHERE trade_id = ?",
+    [tradeId],
+  );
   if (!row?.document_json) return null;
-  return JSON.parse(row.document_json) as DecisionDocument;
+  return { document: JSON.parse(row.document_json) as DecisionDocument, lesson: row.lesson_learned ?? "" };
 }
