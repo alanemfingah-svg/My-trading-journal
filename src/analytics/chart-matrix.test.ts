@@ -16,7 +16,8 @@ import { loadFacts } from "./load-facts";
 import { chartsAffectedBy, type ChartSourceSpec } from "./map-source-chart";
 import { calendarBucket } from "./periods";
 import { originOf, selectPopulation, type TradeFact } from "./population";
-import { chartFromFacts, type ChartMemberships } from "./series";
+import { chartFromFacts, type ChartData, type ChartMemberships } from "./series";
+import { barBoxes, chartSummary, donutArcs, linePoints } from "../charts/layout";
 import { SOURCE_CHARTS } from "./source-registry";
 
 function fact(patch: Partial<TradeFact> & Pick<TradeFact, "id">): TradeFact {
@@ -198,6 +199,32 @@ function expectedSeries(chart: ChartSourceSpec, rows: readonly TradeFact[], link
   });
 }
 
+function assertRendered(chart: ChartSourceSpec, data: ChartData): void {
+  const points = data.series.flatMap((series) => series.points);
+  if (data.status === "empty" || data.status === "unavailable" || data.status === "invalid" || points.length === 0) {
+    expect(data.message.length).toBeGreaterThan(0);
+    expect(chartSummary(chart.name ?? chart.id, [])).toContain("No values");
+    return;
+  }
+  const visible = chart.renderer === "line" ? points.slice(-16) : points.slice(0, 16);
+  if (chart.renderer === "donut") {
+    const arcs = donutArcs(visible);
+    const positive = visible.filter((point) => point.value !== null && Number(point.value) > 0);
+    expect(arcs.map((arc) => arc.value)).toEqual(positive.map((point) => point.value));
+    if (arcs.length > 0) expect(arcs[arcs.length - 1]?.end).toBeCloseTo(1);
+    return;
+  }
+  if (chart.renderer === "line") {
+    expect(linePoints(visible, 320, 180).map((point) => point.value)).toEqual(visible.flatMap((point) => point.value === null ? [] : [point.value]));
+    return;
+  }
+  const boxes = barBoxes(visible, 320, 180);
+  expect(boxes.map((box) => box.value)).toEqual(visible.map((point) => point.value));
+  for (const box of boxes) {
+    if (box.value !== null && Number(box.value) !== 0) expect(box.height).toBeGreaterThan(0);
+  }
+}
+
 function pointsOf(id: string, scope: { accountId?: string } = {}) {
   const chart = SOURCE_CHARTS.find((item) => item.id === id);
   if (!chart) throw new Error(id);
@@ -213,6 +240,37 @@ describe("each source chart", () => {
   it("draws an individual result for all 75 ids", () => {
     expect(SOURCE_CHARTS).toHaveLength(75);
     expect(new Set(SOURCE_CHARTS.map((chart) => chart.id)).size).toBe(75);
+    expect({
+      renderable: SOURCE_CHARTS.filter((chart) => chart.status === "renderable").length,
+      unavailable: SOURCE_CHARTS.filter((chart) => chart.status !== "renderable").length,
+      adapted: SOURCE_CHARTS.filter((chart) => chart.adaptation.length > 0).length,
+      week: SOURCE_CHARTS.filter((chart) => chart.localGroup === "week").length,
+      month: SOURCE_CHARTS.filter((chart) => chart.localGroup === "month").length,
+      hour: SOURCE_CHARTS.filter((chart) => chart.localGroup === "hour").length,
+      weekday: SOURCE_CHARTS.filter((chart) => chart.localGroup === "weekday").length,
+      net: SOURCE_CHARTS.filter((chart) => chart.localMeasure === "net").length,
+      finance: SOURCE_CHARTS.filter((chart) => chart.localMeasure === "finance-balance").length,
+      signedDonut: SOURCE_CHARTS.filter((chart) => chart.adaptation.includes("Signed values are drawn as bars")).length,
+      relation: SOURCE_CHARTS.filter((chart) => chart.relationScope === "require-account-and-model").length,
+      line: SOURCE_CHARTS.filter((chart) => chart.renderer === "line").length,
+      donut: SOURCE_CHARTS.filter((chart) => chart.renderer === "donut").length,
+      bar: SOURCE_CHARTS.filter((chart) => chart.renderer === "bar").length,
+    }).toEqual({
+      renderable: 75,
+      unavailable: 0,
+      adapted: 75,
+      week: 3,
+      month: 2,
+      hour: 3,
+      weekday: 3,
+      net: 27,
+      finance: 1,
+      signedDonut: 4,
+      relation: 59,
+      line: 5,
+      donut: 15,
+      bar: 55,
+    });
     const blocked: string[] = [];
     for (const chart of SOURCE_CHARTS) {
       const facts = factsForChart(selectPopulation(liveFacts, "live"), chart);
@@ -224,6 +282,7 @@ describe("each source chart", () => {
         points: series.points.map((point) => [point.label, point.value, point.currency] as const),
       }));
       expect(actual).toEqual(expectedSeries(chart, facts, memberships));
+      assertRendered(chart, data);
       expect(data.message.length).toBeGreaterThan(0);
       const numeric = data.series.some((series) => series.points.some((point) => point.value !== null));
       if (!numeric) blocked.push(`${chart.id} ${chart.name} ${chart.localGroup} ${chart.localMeasure}`);
@@ -268,22 +327,68 @@ describe("each source chart", () => {
     await connection.run("INSERT INTO trading_accounts (id, account, type) VALUES ('desk', 'Desk', 'Live')");
     await connection.run("INSERT INTO models (id, model) VALUES ('orb', 'ORB')");
     await connection.run("INSERT INTO trades (id, trade, account, model, status, gross_pnl, fees, entry_exit_date) VALUES ('win', 'Synthetic', 'desk', 'orb', 'Closed', '10', '1', ?)", [JSON.stringify({ start: "2026-01-05T09:30:00.000Z", end: null, isDateTime: true })]);
-    const daily = SOURCE_CHARTS.find((chart) => chart.id === "33832844-b64c-83aa-8791-8850f4eda57e");
+    const financeId = await createFinanceAccount(connection, { name: "Cash", currency: "USD", initialAmount: "100" });
+    async function drawStored() {
+      const facts = await loadFacts(connection, { population: "live" });
+      const finance = await loadFinanceBalances(connection);
+      return SOURCE_CHARTS.map((chart) => {
+        const data = chart.localMeasure === "finance-balance" ? financeSeries(finance) : chartFromFacts(factsForChart(facts, chart), chart);
+        assertRendered(chart, data);
+        return {
+          id: chart.id,
+          measure: chart.localMeasure,
+          points: data.series.flatMap((series) => series.points.map((point) => point.value)),
+        };
+      });
+    }
+    const before = await drawStored();
+    expect(before).toHaveLength(75);
+    const daily = before.find((chart) => chart.id === "33832844-b64c-83aa-8791-8850f4eda57e");
+    expect(daily?.points).toEqual(["9"]);
     const beforeKey = chartCacheKey({ viewId: daily!.id, population: "live", period: "all", accountId: "desk", modelId: "orb", symbolId: "", sessionId: "", currency: "", revision: 1 });
-    const firstDraw = chartFromFacts(factsForChart(await loadFacts(connection, { population: "live" }), daily!, { accountId: "desk" }), daily!);
-    expect(firstDraw.series[0]?.points[0]?.value).toBe("9");
     await connection.run("UPDATE trades SET gross_pnl = '4' WHERE id = 'win'");
-    const edited = chartFromFacts(factsForChart(await loadFacts(connection, { population: "live" }), daily!, { accountId: "desk" }), daily!);
-    expect(edited.series[0]?.points[0]?.value).toBe("3");
+    const edited = await drawStored();
+    expect(edited.find((chart) => chart.id === daily!.id)?.points).toEqual(["3"]);
+    const changed = edited.filter((chart, index) => JSON.stringify(chart.points) !== JSON.stringify(before[index]?.points));
+    expect(changed.map((chart) => chart.id).sort()).toEqual(before.filter((chart) => chart.measure === "net" && chart.points.some((value) => value !== null)).map((chart) => chart.id).sort());
+    expect(changed.map((chart) => chart.id)).toEqual([
+      "e0d32844-b64c-822d-aca6-08f51284e2fd",
+      "33832844-b64c-83aa-8791-8850f4eda57e",
+      "46032844-b64c-82cc-a325-8856b0358bd1",
+      "53e32844-b64c-8329-bc8d-08abf4b33160",
+      "dca32844-b64c-839a-9f84-0848ebc28798",
+      "15d32844-b64c-82f9-af1f-08911c647d19",
+      "49532844-b64c-83de-90b3-88ecfe31abe3",
+      "39232844-b64c-83e9-bdd6-086b94e20f6a",
+      "2ea32844-b64c-8261-a060-88f5873bf534",
+      "56d32844-b64c-83ba-86e9-08520c3083d6",
+      "45632844-b64c-833d-b92c-083224df34b9",
+      "4b932844-b64c-83b8-ad5b-88d5cdb299e1",
+      "d9632844-b64c-83d5-9bac-080f0774f7b9",
+      "73332844-b64c-828d-86f2-883634ac438d",
+      "40d32844-b64c-8293-a18d-08cd89b10e68",
+      "70732844-b64c-8362-8079-08b7041fffd4",
+      "a6c32844-b64c-8354-838d-88c5563b61a6",
+      "21032844-b64c-832c-925f-88a606495ff0",
+      "e0d32844-b64c-8325-9cd0-08c8631474a7",
+      "54b32844-b64c-837c-a6e8-0872740b347f",
+    ]);
+    expect(changed.every((chart) => chart.measure === "net")).toBe(true);
+    expect(edited.filter((chart) => chart.measure === "net").every((chart) => !chart.points.includes("9"))).toBe(true);
     expect(chartCacheKey({ viewId: daily!.id, population: "live", period: "all", accountId: "desk", modelId: "orb", symbolId: "", sessionId: "", currency: "", revision: 2 })).not.toBe(beforeKey);
     expect(chartsAffectedBy(SOURCE_CHARTS, "trades").some((chart) => chart.localMeasure === "finance-balance")).toBe(false);
-    const financeId = await createFinanceAccount(connection, { name: "Cash", currency: "USD", initialAmount: "100" });
     expect((await loadFinanceBalances(connection)).find((item) => item.id === financeId)?.balance).toBe("100");
     await connection.close();
     const reopened = openNodeFileDatabase(path);
-    const again = chartFromFacts(factsForChart(await loadFacts(reopened, { population: "live" }), daily!, { accountId: "desk" }), daily!);
-    expect(again.series[0]?.points[0]?.value).toBe("3");
-    expect((await loadFinanceBalances(reopened))[0]?.balance).toBe("100");
+    const facts = await loadFacts(reopened, { population: "live" });
+    const finance = await loadFinanceBalances(reopened);
+    const again = SOURCE_CHARTS.map((chart) => {
+      const data = chart.localMeasure === "finance-balance" ? financeSeries(finance) : chartFromFacts(factsForChart(facts, chart), chart);
+      assertRendered(chart, data);
+      return data.series.flatMap((series) => series.points.map((point) => point.value));
+    });
+    expect(again).toEqual(edited.map((chart) => chart.points));
+    expect(finance[0]?.balance).toBe("100");
     await reopened.close();
   });
 });
