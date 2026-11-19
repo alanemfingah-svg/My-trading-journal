@@ -9,6 +9,11 @@ export type JournalChange = {
 
 type Listener = (change: JournalChange) => void;
 const listeners = new Set<Listener>();
+let revision = 0;
+
+export function dataRevision(): number {
+  return revision;
+}
 
 export function subscribeJournalChanges(listener: Listener): () => void {
   listeners.add(listener);
@@ -16,6 +21,7 @@ export function subscribeJournalChanges(listener: Listener): () => void {
 }
 
 export function publishJournalChange(change: JournalChange): void {
+  revision += 1;
   for (const listener of listeners) listener(change);
 }
 

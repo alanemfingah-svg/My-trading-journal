@@ -1,0 +1,3394 @@
+{
+  "expressions": 423,
+  "compiled": 422,
+  "blocked": 1,
+  "note": "Compile status is the engine status covered by src/calculations/formula/engine.test.ts. A compiled expression is not exact Notion parity.",
+  "formulas": [
+    {
+      "propertyId": "GGV=",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "S^mo",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "VE|W",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "^xDf",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "aITL",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "xN?R",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "}ZLY",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "~ADf",
+      "databaseId": "1d532844-b64c-8352-b727-87e4b075d925",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ":op}",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "=UsR",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "=mCk",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ">BqP",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ">Dei",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "?o^G",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Axam",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "KCdR",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "N[P{",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "U?LU",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "]hr;",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "]j}v",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "^^po",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "^{AR",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "_xQ`",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "`;fQ",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "a{o?",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "b~sE",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "hPhJ",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "iGcQ",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "n<Er",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "nAtk",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "o>Rg",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "qJ@B",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "rPMc",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "tZ:A",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "uhi[",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "uxov",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vM~~",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vi\\C",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "xcmq",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yf=i",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "y{SM",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "zxzY",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "}~gk",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "~HFx",
+      "databaseId": "3f532844-b64c-8360-8457-078c86896fbc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ";<h_",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "EPkB",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "T<Cc",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "V|sA",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "XFGK",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "^MFB",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "_lBO",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "f|Rn",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "hQ|a",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "l>K[",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "n^uh",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "p|Fy",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "|mYU",
+      "databaseId": "cb932844-b64c-83a2-9ae5-87aa4f204257",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ">Nuq",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "D^<^",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "S>=I",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "T{PA",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "WNxu",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "WQQN",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YqId",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "`;EZ",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "dzXf",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "hxyu",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "jfRI",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "o?<h",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "slIz",
+      "databaseId": "43732844-b64c-8397-af0b-0788c4106852",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ":`Iw",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "<<zW",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "DRG~",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "FGO^",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "JFsQ",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Nia|",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Qv_y",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YitQ",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Y{Ay",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "anAj",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pJ_m",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "q{MF",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "rvlW",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yVfX",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yh:T",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "|`gz",
+      "databaseId": "a0b32844-b64c-82f1-862e-079eaaae97ea",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "=B<<",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ">gya",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "HlB\\",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "KYh}",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "VONt",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YlJ|",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "`wWV",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bLR?",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "h>[T",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "h\\^E",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pNdv",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vTTH",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vo@_",
+      "databaseId": "2a832844-b64c-8346-9222-07db263cdc4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "<Ufr",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "HjiX",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "HlB\\",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "PGyq",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "VONt",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bLR?",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "c]{M",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "fAUy",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "h>[T",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "imqR",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lJ^T",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "mptE",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pNdv",
+      "databaseId": "dd132844-b64c-82bf-a07c-07e75ed68958",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "D^Tp",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "JJuL",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "JR_a",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "NLoX",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Qib~",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "S{Q;",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "XtEN",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Xv~@",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "_{MH",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "dRm}",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "fN<I",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "rSNk",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wtRe",
+      "databaseId": "5eb32844-b64c-835c-8643-8726933e231a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ";Yzb",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Id_e",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "M\\l<",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OcKb",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Tsl^",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "fVEz",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "gdaQ",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "keG\\",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "m[Ma",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "n~rf",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "oJb\\",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pKKN",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "zqIw",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "}fNe",
+      "databaseId": "c1332844-b64c-839c-bb3e-078af1de2437",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "FTWY",
+      "databaseId": "07232844-b64c-8308-8ecf-875710804087",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "MB[}",
+      "databaseId": "07232844-b64c-8308-8ecf-875710804087",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OGI{",
+      "databaseId": "07232844-b64c-8308-8ecf-875710804087",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lZ;=",
+      "databaseId": "07232844-b64c-8308-8ecf-875710804087",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "u[;b",
+      "databaseId": "07232844-b64c-8308-8ecf-875710804087",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "=t_K",
+      "databaseId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "FTWY",
+      "databaseId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "MB[}",
+      "databaseId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OGI{",
+      "databaseId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lZ;=",
+      "databaseId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "u[;b",
+      "databaseId": "0cb32844-b64c-82b7-9d41-87c6e702e670",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "FTWY",
+      "databaseId": "40e32844-b64c-8317-b13c-87d16117b5a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "MB[}",
+      "databaseId": "40e32844-b64c-8317-b13c-87d16117b5a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OGI{",
+      "databaseId": "40e32844-b64c-8317-b13c-87d16117b5a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lZ;=",
+      "databaseId": "40e32844-b64c-8317-b13c-87d16117b5a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "u[;b",
+      "databaseId": "40e32844-b64c-8317-b13c-87d16117b5a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "=t_K",
+      "databaseId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "FTWY",
+      "databaseId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "MB[}",
+      "databaseId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OGI{",
+      "databaseId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lZ;=",
+      "databaseId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "u[;b",
+      "databaseId": "31c32844-b64c-826b-a492-0740d5b65feb",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "FTWY",
+      "databaseId": "ba832844-b64c-8246-bf27-87f0446a4767",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "MB[}",
+      "databaseId": "ba832844-b64c-8246-bf27-87f0446a4767",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OGI{",
+      "databaseId": "ba832844-b64c-8246-bf27-87f0446a4767",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lZ;=",
+      "databaseId": "ba832844-b64c-8246-bf27-87f0446a4767",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "u[;b",
+      "databaseId": "ba832844-b64c-8246-bf27-87f0446a4767",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "=t_K",
+      "databaseId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "FTWY",
+      "databaseId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "MB[}",
+      "databaseId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OGI{",
+      "databaseId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lZ;=",
+      "databaseId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "u[;b",
+      "databaseId": "23732844-b64c-8284-b7c1-877eed494b4b",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "@bgT",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Akf}",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OKs}",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "PN@N",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "VlY?",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YZox",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bMu@",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pDY@",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "q:em",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vzDI",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wgxU",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yvkF",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "{j_;",
+      "databaseId": "82b32844-b64c-8348-8f54-07554f4e4b82",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "S\\wB",
+      "databaseId": "2f232844-b64c-82ba-b3e9-87be0f1b76ae",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ">~gN",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "@bgT",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Akf}",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OKs}",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YZox",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "aCAR",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bMu@",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pDY@",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vzDI",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wgxU",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yJmu",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yvkF",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "{j_;",
+      "databaseId": "18532844-b64c-83d4-8c4f-071b99d123d4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "@bgT",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Akf}",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "BfOc",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OKs}",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YZox",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Y{`C",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bMu@",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "fKNP",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pDY@",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vzDI",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wgxU",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yvkF",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "{j_;",
+      "databaseId": "54e32844-b64c-83e2-85e8-87b11b9c86fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Akf}",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Nhta",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OKs}",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "SBvz",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YZox",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bMu@",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "gIDM",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "g}bD",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pDY@",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vzDI",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wgxU",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yvkF",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "{j_;",
+      "databaseId": "f5d32844-b64c-83da-bb11-07b9e5228135",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Akf}",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OKs}",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YZox",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Zi?}",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bFq_",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bMu@",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "fZYk",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "mSM[",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pDY@",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vzDI",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wgxU",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yvkF",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "{j_;",
+      "databaseId": "b5732844-b64c-83dc-8bae-07ecdf5c400a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Akf}",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "D~Aw",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "OKs}",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YZox",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bMu@",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "llc|",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pDY@",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "qa:|",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "s`p@",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vzDI",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wgxU",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yvkF",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "{j_;",
+      "databaseId": "6da32844-b64c-8213-9424-879e3983aa30",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Ax[v",
+      "databaseId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "unresolved": [
+        "~DIU"
+      ],
+      "status": "blocked",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "VltW",
+      "databaseId": "86532844-b64c-8322-9611-070f3874c7e0",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ILy:",
+      "databaseId": "74332844-b64c-8210-92fe-077091aa536a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "JOn;",
+      "databaseId": "74332844-b64c-8210-92fe-077091aa536a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "O@ZL",
+      "databaseId": "74332844-b64c-8210-92fe-077091aa536a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "kkc_",
+      "databaseId": "74332844-b64c-8210-92fe-077091aa536a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "oChu",
+      "databaseId": "74332844-b64c-8210-92fe-077091aa536a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "tGU[",
+      "databaseId": "74332844-b64c-8210-92fe-077091aa536a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "|aCk",
+      "databaseId": "74332844-b64c-8210-92fe-077091aa536a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "=LUL",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "?_fV",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Bi\\q",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Idlu",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "J>bK",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "M;|a",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Rock",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Yygm",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "[CpA",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bGQ=",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ksQ`",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "oWZN",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "oaPU",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yUVi",
+      "databaseId": "9bb32844-b64c-8390-80d1-87e029b14b20",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "<y~r",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "J<}E",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "S\\K?",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "TGKi",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ZZae",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "[]Au",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "^vSU",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "^zAi",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "bziD",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "eJl|",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "klax",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "qZII",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "uGHN",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "~xyV",
+      "databaseId": "e4f32844-b64c-83da-80e3-070e592f78a1",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Gg=W",
+      "databaseId": "00532844-b64c-83a4-99f4-078bcee4616e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Helc",
+      "databaseId": "00532844-b64c-83a4-99f4-078bcee4616e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "P[Gw",
+      "databaseId": "00532844-b64c-83a4-99f4-078bcee4616e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "A:BQ",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "E=FZ",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "[SUI",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "f<cg",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "i_~`",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vb>f",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wAqT",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "}u<f",
+      "databaseId": "ae732844-b64c-83ac-bc3d-877f1583856a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "verified-subtraction",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ";erZ",
+      "databaseId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "F_|]",
+      "databaseId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "LmkN",
+      "databaseId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YQkK",
+      "databaseId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "o[|E",
+      "databaseId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "tsLw",
+      "databaseId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ufQX",
+      "databaseId": "d0432844-b64c-8342-8b97-07c590e3c0f4",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "DV|S",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Fmid",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "QhSN",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Y>lL",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Ycvv",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "jkL=",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "pM;l",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "qQ{A",
+      "databaseId": "b9e32844-b64c-8207-90a6-0765acd55916",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "F_|]",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "LmkN",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "SLD:",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YQkK",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ZD;y",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "dgk~",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "tsLw",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ufQX",
+      "databaseId": "b7b32844-b64c-833d-bd1a-07202e0c1bb2",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "F_|]",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "LmkN",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "SLD:",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YQkK",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ZD;y",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "^GxL",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "dgk~",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "g{iW",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "tsLw",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ufQX",
+      "databaseId": "cff32844-b64c-827b-a3fc-07c7258d1de6",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "DxzN",
+      "databaseId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "K_A~",
+      "databaseId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Te|S",
+      "databaseId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "``KV",
+      "databaseId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vbPZ",
+      "databaseId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wD\\`",
+      "databaseId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "|DFt",
+      "databaseId": "b9232844-b64c-8315-b227-87888cf1b299",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "CC}}",
+      "databaseId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "PCO^",
+      "databaseId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Yq@E",
+      "databaseId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lROf",
+      "databaseId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "rS[L",
+      "databaseId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "rwZ}",
+      "databaseId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "y<PW",
+      "databaseId": "e4f32844-b64c-83b1-8a90-87cf619cacfc",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "CcP]",
+      "databaseId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "TXbd",
+      "databaseId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "`A?>",
+      "databaseId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "rh@g",
+      "databaseId": "1fa32844-b64c-83ac-ba77-075aceb4b619",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "EiBt",
+      "databaseId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "R@ex",
+      "databaseId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "[Xqp",
+      "databaseId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "e?U|",
+      "databaseId": "8f232844-b64c-83e5-a1fe-87e82ff64a8e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Am|H",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "C;i:",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "H|B;",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "_W{F",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "c}Io",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "gyIG",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "rd:o",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "xeH?",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "|ET`",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "|~k{",
+      "databaseId": "f0132844-b64c-825e-b497-073a71997b4f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "C@Dy",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "CG`q",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "GIx>",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "KJej",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "K}JJ",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "VPA_",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "WzoH",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "g=tR",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "hJ^=",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "hZiM",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "m@Nl",
+      "databaseId": "fd432844-b64c-824f-a257-0717db958f4e",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ":Gdv",
+      "databaseId": "63b32844-b64c-826a-b184-87803975f863",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "CmrM",
+      "databaseId": "63b32844-b64c-826a-b184-87803975f863",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "DW>x",
+      "databaseId": "63b32844-b64c-826a-b184-87803975f863",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "L]I`",
+      "databaseId": "63b32844-b64c-826a-b184-87803975f863",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Smbg",
+      "databaseId": "ab432844-b64c-8307-924a-873ae1e577bb",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "M@kw",
+      "databaseId": "30632844-b64c-820b-ab48-07272fe4c474",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "VnLt",
+      "databaseId": "daa32844-b64c-82e0-a0f6-07daef62f863",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "uSXv",
+      "databaseId": "5de32844-b64c-8322-896c-872977ee245f",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "rCgI",
+      "databaseId": "d0232844-b64c-8375-8a55-87cb6d496503",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Zw>q",
+      "databaseId": "81732844-b64c-83d7-a883-875cfbd8934a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": ":E{_",
+      "databaseId": "8bc32844-b64c-82c4-88d7-072402c8ccbd",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "=QFN",
+      "databaseId": "8bc32844-b64c-82c4-88d7-072402c8ccbd",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "igf^",
+      "databaseId": "8bc32844-b64c-82c4-88d7-072402c8ccbd",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "zsb>",
+      "databaseId": "24a32844-b64c-8221-b226-07e29e84f2fe",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "RD]=",
+      "databaseId": "be532844-b64c-83c9-8547-87574165e68a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Ybrr",
+      "databaseId": "be532844-b64c-83c9-8547-87574165e68a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "vPTT",
+      "databaseId": "be532844-b64c-83c9-8547-87574165e68a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wTcC",
+      "databaseId": "be532844-b64c-83c9-8547-87574165e68a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "c:Ro",
+      "databaseId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ghm=",
+      "databaseId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "hsT?",
+      "databaseId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "zabB",
+      "databaseId": "d9f32844-b64c-8243-993b-87452d7047b0",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Rs`:",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ULvA",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "V?Fn",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "h\\b[",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "raVW",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "wraQ",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "}bDy",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "~<q{",
+      "databaseId": "89032844-b64c-8302-8e1e-87ae6d99a5ca",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "AgpA",
+      "databaseId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "BFyz",
+      "databaseId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "PkC<",
+      "databaseId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "Ta[k",
+      "databaseId": "a3a32844-b64c-82ff-8df2-0775e7508b45",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "ii@n",
+      "databaseId": "49732844-b64c-820a-b668-87e4e9b7f9ec",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "lORP",
+      "databaseId": "49732844-b64c-820a-b668-87e4e9b7f9ec",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "<hyg",
+      "databaseId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "RJAH",
+      "databaseId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "heYT",
+      "databaseId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "miUz",
+      "databaseId": "1dd32844-b64c-8332-b29b-87b796bcd2a5",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "PCK?",
+      "databaseId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "\\oCm",
+      "databaseId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "yF\\d",
+      "databaseId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "{y<e",
+      "databaseId": "40c32844-b64c-82aa-8483-0738b15178be",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "PxUa",
+      "databaseId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "YmXi",
+      "databaseId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "t];p",
+      "databaseId": "a8332844-b64c-8214-9060-8751c3e39f0a",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    },
+    {
+      "propertyId": "JLMh",
+      "databaseId": "1c132844-b64c-821d-95b0-07557ec114d0",
+      "unresolved": [],
+      "status": "compiled",
+      "parity": "local-engine-not-exact-notion-parity",
+      "evaluator": "src/calculations/formula/evaluate.ts"
+    }
+  ]
+}

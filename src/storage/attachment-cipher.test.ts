@@ -105,4 +105,19 @@ describe("attachment encryption", () => {
     expect(broken.files.get(record.relativePath)).toEqual(plain);
     expect(broken.files.has(`${record.relativePath}.migrating`)).toBe(false);
   });
+
+  it("seals 1, 5, 10, and 20 MB synthetic images and keeps the original after an interrupted move", () => {
+    for (const megabytes of [1, 5, 10, 20]) {
+      const bytes = new Uint8Array(megabytes * 1024 * 1024);
+      bytes[0] = 9;
+      bytes[bytes.length - 1] = 8;
+      const container = sealAttachment({ plaintext: bytes, key, attachmentId: `size-${megabytes}` });
+      const opened = openAttachment({ container, key, attachmentId: `size-${megabytes}` });
+      expect(opened.ok).toBe(true);
+      if (!opened.ok) continue;
+      expect(opened.plaintext.byteLength).toBe(bytes.byteLength);
+      expect(opened.plaintext[0]).toBe(9);
+      expect(opened.plaintext[opened.plaintext.byteLength - 1]).toBe(8);
+    }
+  });
 });

@@ -188,3 +188,86 @@ CREATE TABLE IF NOT EXISTS attachment_derivative (
   created_at TEXT NOT NULL
 );
 `;
+
+export const PSYCHOLOGY_MIGRATION_VERSION = "007_psychology_finance_sync";
+
+export const PSYCHOLOGY_MIGRATION_SQL = `
+CREATE TABLE IF NOT EXISTS account_provider (
+  id TEXT PRIMARY KEY NOT NULL,
+  name TEXT NOT NULL UNIQUE,
+  kind TEXT NOT NULL
+);
+
+INSERT OR IGNORE INTO account_provider (id, name, kind) VALUES ('provider-iqt-edge', 'IQT Edge', 'platform');
+
+ALTER TABLE trading_accounts ADD COLUMN provider_id TEXT;
+ALTER TABLE trading_accounts ADD COLUMN currency TEXT;
+ALTER TABLE finance_accounts ADD COLUMN currency TEXT;
+ALTER TABLE decision_review ADD COLUMN document_json TEXT;
+ALTER TABLE decision_review ADD COLUMN updated_at TEXT;
+ALTER TABLE bias ADD COLUMN category TEXT;
+
+CREATE TABLE IF NOT EXISTS mistake_catalog (
+  id TEXT PRIMARY KEY NOT NULL,
+  name TEXT NOT NULL UNIQUE,
+  category TEXT,
+  enabled INTEGER NOT NULL DEFAULT 1
+);
+
+CREATE TABLE IF NOT EXISTS trade_mistake_mark (
+  id TEXT PRIMARY KEY NOT NULL,
+  trade_id TEXT NOT NULL REFERENCES trades (id) ON DELETE RESTRICT,
+  mistake_id TEXT NOT NULL REFERENCES mistake_catalog (id) ON DELETE RESTRICT,
+  note TEXT,
+  UNIQUE (trade_id, mistake_id)
+);
+
+CREATE TABLE IF NOT EXISTS trade_bias_mark (
+  id TEXT PRIMARY KEY NOT NULL,
+  trade_id TEXT NOT NULL REFERENCES trades (id) ON DELETE RESTRICT,
+  bias_id TEXT NOT NULL REFERENCES bias (id) ON DELETE RESTRICT,
+  hypothesis INTEGER NOT NULL DEFAULT 1,
+  note TEXT,
+  UNIQUE (trade_id, bias_id)
+);
+
+CREATE TABLE IF NOT EXISTS local_change_log (
+  id TEXT PRIMARY KEY NOT NULL,
+  entity TEXT NOT NULL,
+  entity_id TEXT NOT NULL,
+  operation TEXT NOT NULL,
+  version INTEGER NOT NULL,
+  changed_at TEXT NOT NULL,
+  payload_hash TEXT NOT NULL,
+  sync_state TEXT NOT NULL,
+  tombstone INTEGER NOT NULL DEFAULT 0
+);
+
+CREATE INDEX IF NOT EXISTS ix_local_change_log_entity ON local_change_log (entity, entity_id, version);
+
+INSERT OR IGNORE INTO bias (id, name, category) VALUES
+  ('bias-fomo', 'FOMO', 'execution'),
+  ('bias-revenge', 'Revenge Trading', 'execution'),
+  ('bias-confirmation', 'Confirmation Bias', 'analysis'),
+  ('bias-overconfidence', 'Overconfidence', 'execution'),
+  ('bias-anchoring', 'Anchoring', 'analysis'),
+  ('bias-loss-aversion', 'Loss Aversion', 'risk'),
+  ('bias-recency', 'Recency Bias', 'analysis'),
+  ('bias-overtrading', 'Overtrading', 'execution'),
+  ('bias-hesitation', 'Hesitation', 'execution'),
+  ('bias-early-exit', 'Early Exit', 'execution'),
+  ('bias-late-entry', 'Late Entry', 'execution'),
+  ('bias-move-stop', 'Moving Stop Loss Without Plan', 'risk'),
+  ('bias-move-tp', 'Moving Take Profit Without Plan', 'risk'),
+  ('bias-ignore-rules', 'Ignoring Trading Rules', 'process'),
+  ('bias-impulsive', 'Impulsive Entry', 'execution'),
+  ('bias-position-sizing', 'Position Sizing Deviation', 'risk');
+
+INSERT OR IGNORE INTO mistake_catalog (id, name, category) VALUES
+  ('mistake-early', 'Entry too early', 'entry'),
+  ('mistake-late', 'Entry too late', 'entry'),
+  ('mistake-size', 'Wrong size', 'risk'),
+  ('mistake-setup', 'Invalid setup', 'analysis'),
+  ('mistake-stop', 'Stop moved without reason', 'risk'),
+  ('mistake-plan', 'No plan', 'process');
+`;

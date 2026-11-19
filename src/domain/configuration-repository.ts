@@ -2,6 +2,7 @@ import { normalizeDecimal } from "../calculations/decimal";
 import { configurationManifest } from "../database/generated/configuration-manifest";
 import type { SqlConnection, SqlValue } from "../database/types";
 import { publishJournalChange } from "./analytics-contract";
+import { recordChange } from "./change-log";
 
 export class ConfigurationError extends Error {
   readonly field: string | null;
@@ -127,6 +128,7 @@ async function writeRecord(
   const assignments: SqlValue[] = [];
   const columns: string[] = [];
   for (const field of scalarFields) {
+    if (mode === "update" && !Object.prototype.hasOwnProperty.call(values, field.column)) continue;
     const incoming = values[field.column];
     if (Array.isArray(incoming)) throw new ConfigurationError("A single relationship received several records.", field.column);
     const scalar = typeof incoming === "string" ? incoming : null;
@@ -148,13 +150,13 @@ async function writeRecord(
         `INSERT INTO ${quote(table)} (id, ${columns.map(quote).join(", ")}) VALUES (?, ${columns.map(() => "?").join(", ")})`,
         [id, ...assignments],
       );
-    } else {
+    } else if (columns.length > 0) {
       await connection.run(
         `UPDATE ${quote(table)} SET ${columns.map((column) => `${quote(column)} = ?`).join(", ")} WHERE id = ?`,
         [...assignments, id],
       );
     }
-    for (const field of fieldsOf(table).filter((item) => item.cardinality === "0..N" && item.junctionTable && item.targetTable)) {
+    for (const field of fieldsOf(table).filter((item) => item.cardinality === "0..N" && item.junctionTable && item.targetTable && (mode === "create" || Object.prototype.hasOwnProperty.call(values, item.column)))) {
       const incoming = values[field.column];
       const ids = Array.isArray(incoming) ? incoming : [];
       if (new Set(ids).size !== ids.length) throw new ConfigurationError(`${field.label} repeats a record.`, field.column);
@@ -167,6 +169,7 @@ async function writeRecord(
         );
       }
     }
+    await recordChange(connection, { entity: table, entityId: id, operation: mode, payload: { columns } });
     await connection.exec("COMMIT");
   } catch (error) {
     await connection.exec("ROLLBACK");
@@ -198,9 +201,14 @@ export async function deleteConfiguration(connection: SqlConnection, table: stri
   fieldsOf(table);
   const existing = await connection.get<{ id: string }>(`SELECT id FROM ${quote(table)} WHERE id = ?`, [id]);
   if (!existing) throw new ConfigurationError("The record was not found.");
+  await connection.exec("BEGIN IMMEDIATE");
   try {
     await connection.run(`DELETE FROM ${quote(table)} WHERE id = ?`, [id]);
-  } catch {
+    await recordChange(connection, { entity: table, entityId: id, operation: "delete", payload: { id }, tombstone: true });
+    await connection.exec("COMMIT");
+  } catch (error) {
+    await connection.exec("ROLLBACK");
+    if (error instanceof ConfigurationError) throw error;
     throw new ConfigurationError("This record is still referenced, so it was not deleted.");
   }
   publishJournalChange({ type: "record.deleted", table, id });

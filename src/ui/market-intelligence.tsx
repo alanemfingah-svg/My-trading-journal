@@ -9,7 +9,8 @@ import { BodyText, SupportingText } from "../design-system/text";
 import { MARKET_RESOURCES, searchResources, type MarketResource } from "../market-intelligence/catalog";
 import { navigationDecision, tradingViewWidgetHtml } from "../market-intelligence/policy";
 import { emptyPreferences, rememberOpen, toggleFavorite, type MarketPreferences } from "../market-intelligence/preferences";
-import { auctionCacheState, fetchAuctionPage, type AuctionCache } from "../market-intelligence/treasury";
+import { planResourceRefresh, refreshTreasury, widgetReloadGeneration } from "../market-intelligence/refresh";
+import { auctionCacheState, type AuctionCache } from "../market-intelligence/treasury";
 
 function preferenceFile(): File {
   const directory = new Directory(Paths.document, "market");
@@ -43,6 +44,8 @@ export function MarketIntelligenceScreen() {
   const [preferences, setPreferences] = useState<MarketPreferences>(emptyPreferences());
   const [selected, setSelected] = useState<MarketResource | null>(null);
   const [auctions, setAuctions] = useState<AuctionCache | null>(null);
+  const [online, setOnline] = useState(true);
+  const [treasuryError, setTreasuryError] = useState<string | null>(null);
   const [message, setMessage] = useState("Market pages need a connection. The journal stays available.");
 
   useEffect(() => {
@@ -60,23 +63,46 @@ export function MarketIntelligenceScreen() {
     setMessage(`${resource.providerName} · ${resource.integration} · ${resource.status}`);
   }
 
-  async function loadAuctions() {
-    const result = await fetchAuctionPage(async (url) => {
-      const response = await fetch(url);
-      return { ok: response.ok, json: () => response.json() };
-    }, 1);
-    if (!result.ok) {
-      setMessage(result.message);
-      return;
-    }
-    setAuctions({
-      provider: "us-treasury",
-      resource: "auctions_query",
-      fetchedAt: new Date().toISOString(),
-      page: result.page,
+  async function loadAuctions(force = false) {
+    const result = await refreshTreasury({
+      online,
+      cache: force ? null : auctions,
+      now: new Date().toISOString(),
+      lastError: force ? null : treasuryError,
+      fetcher: async (url) => {
+        try {
+          const response = await fetch(url);
+          return { ok: response.ok, json: () => response.json() };
+        } catch {
+          setOnline(false);
+          return { ok: false, json: async () => null };
+        }
+      },
     });
-    setMessage("Treasury rows are from the official feed. Dates are not trading signals.");
+    setAuctions(result.cache);
+    if (result.action === "hold-error") setTreasuryError(result.message);
+    else setTreasuryError(null);
+    setMessage(result.message);
   }
+
+  const widgetGeneration = widgetReloadGeneration({ online, loaded: selected?.integration !== "official_widget" });
+
+  useEffect(() => {
+    if (!selected || selected.provider !== "treasury") return;
+    // loadAuctions closes over the latest cache. Including it would refetch on every render.
+    const plan = planResourceRefresh({
+      resource: selected,
+      online,
+      fetchedAt: auctions?.fetchedAt ?? null,
+      now: new Date().toISOString(),
+      lastError: treasuryError,
+    });
+    if (plan.action !== "refresh") return;
+    // A stale official feed is fetched after the screen selects it. The planner is covered by tests.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    void loadAuctions();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selected, online, auctions?.fetchedAt, treasuryError]);
 
   const results = searchResources(query);
   const widget = selected && navigationDecision(selected, selected.officialUrl) === "webview" ? selected : null;
@@ -138,6 +164,7 @@ export function MarketIntelligenceScreen() {
           {widgetKind ? (
             <View style={{ height: 420 }}>
               <WebView
+                key={`widget-${widgetKind}-${widgetGeneration}`}
                 source={{ html: tradingViewWidgetHtml(widgetKind) }}
                 originWhitelist={["https://*", "about:blank"]}
                 javaScriptEnabled
@@ -155,7 +182,7 @@ export function MarketIntelligenceScreen() {
           ) : null}
           {selected.id === "treasury-auctions" ? (
             <View style={{ gap: theme.space.sm }}>
-              <PrimaryButton label="Refresh official auctions" onPress={() => { void loadAuctions(); }} />
+              <PrimaryButton label="Refresh official auctions" onPress={() => { void loadAuctions(true); }} />
               {auctions ? (
                 <SupportingText>
                   {auctionCacheState(auctions, new Date().toISOString()) === "stale" ? "Stale cache" : "Fetched"} {auctions.fetchedAt}. {auctions.page.records.length} rows.

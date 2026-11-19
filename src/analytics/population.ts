@@ -18,7 +18,11 @@ export type TradeFact = {
   readonly timeframeLabel: string | null;
   readonly position: string | null;
   readonly typeOfTradeId: string | null;
+  readonly typeOfTradeLabel?: string | null;
   readonly orderTypeId: string | null;
+  readonly orderTypeLabel?: string | null;
+  readonly newsImpactId?: string | null;
+  readonly newsLabel?: string | null;
   readonly title: string | null;
   readonly grossPnl: string | null;
   readonly fees: string | null;

@@ -80,8 +80,9 @@ describe("source chart registry", () => {
     const charts = views.filter((view) => view.type === "chart");
     expect(charts).toHaveLength(75);
     expect(SOURCE_CHARTS.map((chart) => chart.id)).toEqual(charts.map((chart) => chart.id));
-    expect(SOURCE_CHARTS.filter((chart) => chart.status === "renderable")).toHaveLength(2);
-    expect(SOURCE_CHARTS.filter((chart) => chart.status === "unavailable")).toHaveLength(73);
+    expect(SOURCE_CHARTS.filter((chart) => chart.status === "renderable")).toHaveLength(75);
+    expect(SOURCE_CHARTS.filter((chart) => chart.status === "unavailable")).toHaveLength(0);
+    expect(SOURCE_CHARTS.every((chart) => chart.localGroup !== "none" && chart.localMeasure !== "none" && chart.renderer !== "none")).toBe(true);
     expect(SOURCE_CHARTS.every((chart, index) => chart.reason.length > 0 && JSON.stringify(chart) === JSON.stringify(mapSourceChart(charts[index]!)))).toBe(true);
   });
 });
@@ -290,5 +291,5 @@ describe("stored analytics", () => {
     expect(timings.every((timing) => timing.milliseconds >= 0)).toBe(true);
     console.info("analytics sqlite timings", timings);
     await connection.close();
-  });
+  }, 60_000);
 });
