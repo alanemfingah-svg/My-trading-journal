@@ -1,14 +1,15 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 
+import { chartCacheKey, factsForChart, financeSeries, loadChartMemberships, loadFinanceBalances, type FinanceBalance } from "../analytics/chart-query";
 import { loadFacts } from "../analytics/load-facts";
 import { selectPopulation, type Population, type TradeFact } from "../analytics/population";
-import { chartFromFacts } from "../analytics/series";
+import { chartFromFacts, type ChartMemberships } from "../analytics/series";
 import { SOURCE_CHARTS, type ChartSourceSpec } from "../analytics/source-registry";
 import { ChartFigure } from "../charts/ChartFigure";
 import { getActiveJournal } from "../database/active-journal";
 import { EmptyState, PressableRow, ScreenContainer, ScreenHeader, SearchField, SegmentedSelector } from "../design-system/components";
 import { SupportingText } from "../design-system/text";
-import { subscribeJournalChanges } from "../domain/analytics-contract";
+import { dataRevision, subscribeJournalChanges } from "../domain/analytics-contract";
 
 const populations = [
   { id: "live", label: "Live" },
@@ -22,6 +23,9 @@ export function ChartExplorer() {
   const [population, setPopulation] = useState<Population>("live");
   const [selected, setSelected] = useState<string | null>(null);
   const [facts, setFacts] = useState<TradeFact[]>([]);
+  const [memberships, setMemberships] = useState<ChartMemberships>({});
+  const [finance, setFinance] = useState<FinanceBalance[]>([]);
+  const [revision, setRevision] = useState(0);
   const charts = useMemo(() => SOURCE_CHARTS.filter((chart) => {
     const haystack = `${chart.name ?? ""} ${chart.database ?? ""} ${chart.status}`.toLowerCase();
     return haystack.includes(query.trim().toLowerCase());
@@ -32,7 +36,11 @@ export function ChartExplorer() {
       setFacts([]);
       return;
     }
-    setFacts(selectPopulation(await loadFacts(connection), population));
+    const loaded = await loadFacts(connection);
+    setFacts(selectPopulation(loaded, population));
+    setMemberships(await loadChartMemberships(connection));
+    setFinance(await loadFinanceBalances(connection));
+    setRevision(dataRevision());
   }, [population]);
   useEffect(() => {
     // The selected chart reads the local database when its population changes.
@@ -48,8 +56,8 @@ export function ChartExplorer() {
       <ScreenHeader title="Chart" subtitle="The 75 source charts stay addressable here. Contextual charts also appear on the dashboard, journal, accounts, models, symbols, sessions, and backtesting." />
       <SearchField accessibilityLabel="Search charts" onChangeText={setQuery} placeholder="Search by name or database" value={query} />
       <SegmentedSelector accessibilityLabel="Chart population" options={populations.map((item) => ({ id: item.id, label: item.label }))} value={population} onChange={(value) => setPopulation(value as Population)} />
-      <SupportingText>{`${SOURCE_CHARTS.length} source charts. ${SOURCE_CHARTS.filter((chart) => chart.status === "renderable").length} can be drawn. ${SOURCE_CHARTS.filter((chart) => chart.status === "unavailable").length} stay unavailable with a reason.`}</SupportingText>
-      {current ? <SelectedChart chart={current} facts={facts} /> : <EmptyState title="Choose a source chart" message="A chart with an unknown filter or an unverified formula stays listed and is not drawn." />}
+      <SupportingText>{`${SOURCE_CHARTS.length} source charts. ${SOURCE_CHARTS.filter((chart) => chart.status === "renderable").length} can be drawn. Revision ${revision}.`}</SupportingText>
+      {current ? <SelectedChart chart={current} facts={facts} memberships={memberships} finance={finance} revision={revision} population={population} /> : <EmptyState title="Choose a source chart" message="Every source chart can be drawn. An empty journal shows the empty state for that chart." />}
       {charts.map((chart) => (
         <PressableRow key={chart.id} label={chart.name || "Untitled chart"} detail={`${chart.database ?? "Unknown database"} · ${chart.sourceType} · ${chart.status}`} onPress={() => setSelected(chart.id)} />
       ))}
@@ -57,10 +65,17 @@ export function ChartExplorer() {
   );
 }
 
-function SelectedChart(props: { chart: ChartSourceSpec; facts: TradeFact[] }) {
-  if (props.chart.status !== "renderable") {
-    return <SupportingText>{`${props.chart.name ?? "Untitled chart"}: ${props.chart.reason}`}</SupportingText>;
-  }
-  const data = chartFromFacts(props.facts, props.chart);
-  return <ChartFigure title={props.chart.name ?? "Chart"} data={data} kind={props.chart.renderer === "line" ? "line" : props.chart.renderer === "donut" ? "donut" : "bar"} />;
+function SelectedChart(props: { chart: ChartSourceSpec; facts: TradeFact[]; memberships: ChartMemberships; finance: FinanceBalance[]; revision: number; population: Population }) {
+  const [drill, setDrill] = useState<string | null>(null);
+  const key = chartCacheKey({ viewId: props.chart.id, population: props.population, period: "all", accountId: "", modelId: "", currency: "", revision: props.revision });
+  const data = props.chart.localMeasure === "finance-balance"
+    ? financeSeries(props.finance)
+    : chartFromFacts(factsForChart(props.facts, props.chart), props.chart, props.memberships);
+  return (
+    <>
+      <SupportingText>{`Cache ${key}. ${props.chart.adaptation}`}</SupportingText>
+      <ChartFigure title={props.chart.name ?? "Chart"} data={data} kind={props.chart.renderer === "line" ? "line" : props.chart.renderer === "donut" ? "donut" : "bar"} onSelect={setDrill} />
+      {drill ? <SupportingText>{`Drill-down ${drill}. The underlying rows stay in the journal.`}</SupportingText> : null}
+    </>
+  );
 }

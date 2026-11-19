@@ -14,7 +14,7 @@ import {
   winRate,
   type BacktestSample,
 } from "../domain/backtest-metrics";
-import type { ChartSourceSpec } from "./map-source-chart";
+import type { ChartSourceSpec, LocalGroup } from "./map-source-chart";
 import { calendarBucket, withinPeriod, type TimeGrain } from "./periods";
 import type { TradeFact } from "./population";
 
@@ -36,7 +36,7 @@ export type DrawnSeries = {
 export type ChartData = {
   readonly status: SeriesStatus;
   readonly message: string;
-  readonly unit: "count" | "money" | "marker";
+  readonly unit: "count" | "money" | "marker" | "ratio";
   readonly series: readonly DrawnSeries[];
   readonly included: number;
   readonly excluded: number;
@@ -108,6 +108,29 @@ export function populationReport(facts: readonly TradeFact[], capital: string | 
   };
 }
 
+const multiGroups = new Set<LocalGroup>(["confluence", "key-level", "entry-signal", "market-condition", "sl", "tp"]);
+
+export type ChartMembership = { readonly id: string; readonly label: string };
+export type ChartMemberships = Partial<Record<LocalGroup, ReadonlyMap<string, readonly ChartMembership[]>>>;
+
+const weekdays = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+function weekdayOf(entry: string | null): { id: string; label: string } | null {
+  if (!entry) return null;
+  const day = entry.slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) return null;
+  const date = new Date(`${day}T00:00:00Z`);
+  if (Number.isNaN(date.getTime())) return null;
+  return { id: String(date.getUTCDay()), label: weekdays[date.getUTCDay()] ?? day };
+}
+
+function hourOf(entry: string | null): { id: string; label: string } | null {
+  if (!entry?.includes("T")) return null;
+  const hour = entry.slice(11, 13);
+  if (!/^\d{2}$/.test(hour)) return null;
+  return { id: hour, label: `${hour}:00` };
+}
+
 function groupLabel(fact: TradeFact, group: ChartSourceSpec["localGroup"]): { id: string; label: string } | null {
   if (group === "day") {
     const day = calendarBucket(fact.entryStart, "day");
@@ -119,9 +142,12 @@ function groupLabel(fact: TradeFact, group: ChartSourceSpec["localGroup"]): { id
   if (group === "session") return { id: fact.sessionId ?? "unset", label: fact.sessionLabel ?? "No session" };
   if (group === "timeframe") return { id: fact.timeframeId ?? "unset", label: fact.timeframeLabel ?? "No timeframe" };
   if (group === "position") return { id: fact.position ?? "unset", label: fact.position ?? "No position" };
-  if (group === "trade-type") return { id: fact.typeOfTradeId ?? "unset", label: fact.typeOfTradeId ?? "No type" };
-  if (group === "order-type") return { id: fact.orderTypeId ?? "unset", label: fact.orderTypeId ?? "No order type" };
+  if (group === "weekday") return weekdayOf(fact.entryStart);
+  if (group === "hour") return hourOf(fact.entryStart);
+  if (group === "trade-type") return { id: fact.typeOfTradeId ?? "unset", label: fact.typeOfTradeLabel ?? fact.typeOfTradeId ?? "No type" };
+  if (group === "order-type") return { id: fact.orderTypeId ?? "unset", label: fact.orderTypeLabel ?? fact.orderTypeId ?? "No order type" };
   if (group === "title") return { id: fact.id, label: fact.title || "Untitled" };
+  if (group === "news") return fact.newsImpactId ? { id: fact.newsImpactId, label: fact.newsLabel ?? fact.newsImpactId } : null;
   return null;
 }
 
@@ -129,26 +155,57 @@ function sumDecimal(values: readonly string[]): string {
   return canonicalize(values.reduce((total, value) => total.plus(value), new Decimal(0)));
 }
 
-export function chartFromFacts(facts: readonly TradeFact[], spec: Pick<ChartSourceSpec, "id" | "name" | "localGroup" | "localMeasure" | "stackProperty" | "cumulative" | "renderer">): ChartData {
-  if (facts.length === 0) {
-    return { status: "empty", message: "No trades match this population.", unit: spec.localMeasure === "count" ? "count" : spec.localMeasure === "net" ? "money" : "marker", series: [], included: 0, excluded: 0 };
+function unitOf(measure: ChartSourceSpec["localMeasure"]): ChartData["unit"] {
+  if (measure === "count") return "count";
+  if (measure === "net" || measure === "finance-balance") return "money";
+  if (measure === "win-rate") return "ratio";
+  return "marker";
+}
+
+function sourceWinRate(facts: readonly TradeFact[], digits: 2 | 3 | null): string | null {
+  const classified = facts.flatMap((fact) => {
+    if (fact.status !== "Closed") return [];
+    const marker = strictDecimal(fact.actualRr);
+    if (marker === null || new Decimal(marker).isZero()) return [];
+    return [marker];
+  });
+  if (classified.length === 0) return null;
+  const wins = classified.filter((marker) => new Decimal(marker).greaterThan(0)).length;
+  const scale = new Decimal(10).pow(digits ?? 3);
+  return canonicalize(new Decimal(wins).dividedBy(classified.length).times(scale).toDecimalPlaces(0, Decimal.ROUND_HALF_UP).dividedBy(scale));
+}
+
+export function chartFromFacts(
+  facts: readonly TradeFact[],
+  spec: Pick<ChartSourceSpec, "id" | "name" | "localGroup" | "localMeasure" | "stackProperty" | "cumulative" | "renderer"> & { readonly roundDigits?: 2 | 3 | null },
+  memberships: ChartMemberships = {},
+): ChartData {
+  if (spec.localMeasure === "finance-balance") {
+    return { status: "empty", message: "Finance balances are loaded from Finance Tracker, not from trades.", unit: "money", series: [], included: 0, excluded: 0 };
   }
-  const unit = spec.localMeasure === "count" ? "count" : spec.localMeasure === "net" ? "money" : "marker";
+  if (facts.length === 0) {
+    return { status: "empty", message: "No trades match this chart.", unit: unitOf(spec.localMeasure), series: [], included: 0, excluded: 0 };
+  }
+  const unit = unitOf(spec.localMeasure);
   type Cell = { id: string; label: string; stack: string; stackLabel: string; facts: TradeFact[] };
   const cells = new Map<string, Cell>();
   let excluded = 0;
   for (const fact of facts) {
-    const group = groupLabel(fact, spec.localGroup);
-    if (!group) {
+    const groups = multiGroups.has(spec.localGroup)
+      ? (memberships[spec.localGroup]?.get(fact.id) ?? [])
+      : [groupLabel(fact, spec.localGroup)].flatMap((group) => group ? [group] : []);
+    if (groups.length === 0) {
       excluded += 1;
       continue;
     }
-    const stack = spec.stackProperty === "Dj<V" ? fact.accountId ?? "unset" : "all";
-    const stackLabel = spec.stackProperty === "Dj<V" ? fact.accountLabel ?? "No account" : spec.name ?? "Series";
-    const key = `${stack}\u0000${group.id}`;
-    const current = cells.get(key) ?? { id: group.id, label: group.label, stack, stackLabel, facts: [] };
-    current.facts.push(fact);
-    cells.set(key, current);
+    for (const group of groups) {
+      const stack = spec.stackProperty === "Dj<V" ? fact.accountId ?? "unset" : "all";
+      const stackLabel = spec.stackProperty === "Dj<V" ? fact.accountLabel ?? "No account" : spec.name ?? "Series";
+      const key = `${stack}\u0000${group.id}`;
+      const current = cells.get(key) ?? { id: group.id, label: group.label, stack, stackLabel, facts: [] };
+      if (!current.facts.some((item) => item.id === fact.id)) current.facts.push(fact);
+      cells.set(key, current);
+    }
   }
   const seriesMap = new Map<string, { id: string; label: string; points: SeriesPoint[] }>();
   let included = 0;
@@ -158,6 +215,10 @@ export function chartFromFacts(facts: readonly TradeFact[], spec: Pick<ChartSour
     if (spec.localMeasure === "count") {
       value = String(cell.facts.length);
       included += cell.facts.length;
+    } else if (spec.localMeasure === "win-rate") {
+      value = sourceWinRate(cell.facts, spec.roundDigits ?? null);
+      if (value === null) excluded += cell.facts.length;
+      else included += cell.facts.length;
     } else if (spec.localMeasure === "net") {
       const priced = cell.facts.filter((fact) => fact.status === "Closed" && strictDecimal(fact.netPnl) !== null && fact.currency);
       const currencies = new Set(priced.map((fact) => fact.currency));
@@ -211,7 +272,9 @@ export function chartFromFacts(facts: readonly TradeFact[], spec: Pick<ChartSour
       : "available";
   const message = spec.cumulative && spec.localGroup !== "day"
     ? "Cumulative order is not applied because these groups are not dates."
-    : spec.localMeasure === "marker-sum"
+    : spec.localMeasure === "win-rate"
+      ? "Source win rate of closed trades whose Actual RR marker is not zero. A marker above zero is a win. Blank is excluded."
+      : spec.localMeasure === "marker-sum"
     ? "Sum of the manual Actual RR marker. This is not a win rate and not a calculated R multiple."
     : spec.localMeasure === "max-rr-sum"
       ? "Sum of Max RR reached. It stays separate from the Actual RR classification."

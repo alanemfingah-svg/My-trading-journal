@@ -2,6 +2,7 @@ import { normalizeDecimal } from "../calculations/decimal";
 import { configurationManifest } from "../database/generated/configuration-manifest";
 import type { SqlConnection, SqlValue } from "../database/types";
 import { publishJournalChange } from "./analytics-contract";
+import { recordChange } from "./change-log";
 
 export class ConfigurationError extends Error {
   readonly field: string | null;
@@ -167,6 +168,7 @@ async function writeRecord(
         );
       }
     }
+    await recordChange(connection, { entity: table, entityId: id, operation: mode, payload: { columns } });
     await connection.exec("COMMIT");
   } catch (error) {
     await connection.exec("ROLLBACK");

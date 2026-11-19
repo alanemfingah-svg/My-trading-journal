@@ -21,6 +21,7 @@ import {
 import { useTheme } from "../design-system/theme";
 import { BodyText, HeadingText, MetadataText, SupportingText } from "../design-system/text";
 import { subscribeJournalChanges } from "../domain/analytics-contract";
+import { DecisionReviewPanel } from "./decision-review";
 import { journalSections, reviewFields, tradeFields, type JournalSection } from "../domain/trade-layout";
 import {
   TradeError,
@@ -416,6 +417,7 @@ export function TradeScreen(props: { id?: string }) {
                 <SupportingText key={formula.propertyId}>{`${formula.name}: ${formula.display ?? "unavailable"} (${formula.compatibility}${formula.errorCategory ? `, ${formula.errorCategory}` : ""})`}</SupportingText>
               ))}
               <SupportingText>Screenshots use stable attachment ids. The gallery and annotation flow remains the next prompt.</SupportingText>
+              {props.id ? <DecisionReviewPanel tradeId={props.id} /> : <SupportingText>Save the trade before adding a decision review. An empty review is not created.</SupportingText>}
             </Surface>
           ) : null}
           {reviewFields.filter((field) => (section === "context" ? field.group === "context" : section === "performance" && field.group === "performance")).map((field) => (

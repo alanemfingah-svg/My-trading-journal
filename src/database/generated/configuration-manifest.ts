@@ -43,6 +43,43 @@ export const configurationManifest = [
         "kind": "title",
         "options": null,
         "required": false
+      },
+      {
+        "column": "initial_balance",
+        "label": "Initial capital",
+        "kind": "decimal",
+        "options": null,
+        "required": false
+      },
+      {
+        "column": "currency",
+        "label": "Currency",
+        "kind": "text",
+        "options": null,
+        "required": false
+      },
+      {
+        "column": "provider_id",
+        "label": "Provider",
+        "kind": "relation",
+        "cardinality": "0..1",
+        "targetTable": "account_provider",
+        "options": null,
+        "required": false
+      }
+    ]
+  },
+  {
+    "table": "account_provider",
+    "sourceName": "Account providers",
+    "collectionId": null,
+    "fields": [
+      {
+        "column": "name",
+        "label": "Provider",
+        "kind": "title",
+        "options": null,
+        "required": false
       }
     ]
   },

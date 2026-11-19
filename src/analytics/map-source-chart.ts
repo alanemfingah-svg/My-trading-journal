@@ -20,8 +20,12 @@ export type SourceView = {
   } | null;
 };
 
-export type LocalGroup = "day" | "account" | "model" | "symbol" | "session" | "timeframe" | "position" | "trade-type" | "order-type" | "title" | "none";
-export type LocalMeasure = "count" | "net" | "marker-sum" | "max-rr-sum" | "none";
+export type LocalGroup =
+  | "day" | "weekday" | "hour" | "account" | "model" | "symbol" | "session" | "timeframe"
+  | "position" | "trade-type" | "order-type" | "title" | "news" | "confluence" | "key-level"
+  | "entry-signal" | "market-condition" | "sl" | "tp" | "finance-account" | "none";
+
+export type LocalMeasure = "count" | "net" | "marker-sum" | "max-rr-sum" | "win-rate" | "finance-balance" | "none";
 
 export type ChartSourceSpec = {
   readonly id: string;
@@ -38,12 +42,19 @@ export type ChartSourceSpec = {
   readonly renderer: "bar" | "line" | "donut" | "none";
   readonly localGroup: LocalGroup;
   readonly localMeasure: LocalMeasure;
+  readonly localFilter: "none" | "exclude-open";
+  readonly relationScope: "none" | "require-account-and-model";
+  readonly roundDigits: 2 | 3 | null;
+  readonly adaptation: string;
+  readonly dependsOn: readonly string[];
   readonly status: "renderable" | "unavailable";
   readonly reason: string;
 };
 
 const groups: Record<string, LocalGroup> = {
   "n]~]": "day",
+  "E=FZ": "weekday",
+  "A:BQ": "hour",
   "Dj<V": "account",
   peir: "model",
   paAz: "symbol",
@@ -53,9 +64,71 @@ const groups: Record<string, LocalGroup> = {
   jGck: "trade-type",
   "Tcs_": "order-type",
   title: "title",
+  BTWG: "news",
+  "QzM=": "confluence",
+  "PqI~": "key-level",
+  "v}La": "entry-signal",
+  "`snr": "market-condition",
+  mufL: "sl",
+  PQkl: "tp",
 };
 
-const singleColumns = new Set(["Dj<V", "peir", "paAz", "tN>j", "`}wz", "Byrj", "jGck", "Tcs_", "title", "n]~]"]);
+const lookupGroups: Record<string, LocalGroup> = {
+  Accounts: "account",
+  Models: "model",
+  Symbols: "symbol",
+  "Types of Trades": "trade-type",
+  "Market Sessions": "session",
+  "Time Frames": "timeframe",
+  Confluences: "confluence",
+  "Key Levels": "key-level",
+  "Entry Signal": "entry-signal",
+  "Trading Order Types": "order-type",
+  "SL Management": "sl",
+  "TP Management": "tp",
+  "Market Conditions": "market-condition",
+};
+
+function pageIdPresent(value: unknown): boolean {
+  return /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i.test(JSON.stringify(value ?? null));
+}
+
+function filterParts(filters: readonly unknown[]) {
+  return filters.map((entry) => {
+    const filter = entry as { filter?: { filter?: { operator?: string; value?: unknown }; property?: string } };
+    return {
+      property: filter.filter?.property ?? "unknown-property",
+      operator: filter.filter?.filter?.operator ?? "unknown-operator",
+      value: filter.filter?.filter?.value,
+    };
+  });
+}
+
+function chooseRenderer(sourceType: string, measure: LocalMeasure): ChartSourceSpec["renderer"] {
+  if (sourceType === "line") return "line";
+  if (sourceType === "donut" && measure === "count") return "donut";
+  return "bar";
+}
+
+function dependencies(group: LocalGroup, measure: LocalMeasure): readonly string[] {
+  const entities = new Set<string>(["trades"]);
+  if (measure === "finance-balance") return ["finance_accounts", "finance_incomes", "finance_expenses", "finance_transfers"];
+  if (measure === "net" || measure === "win-rate" || measure === "marker-sum" || measure === "max-rr-sum") entities.add("trades");
+  if (group === "account" || measure === "win-rate") entities.add("trading_accounts");
+  if (group === "model") entities.add("models");
+  if (group === "symbol") entities.add("symbols");
+  if (group === "session") entities.add("market_sessions");
+  if (group === "timeframe") entities.add("time_frames");
+  if (group === "confluence") entities.add("confluences");
+  if (group === "key-level") entities.add("key_levels");
+  if (group === "entry-signal") entities.add("entry_signal");
+  if (group === "market-condition") entities.add("market_conditions");
+  if (group === "sl") entities.add("sl_management");
+  if (group === "tp") entities.add("tp_management");
+  if (group === "news") entities.add("news_impact");
+  entities.add("backtest_trade_link");
+  return [...entities];
+}
 
 export function mapSourceChart(view: SourceView): ChartSourceSpec {
   const chart = view.chart ?? null;
@@ -66,7 +139,47 @@ export function mapSourceChart(view: SourceView): ChartSourceSpec {
   const stackProperty = chart?.dataConfig?.aggregationConfig?.stackOptions?.groupBy?.property ?? null;
   const sourceType = chart?.type ?? "unknown";
   const filters = view.filters ?? [];
-  const base = {
+  const parts = filterParts(filters);
+  const localFilter = parts.some((part) => part.property === "G;>P" && part.operator === "status_is_not") ? "exclude-open" : "none";
+  const relationScope = parts.some((part) => (part.property === "Dj<V" || part.property === "peir") && part.operator === "relation_contains" && !pageIdPresent(part.value))
+    ? "require-account-and-model"
+    : "none";
+  const lookup = lookupGroups[view.database ?? ""] ?? null;
+  const finance = view.database === "FinanceTracker / Accounts" || measureProperty === "RJAH";
+  const winRate = !finance && (measureProperty === "=mCk" || chart?.dataConfig?.type === "results_reducer" || (lookup !== null && view.database !== "Trades"));
+  let localGroup = groups[groupProperty ?? ""] ?? "none";
+  let localMeasure: LocalMeasure = "none";
+  let roundDigits: 2 | 3 | null = null;
+  const adaptations: string[] = [];
+
+  if (finance) {
+    localGroup = "finance-account";
+    localMeasure = "finance-balance";
+    adaptations.push("RJAH is initial amount plus incomes minus expenses plus transfers in minus transfers out. The dollar format is display only. The current_balance cache is not read. An empty account stays empty. This is not trading Net PnL.");
+  } else if (winRate) {
+    localGroup = lookup ?? (localGroup === "none" ? "account" : localGroup);
+    localMeasure = "win-rate";
+    roundDigits = measureProperty === "=mCk" || view.database === "Accounts" ? 2 : 3;
+    adaptations.push("Source win rate: closed trades whose Actual RR marker is not zero; a marker above zero is a win. =mCk rounds to two decimals of the ratio; lookup charts round to three. The Setting display toggle is the Live, Run, or Backtest? population. This is not the exact-marker-1 win rate and not exact Notion parity.");
+  } else if (aggregator === "count") localMeasure = "count";
+  else if (aggregator === "sum" && measureProperty === "}u<f") localMeasure = "net";
+  else if (aggregator === "sum" && measureProperty === "MB>A") localMeasure = "marker-sum";
+  else if (aggregator === "sum" && measureProperty === "jmBO") localMeasure = "max-rr-sum";
+
+  if (localFilter === "exclude-open") adaptations.push("Status Open is excluded. The source In progress group is adapted to the stored Open status.");
+  if (relationScope === "require-account-and-model") adaptations.push("The exported relation_contains filter has no page id. The chart requires an account and a model. A selected account or model on the screen is the current-page target. The filter is not dropped.");
+  if (localGroup === "hour") adaptations.push("Hour is computed only when the entry date contains a time. A date-only trade is excluded rather than placed at hour 0.");
+  if (localGroup === "weekday") adaptations.push("Weekday uses the stored civil date. The Notion timezone remains unknown.");
+  if (["confluence", "key-level", "entry-signal", "market-condition", "sl", "tp"].includes(localGroup)) {
+    adaptations.push("A trade linked to several values contributes its measure to each value. Those groups are not added into one total.");
+  }
+  if (stackProperty && stackProperty !== "Dj<V") adaptations.push(`Stack property ${stackProperty} stays in the spec and is not split.`);
+  if (localMeasure === "net") adaptations.push("Net PnL is Gross PnL minus Fees when both operands exist. The formula cache is not read.");
+  if (localMeasure !== "count" && sourceType === "donut") adaptations.push("The source type remains donut. Signed values are drawn as bars so a negative value stays visible.");
+  if (localMeasure === "none" || localGroup === "none") adaptations.push("The source group or measure could not be mapped. The chart draws an explicit empty state and does not invent a series.");
+
+  const adaptation = adaptations.join(" ");
+  return {
     id: view.id,
     name: view.name,
     database: view.database ?? null,
@@ -78,53 +191,19 @@ export function mapSourceChart(view: SourceView): ChartSourceSpec {
     aggregator,
     stackProperty,
     cumulative: chart?.chartFormat?.axisCumulative === true,
-    localGroup: groups[groupProperty ?? ""] ?? "none",
-    localMeasure: "none" as LocalMeasure,
-    renderer: "none" as ChartSourceSpec["renderer"],
-    status: "unavailable" as const,
-    reason: "",
-  };
-
-  if (view.database === "FinanceTracker / Accounts" || measureProperty === "RJAH") {
-    return { ...base, reason: "Current Balance (RJAH) belongs to Finance Tracker. The dollar format is display only, and no currency is stored, so the sum is not drawn." };
-  }
-  if (measureProperty === "=mCk" || chart?.dataConfig?.type === "results_reducer") {
-    return { ...base, reason: "The source value is the %Win Rate formula =mCk. Its Notion percent formatting is not verified, so this chart is not drawn from that formula." };
-  }
-  if (filters.length > 0) {
-    const detail = filters.map((entry) => {
-      const filter = entry as { filter?: { filter?: { operator?: string; value?: { type?: string } }; property?: string } };
-      const operator = filter.filter?.filter?.operator ?? "unknown-operator";
-      const property = filter.filter?.property ?? "unknown-property";
-      const valueType = filter.filter?.filter?.value?.type ?? "no-value";
-      return `${property} ${operator} (${valueType})`;
-    }).join("; ");
-    return { ...base, reason: `${view.name ?? view.id} keeps its source filters and does not apply them. No verified target page id is present: ${detail}.` };
-  }
-  if (view.database !== "Trades") {
-    return { ...base, reason: "This chart is not on the Trades collection. No rows were invented for its database." };
-  }
-  if (stackProperty && stackProperty !== "Dj<V") {
-    return { ...base, reason: `The stack property ${stackProperty} is preserved and is not a verified single-value column.` };
-  }
-  if (groupProperty && !singleColumns.has(groupProperty)) {
-    return { ...base, reason: `The group property ${groupProperty} is preserved. A many-valued relation would count one trade more than once, so the chart is not drawn.` };
-  }
-  let localMeasure: LocalMeasure = "none";
-  if (aggregator === "count") localMeasure = "count";
-  else if (aggregator === "sum" && measureProperty === "}u<f") localMeasure = "net";
-  else if (aggregator === "sum" && measureProperty === "MB>A") localMeasure = "marker-sum";
-  else if (aggregator === "sum" && measureProperty === "jmBO") localMeasure = "max-rr-sum";
-  if (localMeasure === "none" || base.localGroup === "none") {
-    return { ...base, localMeasure, reason: "The source aggregation or group is missing from the export, so no series is invented." };
-  }
-  const renderer = sourceType === "line" ? "line" : localMeasure === "count" && sourceType === "donut" ? "donut" : "bar";
-  const signed = localMeasure !== "count" && sourceType === "donut" ? " Source type is donut. Signed values are drawn as bars so a loss stays visible." : "";
-  return {
-    ...base,
+    localGroup,
     localMeasure,
-    renderer,
+    localFilter,
+    relationScope,
+    roundDigits,
+    adaptation,
+    dependsOn: dependencies(localGroup, localMeasure),
+    renderer: chooseRenderer(sourceType, localMeasure),
     status: "renderable",
-    reason: `Local ${localMeasure} by ${base.localGroup}. Net PnL is Gross PnL minus Fees when both operands exist.${signed}`,
+    reason: adaptation || `Local ${localMeasure} by ${localGroup}.`,
   };
+}
+
+export function chartsAffectedBy(charts: readonly ChartSourceSpec[], table: string): ChartSourceSpec[] {
+  return charts.filter((chart) => chart.dependsOn.includes(table) || (table === "trades" && chart.localMeasure !== "finance-balance"));
 }

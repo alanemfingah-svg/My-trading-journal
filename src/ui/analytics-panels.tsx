@@ -2,11 +2,12 @@ import { router } from "expo-router";
 import { useCallback, useEffect, useState } from "react";
 
 
+import { financeSeries, loadFinanceBalances } from "../analytics/chart-query";
 import { loadFacts } from "../analytics/load-facts";
 import { scopeFacts, selectPopulation, type Population } from "../analytics/population";
 import { classificationChart, cumulativeChart, populationReport, volumeChart, type ChartData } from "../analytics/series";
 import { getActiveJournal } from "../database/active-journal";
-import { EmptyState, ScreenContainer, ScreenHeader, SectionCard, SegmentedSelector } from "../design-system/components";
+import { EmptyState, PrimaryButton, ScreenContainer, ScreenHeader, SearchField, SectionCard, SegmentedSelector } from "../design-system/components";
 import { SupportingText } from "../design-system/text";
 import { subscribeJournalChanges } from "../domain/analytics-contract";
 import { ChartFigure } from "../charts/ChartFigure";
@@ -96,24 +97,46 @@ export function AnalyticsPanel(props: {
 }
 
 export function FinanceTrackerScreen() {
-  const [message, setMessage] = useState(() => getActiveJournal() ? "Reading local finance rows." : "The private database is not open. No finance sample is shown.");
-  useEffect(() => {
+  const [message, setMessage] = useState(() => getActiveJournal() ? "Finance Tracker starts empty." : "The private database is not open. No finance sample is shown.");
+  const [chart, setChart] = useState<ChartData | null>(null);
+  const [name, setName] = useState("");
+  const [currency, setCurrency] = useState("");
+  const [opening, setOpening] = useState("");
+  async function reload() {
     const connection = getActiveJournal();
     if (!connection) return;
-    void (async () => {
-      const accounts = await connection.get<{ count: number }>("SELECT COUNT(*) AS count FROM finance_accounts");
-      const incomes = await connection.get<{ count: number }>("SELECT COUNT(*) AS count FROM finance_incomes");
-      const expenses = await connection.get<{ count: number }>("SELECT COUNT(*) AS count FROM finance_expenses");
-      const count = Number(accounts?.count ?? 0) + Number(incomes?.count ?? 0) + Number(expenses?.count ?? 0);
-      setMessage(count === 0
-        ? "Finance Tracker has no rows. Total Balance stays empty. It is not a trading curve, and no currency is invented."
-        : `${Number(accounts?.count ?? 0)} finance accounts, ${Number(incomes?.count ?? 0)} incomes, ${Number(expenses?.count ?? 0)} expenses. Current Balance (RJAH) is not calculated: the dollar format is display only and no currency is stored.`);
-    })();
+    const balances = await loadFinanceBalances(connection);
+    setChart(financeSeries(balances));
+    setMessage(balances.length === 0 ? "No finance account yet. A balance is calculated only after you enter one." : "Balance uses entered operations. Trading Net PnL is not included.");
+  }
+  useEffect(() => {
+    // The finance chart reads SQLite when the screen opens and after a committed change.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    void reload();
+    return subscribeJournalChanges(() => { void reload(); });
   }, []);
+  async function create() {
+    const connection = getActiveJournal();
+    if (!connection) return;
+    try {
+      const { createFinanceAccount } = await import("../domain/finance-repository");
+      await createFinanceAccount(connection, { name, currency, initialAmount: opening });
+      setName("");
+      setOpening("");
+      await reload();
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "The finance account was not saved.");
+    }
+  }
   return (
     <ScreenContainer edges={["top", "bottom", "left", "right"]}>
       <ScreenHeader title="Finance Tracker" subtitle="Personal finance stays separate from trading results." />
       <EmptyState title="Total Balance" message={message} />
+      <SearchField accessibilityLabel="Finance account name" onChangeText={setName} placeholder="Account name" value={name} />
+      <SearchField accessibilityLabel="Finance currency" onChangeText={setCurrency} placeholder="Currency code" value={currency} />
+      <SearchField accessibilityLabel="Opening balance" onChangeText={setOpening} placeholder="Opening balance, optional" value={opening} />
+      <PrimaryButton label="Save finance account" onPress={() => { void create(); }} />
+      {chart ? <ChartFigure title="Finance balance" data={chart} kind="bar" /> : null}
     </ScreenContainer>
   );
 }
@@ -143,7 +166,7 @@ export function BiasReviewScreen() {
   }, []);
   return (
     <ScreenContainer edges={["top", "bottom", "left", "right"]}>
-      <ScreenHeader title="Bias Review" subtitle="The bias relation is counted on its own. Psychology and feedback stay for a later prompt." />
+      <ScreenHeader title="Bias Review" subtitle="The catalog is a static taxonomy. A trade has a bias only when you mark one. A loss does not assign a bias." />
       {data ? <ChartFigure title="Bias relation" data={data} kind="bar" /> : <EmptyState title={ready ? "No bias rows" : "Reading bias rows"} message="Nothing is inferred from profit or loss." />}
     </ScreenContainer>
   );

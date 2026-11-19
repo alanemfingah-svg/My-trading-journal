@@ -64,6 +64,7 @@ export async function loadFacts(connection: SqlConnection, query: FactQuery = {}
             trades.model AS model_id, models.model AS model_label, trades.session AS session_id, market_sessions.session AS session_label,
             trades.entry_timeframe AS timeframe_id, time_frames.timeframe AS timeframe_label, trades.position AS position,
             trades.type_of_trade AS type_of_trade, trades.order_type AS order_type, trades.trade AS title,
+            trades.news_impact AS news_id,
             trades.gross_pnl AS gross, trades.fees AS fees, trades.actual_rr_achieved_w_1_l_1_be_0 AS marker,
             trades.max_rr_reached AS max_rr, trades.entry_exit_date AS entry, backtest_trade_link.run_id AS run_id,
             backtest_trade_inputs.result_currency AS currency, backtest_run.phase AS phase, backtest_run.snapshot_sha256 AS snapshot
@@ -80,6 +81,9 @@ export async function loadFacts(connection: SqlConnection, query: FactQuery = {}
      ORDER BY trades.id`,
     params,
   );
+  const typeLabels = new Map((await connection.all<{ id: string; label: string | null }>("SELECT id, trade_type AS label FROM types_of_trades")).map((row) => [row.id, row.label]));
+  const orderLabels = new Map((await connection.all<{ id: string; label: string | null }>("SELECT id, type AS label FROM trading_order_types")).map((row) => [row.id, row.label]));
+  const newsLabels = new Map((await connection.all<{ id: string; label: string | null }>("SELECT id, level AS label FROM news_impact")).map((row) => [row.id, row.label]));
   const facts: TradeFact[] = [];
   const seen = new Set<string>();
   for (const row of rows) {
@@ -106,7 +110,11 @@ export async function loadFacts(connection: SqlConnection, query: FactQuery = {}
       timeframeLabel: row.timeframe_label === null ? null : String(row.timeframe_label),
       position: row.position === null ? null : String(row.position),
       typeOfTradeId: row.type_of_trade === null ? null : String(row.type_of_trade),
+      typeOfTradeLabel: row.type_of_trade === null ? null : typeLabels.get(String(row.type_of_trade)) ?? null,
       orderTypeId: row.order_type === null ? null : String(row.order_type),
+      orderTypeLabel: row.order_type === null ? null : orderLabels.get(String(row.order_type)) ?? null,
+      newsImpactId: row.news_id === null ? null : String(row.news_id),
+      newsLabel: row.news_id === null ? null : newsLabels.get(String(row.news_id)) ?? null,
       title: row.title === null ? null : String(row.title),
       grossPnl: row.gross === null ? null : String(row.gross),
       fees: row.fees === null ? null : String(row.fees),
