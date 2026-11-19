@@ -7,12 +7,16 @@ import { describe, expect, it } from "vitest";
 import { openNodeFileDatabase } from "../database/node-connection";
 import { initializeFoundation } from "../database/open-journal";
 import { createFinanceAccount } from "../domain/finance-repository";
+import { Decimal } from "decimal.js";
+
+import { canonicalize } from "../calculations/decimal";
 import { chartCacheKey, factsForChart, financeSeries, loadFinanceBalances } from "./chart-query";
 import { createLoadGate } from "./load-gate";
 import { loadFacts } from "./load-facts";
-import { chartsAffectedBy } from "./map-source-chart";
+import { chartsAffectedBy, type ChartSourceSpec } from "./map-source-chart";
+import { calendarBucket } from "./periods";
 import { originOf, selectPopulation, type TradeFact } from "./population";
-import { chartFromFacts } from "./series";
+import { chartFromFacts, type ChartMemberships } from "./series";
 import { SOURCE_CHARTS } from "./source-registry";
 
 function fact(patch: Partial<TradeFact> & Pick<TradeFact, "id">): TradeFact {
@@ -79,6 +83,121 @@ const memberships = {
   tp: new Map([["win", [{ id: "p1", label: "Fixed" }]]]),
 };
 
+const financeFixture = [
+  { id: "cash", label: "Cash", currency: "USD", balance: "60", reason: "" },
+  { id: "blank", label: "Blank", currency: null, balance: null, reason: "no currency" },
+];
+
+function bucketOf(fact: TradeFact, chart: ChartSourceSpec): { id: string; label: string } | null {
+  if (chart.localGroup === "day" || chart.localGroup === "week" || chart.localGroup === "month") {
+    const bucket = calendarBucket(fact.entryStart, chart.localGroup);
+    return bucket ? { id: bucket, label: bucket } : null;
+  }
+  if (chart.localGroup === "weekday") {
+    const day = fact.entryStart?.slice(0, 10) ?? "";
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) return null;
+    const date = new Date(`${day}T00:00:00Z`);
+    const names = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    return { id: String(date.getUTCDay()), label: names[date.getUTCDay()] ?? day };
+  }
+  if (chart.localGroup === "hour") {
+    if (!fact.entryStart?.includes("T")) return null;
+    const hour = fact.entryStart.slice(11, 13);
+    return /^\d{2}$/.test(hour) ? { id: hour, label: `${hour}:00` } : null;
+  }
+  if (chart.localGroup === "news") return fact.newsImpactId ? { id: fact.newsImpactId, label: fact.newsLabel ?? fact.newsImpactId } : null;
+  const multi = ["confluence", "key-level", "entry-signal", "market-condition", "sl", "tp"] as const;
+  if (multi.includes(chart.localGroup as (typeof multi)[number])) return null;
+  const fields = {
+    account: [fact.accountId, fact.accountLabel, "No account"],
+    model: [fact.modelId, fact.modelLabel, "No model"],
+    symbol: [fact.symbolId, fact.symbolLabel, "No symbol"],
+    session: [fact.sessionId, fact.sessionLabel, "No session"],
+    timeframe: [fact.timeframeId, fact.timeframeLabel, "No timeframe"],
+    position: [fact.position, fact.position, "No position"],
+    "trade-type": [fact.typeOfTradeId, fact.typeOfTradeLabel, "No type"],
+    "order-type": [fact.orderTypeId, fact.orderTypeLabel, "No order type"],
+    title: [fact.id, fact.title, "Untitled"],
+  } as const;
+  const field = fields[chart.localGroup as keyof typeof fields];
+  if (!field) return null;
+  return { id: field[0] ?? "unset", label: field[1] ?? field[0] ?? field[2] };
+}
+
+function measureOf(facts: readonly TradeFact[], chart: ChartSourceSpec): { value: string | null; currency: string | null } {
+  if (chart.localMeasure === "count") return { value: String(facts.length), currency: null };
+  if (chart.localMeasure === "win-rate") {
+    const classified = facts.filter((fact) => fact.status === "Closed" && fact.actualRr !== null && fact.actualRr !== "0");
+    if (classified.length === 0) return { value: null, currency: null };
+    const wins = classified.filter((fact) => Number(fact.actualRr) > 0).length;
+    const scale = new Decimal(10).pow(chart.roundDigits ?? 3);
+    const value = canonicalize(new Decimal(wins).dividedBy(classified.length).times(scale).toDecimalPlaces(0, Decimal.ROUND_HALF_UP).dividedBy(scale));
+    return { value, currency: null };
+  }
+  if (chart.localMeasure === "net") {
+    const closed = facts.filter((fact) => fact.status === "Closed" && fact.netPnl !== null);
+    const labeled = [...new Set(closed.flatMap((fact) => fact.currency ? [fact.currency] : []))];
+    const unlabeled = closed.some((fact) => !fact.currency);
+    if (closed.length === 0 || labeled.length > 1 || (labeled.length === 1 && unlabeled)) return { value: null, currency: null };
+    const value = canonicalize(closed.reduce((total, fact) => total.plus(fact.netPnl ?? "0"), new Decimal(0)));
+    return { value, currency: labeled[0] ?? null };
+  }
+  const field = chart.localMeasure === "marker-sum" ? "actualRr" : "maxRr";
+  const present = facts.flatMap((fact) => fact[field] ? [fact[field]] : []);
+  if (present.length === 0) return { value: null, currency: null };
+  return { value: canonicalize(present.reduce((total, value) => total.plus(value), new Decimal(0))), currency: null };
+}
+
+function expectedSeries(chart: ChartSourceSpec, rows: readonly TradeFact[], links: ChartMemberships) {
+  if (chart.localMeasure === "finance-balance") {
+    return financeSeries(financeFixture).series.map((series) => ({
+      id: series.id,
+      points: series.points.map((point) => [point.label, point.value, point.currency] as const),
+    }));
+  }
+  const multi = links[chart.localGroup as keyof ChartMemberships];
+  const cells = new Map<string, { stack: string; label: string; facts: TradeFact[] }>();
+  for (const fact of rows) {
+    const groups = multi ? (multi.get(fact.id) ?? []) : [bucketOf(fact, chart)].flatMap((group) => group ? [group] : []);
+    for (const group of groups) {
+      const stack = chart.stackProperty === "Dj<V" ? fact.accountId ?? "unset" : "all";
+      const key = `${stack}\u0000${group.id}`;
+      const current = cells.get(key) ?? { stack, label: group.label, facts: [] };
+      if (!current.facts.some((item) => item.id === fact.id)) current.facts.push(fact);
+      cells.set(key, current);
+    }
+  }
+  const series = new Map<string, { id: string; points: { label: string; value: string | null; currency: string | null }[] }>();
+  for (const cell of cells.values()) {
+    const measured = measureOf(cell.facts, chart);
+    const current = series.get(cell.stack) ?? { id: cell.stack, points: [] };
+    current.points.push({ label: cell.label, value: measured.value, currency: measured.currency });
+    series.set(cell.stack, current);
+  }
+  return [...series.values()].map((item) => {
+    const points = item.points.slice().sort((left, right) => left.label.localeCompare(right.label));
+    if (!(chart.cumulative && chart.localMeasure === "net" && chart.localGroup === "day")) {
+      return { id: item.id, points: points.map((point) => [point.label, point.value, point.currency] as const) };
+    }
+    let running = new Decimal(0);
+    let seen: string | null | undefined;
+    let blocked = false;
+    return {
+      id: item.id,
+      points: points.map((point) => {
+        if (blocked || point.value === null) return [point.label, blocked && point.value !== null ? null : point.value, point.currency] as const;
+        if (seen === undefined) seen = point.currency;
+        else if (seen !== point.currency) {
+          blocked = true;
+          return [point.label, null, point.currency] as const;
+        }
+        running = running.plus(point.value);
+        return [point.label, canonicalize(running), point.currency] as const;
+      }),
+    };
+  });
+}
+
 function pointsOf(id: string, scope: { accountId?: string } = {}) {
   const chart = SOURCE_CHARTS.find((item) => item.id === id);
   if (!chart) throw new Error(id);
@@ -98,8 +217,13 @@ describe("each source chart", () => {
     for (const chart of SOURCE_CHARTS) {
       const facts = factsForChart(selectPopulation(liveFacts, "live"), chart);
       const data = chart.localMeasure === "finance-balance"
-        ? financeSeries([{ id: "cash", label: "Cash", currency: "USD", balance: "60", reason: "" }, { id: "blank", label: "Blank", currency: null, balance: null, reason: "no currency" }])
+        ? financeSeries(financeFixture)
         : chartFromFacts(facts, chart, memberships);
+      const actual = data.series.map((series) => ({
+        id: series.id,
+        points: series.points.map((point) => [point.label, point.value, point.currency] as const),
+      }));
+      expect(actual).toEqual(expectedSeries(chart, facts, memberships));
       expect(data.message.length).toBeGreaterThan(0);
       const numeric = data.series.some((series) => series.points.some((point) => point.value !== null));
       if (!numeric) blocked.push(`${chart.id} ${chart.name} ${chart.localGroup} ${chart.localMeasure}`);

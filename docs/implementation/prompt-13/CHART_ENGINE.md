@@ -10,7 +10,7 @@ Net PnL is still Gross minus Fees, and only when both operands exist. Amounts wi
 
 Money is not summed with SQLite `SUM`, because that uses binary floating point. The decimal sum stays in `decimal.js`. `loadFacts` selects only the columns a chart needs and does not read the formula cache.
 
-Screens that show source charts subscribe to journal changes. A newer load replaces an older one. Closing the database and opening it again rebuilds the chart from the stored trades.
+`src/analytics/chart-matrix.test.ts` compares every source id with an expected series for one synthetic fixture, and also checks the cumulative, week, month, position, and account win-rate figures by hand. Screens that show source charts subscribe to journal changes. A newer load replaces an older one. Closing the database and opening it again rebuilds the chart from the stored trades.
 
 `~DIU` is not a measure or a group on any of the 75 charts. It stays blocked in the formula engine and does not become a number.
 
