@@ -2,6 +2,8 @@ import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
 import { openNodeFileDatabase } from "../database/node-connection";
@@ -16,8 +18,9 @@ import { loadFacts } from "./load-facts";
 import { chartsAffectedBy, type ChartSourceSpec } from "./map-source-chart";
 import { calendarBucket } from "./periods";
 import { originOf, selectPopulation, type TradeFact } from "./population";
+import { ChartFigure } from "../charts/ChartFigure";
+import { ThemeProvider } from "../design-system/theme";
 import { chartFromFacts, type ChartData, type ChartMemberships } from "./series";
-import { barBoxes, chartSummary, donutArcs, linePoints } from "../charts/layout";
 import { SOURCE_CHARTS } from "./source-registry";
 
 function fact(patch: Partial<TradeFact> & Pick<TradeFact, "id">): TradeFact {
@@ -199,30 +202,55 @@ function expectedSeries(chart: ChartSourceSpec, rows: readonly TradeFact[], link
   });
 }
 
-function assertRendered(chart: ChartSourceSpec, data: ChartData): void {
+function tagCount(html: string, tag: string): number {
+  return html.match(new RegExp(`<${tag}\\b`, "g"))?.length ?? 0;
+}
+
+function arcCount(html: string): number {
+  return (html.match(/<path\b[^>]*>/g) ?? []).filter((path) => /\sd="[^"]*\sA\s/.test(path)).length;
+}
+
+function mounted(chart: ChartSourceSpec, data: ChartData): string {
+  return renderToStaticMarkup(createElement(ThemeProvider, null, createElement(ChartFigure, {
+    title: chart.name ?? chart.id,
+    data,
+    kind: chart.renderer === "line" ? "line" : chart.renderer === "donut" ? "donut" : "bar",
+  })));
+}
+
+function assertMounted(chart: ChartSourceSpec, data: ChartData): "marks" | "empty" | "zero" {
+  const html = mounted(chart, data);
   const points = data.series.flatMap((series) => series.points);
+  const rects = tagCount(html, "rect");
+  const circles = tagCount(html, "circle");
+  const arcs = arcCount(html);
+  const shapes = rects + circles + arcs + tagCount(html, "svg");
   if (data.status === "empty" || data.status === "unavailable" || data.status === "invalid" || points.length === 0) {
-    expect(data.message.length).toBeGreaterThan(0);
-    expect(chartSummary(chart.name ?? chart.id, [])).toContain("No values");
-    return;
+    expect(html, chart.id).toContain(data.message);
+    expect(shapes, chart.id).toBe(0);
+    return "empty";
   }
+  expect(html, chart.id).toContain(chart.name ?? chart.id);
   const visible = chart.renderer === "line" ? points.slice(-16) : points.slice(0, 16);
   if (chart.renderer === "donut") {
-    const arcs = donutArcs(visible);
     const positive = visible.filter((point) => point.value !== null && Number(point.value) > 0);
-    expect(arcs.map((arc) => arc.value)).toEqual(positive.map((point) => point.value));
-    if (arcs.length > 0) expect(arcs[arcs.length - 1]?.end).toBeCloseTo(1);
-    return;
+    expect(arcs, `${chart.id} ${chart.name}`).toBe(positive.length);
+    expect(rects, chart.id).toBe(0);
+    expect(circles, chart.id).toBe(0);
+    return positive.length > 0 ? "marks" : "zero";
   }
   if (chart.renderer === "line") {
-    expect(linePoints(visible, 320, 180).map((point) => point.value)).toEqual(visible.flatMap((point) => point.value === null ? [] : [point.value]));
-    return;
+    const drawn = visible.filter((point) => point.value !== null && Number.isFinite(Number(point.value)));
+    expect(circles, `${chart.id} ${chart.name}`).toBe(drawn.length);
+    expect(rects, chart.id).toBe(0);
+    expect(arcs, chart.id).toBe(0);
+    return drawn.length > 0 ? "marks" : "zero";
   }
-  const boxes = barBoxes(visible, 320, 180);
-  expect(boxes.map((box) => box.value)).toEqual(visible.map((point) => point.value));
-  for (const box of boxes) {
-    if (box.value !== null && Number(box.value) !== 0) expect(box.height).toBeGreaterThan(0);
-  }
+  const bars = visible.filter((point) => point.value !== null && Number(point.value) !== 0);
+  expect(rects, `${chart.id} ${chart.name} ${visible.map((point) => String(point.value)).join(",")}`).toBe(bars.length);
+  expect(circles, chart.id).toBe(0);
+  expect(arcs, chart.id).toBe(0);
+  return bars.length > 0 ? "marks" : "zero";
 }
 
 function pointsOf(id: string, scope: { accountId?: string } = {}) {
@@ -272,6 +300,7 @@ describe("each source chart", () => {
       bar: 55,
     });
     const blocked: string[] = [];
+    const withoutMarks: string[] = [];
     for (const chart of SOURCE_CHARTS) {
       const facts = factsForChart(selectPopulation(liveFacts, "live"), chart);
       const data = chart.localMeasure === "finance-balance"
@@ -282,7 +311,10 @@ describe("each source chart", () => {
         points: series.points.map((point) => [point.label, point.value, point.currency] as const),
       }));
       expect(actual).toEqual(expectedSeries(chart, facts, memberships));
-      assertRendered(chart, data);
+      const mountedKind = assertMounted(chart, data);
+      if (mountedKind !== "marks") withoutMarks.push(`${chart.id} ${chart.name} ${chart.renderer}`);
+      const empty = chart.localMeasure === "finance-balance" ? financeSeries([]) : chartFromFacts([], chart, memberships);
+      expect(assertMounted(chart, empty)).toBe("empty");
       expect(data.message.length).toBeGreaterThan(0);
       const numeric = data.series.some((series) => series.points.some((point) => point.value !== null));
       if (!numeric) blocked.push(`${chart.id} ${chart.name} ${chart.localGroup} ${chart.localMeasure}`);
@@ -293,6 +325,7 @@ describe("each source chart", () => {
       }
     }
     expect(blocked).toEqual([]);
+    expect(withoutMarks).toEqual(["70732844-b64c-8362-8079-08b7041fffd4 Hours P/L bar"]);
     expect(pointsOf("e0d32844-b64c-822d-aca6-08f51284e2fd")).toEqual([
       { id: "desk", points: [["2026-01-05", "9", null], ["2026-01-06", "9", null], ["2026-01-12", "12", null]] },
       { id: "other", points: [["2026-02-03", "20", "EUR"]] },
@@ -333,7 +366,7 @@ describe("each source chart", () => {
       const finance = await loadFinanceBalances(connection);
       return SOURCE_CHARTS.map((chart) => {
         const data = chart.localMeasure === "finance-balance" ? financeSeries(finance) : chartFromFacts(factsForChart(facts, chart), chart);
-        assertRendered(chart, data);
+        assertMounted(chart, data);
         return {
           id: chart.id,
           measure: chart.localMeasure,
@@ -384,7 +417,7 @@ describe("each source chart", () => {
     const finance = await loadFinanceBalances(reopened);
     const again = SOURCE_CHARTS.map((chart) => {
       const data = chart.localMeasure === "finance-balance" ? financeSeries(finance) : chartFromFacts(factsForChart(facts, chart), chart);
-      assertRendered(chart, data);
+      assertMounted(chart, data);
       return data.series.flatMap((series) => series.points.map((point) => point.value));
     });
     expect(again).toEqual(edited.map((chart) => chart.points));
