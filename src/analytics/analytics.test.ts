@@ -84,6 +84,10 @@ describe("source chart registry", () => {
     expect(SOURCE_CHARTS.filter((chart) => chart.status === "unavailable")).toHaveLength(0);
     expect(SOURCE_CHARTS.every((chart) => chart.localGroup !== "none" && chart.localMeasure !== "none" && chart.renderer !== "none")).toBe(true);
     expect(SOURCE_CHARTS.every((chart, index) => chart.reason.length > 0 && JSON.stringify(chart) === JSON.stringify(mapSourceChart(charts[index]!)))).toBe(true);
+    expect(SOURCE_CHARTS.filter((chart) => chart.name === "Weekly" || chart.name === "Weekly P/L").every((chart) => chart.localGroup === "week")).toBe(true);
+    expect(SOURCE_CHARTS.filter((chart) => chart.name === "Monthly" || chart.name === "Monthly P/L").every((chart) => chart.localGroup === "month")).toBe(true);
+    expect(SOURCE_CHARTS.filter((chart) => chart.localGroup === "week")).toHaveLength(3);
+    expect(SOURCE_CHARTS.filter((chart) => chart.localGroup === "month")).toHaveLength(2);
   });
 });
 
@@ -153,6 +157,17 @@ describe("financial metrics", () => {
     ], { id: "net", name: "Net", localGroup: "account", localMeasure: "net", stackProperty: null, cumulative: false, renderer: "bar" });
     expect(chart.status).toBe("unavailable");
     expect(chart.series[0]?.points[0]?.value).toBeNull();
+    const unlabeled = chartFromFacts([
+      fact({ id: "plain-a", accountId: "desk", accountLabel: "Desk", netPnl: "2", grossPnl: "3", fees: "1", currency: null }),
+      fact({ id: "plain-b", accountId: "desk", accountLabel: "Desk", netPnl: "4", grossPnl: "4", fees: "0", currency: null }),
+    ], { id: "net", name: "Net", localGroup: "account", localMeasure: "net", stackProperty: null, cumulative: false, renderer: "bar" });
+    expect(unlabeled.series[0]?.points[0]?.value).toBe("6");
+    expect(unlabeled.series[0]?.points[0]?.currency).toBeNull();
+    const mixedBlank = chartFromFacts([
+      fact({ id: "plain", accountId: "desk", accountLabel: "Desk", netPnl: "2", grossPnl: "2", fees: "0", currency: null }),
+      fact({ id: "coded", accountId: "desk", accountLabel: "Desk", netPnl: "4", grossPnl: "4", fees: "0", currency: "EUR" }),
+    ], { id: "net", name: "Net", localGroup: "account", localMeasure: "net", stackProperty: null, cumulative: false, renderer: "bar" });
+    expect(mixedBlank.series[0]?.points[0]?.value).toBeNull();
     const split = chartFromFacts([
       fact({ id: "a", accountId: "desk", accountLabel: "Desk", netPnl: "2", grossPnl: "2", fees: "0", currency: "USD" }),
       fact({ id: "b", accountId: "other", accountLabel: "Other", netPnl: "4", grossPnl: "4", fees: "0", currency: "USD" }),

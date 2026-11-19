@@ -1,9 +1,11 @@
 import { router } from "expo-router";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 
 import { financeSeries, loadFinanceBalances } from "../analytics/chart-query";
+import { ContextualSourceCharts } from "./source-charts";
 import { loadFacts } from "../analytics/load-facts";
+import { createLoadGate } from "../analytics/load-gate";
 import { scopeFacts, selectPopulation, type Population } from "../analytics/population";
 import { classificationChart, cumulativeChart, populationReport, volumeChart, type ChartData } from "../analytics/series";
 import { getActiveJournal } from "../database/active-journal";
@@ -42,9 +44,12 @@ export function AnalyticsPanel(props: {
   const [volume, setVolume] = useState<ChartData | null>(null);
   const [cumulative, setCumulative] = useState<ChartData | null>(null);
   const [lines, setLines] = useState<string[]>([]);
+  const gate = useRef(createLoadGate());
   const load = useCallback(async () => {
+    const token = gate.current.start();
     const connection = getActiveJournal();
     if (!connection) {
+      if (!gate.current.isCurrent(token)) return;
       setLines(["The private database is not open. No sample results are shown."]);
       setClassification(null);
       setVolume(null);
@@ -59,6 +64,7 @@ export function AnalyticsPanel(props: {
       runId: props.runId,
       phase: props.phase,
     });
+    if (!gate.current.isCurrent(token)) return;
     const report = populationReport(facts);
     setLines([
       `${report.trades} trades. Open ${report.open}. Closed ${report.closed}.`,
@@ -73,8 +79,6 @@ export function AnalyticsPanel(props: {
     setCumulative(cumulativeChart(facts));
   }, [population, props.accountId, props.modelId, props.phase, props.runId, props.sessionId, props.symbolId]);
   useEffect(() => {
-    // The figures are loaded from the local database when the population changes.
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     void load();
     return subscribeJournalChanges(() => {
       void load();
@@ -137,6 +141,7 @@ export function FinanceTrackerScreen() {
       <SearchField accessibilityLabel="Opening balance" onChangeText={setOpening} placeholder="Opening balance, optional" value={opening} />
       <PrimaryButton label="Save finance account" onPress={() => { void create(); }} />
       {chart ? <ChartFigure title="Finance balance" data={chart} kind="bar" /> : null}
+      <ContextualSourceCharts title="Source Total Balance" population="live" groups={["finance-account"]} />
     </ScreenContainer>
   );
 }
