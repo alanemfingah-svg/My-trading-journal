@@ -271,3 +271,28 @@ INSERT OR IGNORE INTO mistake_catalog (id, name, category) VALUES
   ('mistake-stop', 'Stop moved without reason', 'risk'),
   ('mistake-plan', 'No plan', 'process');
 `;
+
+export const TAG_MIGRATION_VERSION = "008_self_report_tags";
+
+export const TAG_MIGRATION_SQL = `
+CREATE TABLE IF NOT EXISTS self_report_tag (
+  id TEXT PRIMARY KEY NOT NULL,
+  name TEXT NOT NULL UNIQUE,
+  enabled INTEGER NOT NULL DEFAULT 1,
+  custom INTEGER NOT NULL DEFAULT 0
+);
+
+INSERT OR IGNORE INTO self_report_tag (id, name, custom) VALUES
+  ('tag-calm', 'Calm', 0),
+  ('tag-focused', 'Focused', 0),
+  ('tag-confident', 'Confident', 0),
+  ('tag-neutral', 'Neutral', 0),
+  ('tag-anxious', 'Anxious', 0),
+  ('tag-fearful', 'Fearful', 0),
+  ('tag-greedy', 'Greedy', 0),
+  ('tag-frustrated', 'Frustrated', 0),
+  ('tag-impatient', 'Impatient', 0),
+  ('tag-overconfident', 'Overconfident', 0),
+  ('tag-distracted', 'Distracted', 0),
+  ('tag-tired', 'Tired', 0);
+`;

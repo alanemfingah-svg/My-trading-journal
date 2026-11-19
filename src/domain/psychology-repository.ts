@@ -1,7 +1,7 @@
 import type { SqlConnection } from "../database/types";
 import { publishJournalChange } from "./analytics-contract";
 import { recordChange } from "./change-log";
-import { reviewHasContent, type DecisionDocument } from "./psychology";
+import { normalizeDecisionDocument, reviewHasContent, type DecisionDocument } from "./psychology";
 
 export async function saveDecisionReview(connection: SqlConnection, tradeId: string, document: DecisionDocument, lesson: string): Promise<void> {
   const existing = await connection.get<{ id: string }>("SELECT id FROM decision_review WHERE trade_id = ?", [tradeId]);
@@ -70,5 +70,43 @@ export async function readDecisionReview(connection: SqlConnection, tradeId: str
     [tradeId],
   );
   if (!row?.document_json) return null;
-  return { document: JSON.parse(row.document_json) as DecisionDocument, lesson: row.lesson_learned ?? "" };
+  return { document: normalizeDecisionDocument(JSON.parse(row.document_json)), lesson: row.lesson_learned ?? "" };
+}
+
+export async function listSelfReportTags(connection: SqlConnection): Promise<{ id: string; name: string; enabled: boolean; custom: boolean }[]> {
+  const rows = await connection.all<{ id: string; name: string; enabled: number; custom: number }>(
+    "SELECT id, name, enabled, custom FROM self_report_tag ORDER BY custom, name",
+  );
+  return rows.map((row) => ({ id: row.id, name: row.name, enabled: row.enabled === 1, custom: row.custom === 1 }));
+}
+
+export async function addCustomTag(connection: SqlConnection, name: string): Promise<void> {
+  const trimmed = name.trim();
+  if (!trimmed) throw new Error("A tag needs a name.");
+  const existing = await connection.get<{ id: string }>("SELECT id FROM self_report_tag WHERE lower(name) = lower(?)", [trimmed]);
+  if (existing) throw new Error("That tag already exists.");
+  const id = crypto.randomUUID();
+  await connection.exec("BEGIN IMMEDIATE");
+  try {
+    await connection.run("INSERT INTO self_report_tag (id, name, enabled, custom) VALUES (?, ?, 1, 1)", [id, trimmed]);
+    await recordChange(connection, { entity: "self_report_tag", entityId: id, operation: "create", payload: { name: trimmed } });
+    await connection.exec("COMMIT");
+  } catch (error) {
+    await connection.exec("ROLLBACK");
+    throw error;
+  }
+  publishJournalChange({ type: "record.created", table: "self_report_tag", id });
+}
+
+export async function setTagEnabled(connection: SqlConnection, id: string, enabled: boolean): Promise<void> {
+  await connection.exec("BEGIN IMMEDIATE");
+  try {
+    await connection.run("UPDATE self_report_tag SET enabled = ? WHERE id = ?", [enabled ? 1 : 0, id]);
+    await recordChange(connection, { entity: "self_report_tag", entityId: id, operation: "update", payload: { enabled } });
+    await connection.exec("COMMIT");
+  } catch (error) {
+    await connection.exec("ROLLBACK");
+    throw error;
+  }
+  publishJournalChange({ type: "record.updated", table: "self_report_tag", id });
 }
