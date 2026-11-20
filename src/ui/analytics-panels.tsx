@@ -106,12 +106,20 @@ export function FinanceTrackerScreen() {
   const [name, setName] = useState("");
   const [currency, setCurrency] = useState("");
   const [opening, setOpening] = useState("");
+  const [movementName, setMovementName] = useState("");
+  const [movementAmount, setMovementAmount] = useState("");
+  const [movementDate, setMovementDate] = useState("");
+  const [ledger, setLedger] = useState<string[]>([]);
   async function reload() {
     const connection = getActiveJournal();
     if (!connection) return;
     const balances = await loadFinanceBalances(connection);
     setChart(financeSeries(balances));
-    setMessage(balances.length === 0 ? "No finance account yet. A balance is calculated only after you enter one." : "Balance uses entered operations. Trading Net PnL is not included.");
+    const { listFinanceLedger } = await import("../domain/finance-repository");
+    const rows = await listFinanceLedger(connection);
+    setLedger(rows.map((row) => `${row.date} ${row.kind} ${row.name} ${row.amount}`));
+    const currencies = new Set(balances.map((item) => item.currency).filter((item): item is string => Boolean(item)));
+    setMessage(balances.length === 0 ? "No finance account yet. A balance is calculated only after you enter one." : currencies.size > 1 ? "Balances stay in their own currency. They are not added together." : "Balance uses entered operations. Trading Net PnL is not included.");
   }
   useEffect(() => {
     // The finance chart reads SQLite when the screen opens and after a committed change.
@@ -132,6 +140,25 @@ export function FinanceTrackerScreen() {
       setMessage(error instanceof Error ? error.message : "The finance account was not saved.");
     }
   }
+  async function recordExpense() {
+    const connection = getActiveJournal();
+    if (!connection) return;
+    try {
+      const { addFinanceMovement } = await import("../domain/finance-repository");
+      const balances = await loadFinanceBalances(connection);
+      const account = balances.find((item) => item.label === name) ?? balances[0];
+      if (!account) {
+        setMessage("Create a finance account before recording an operation.");
+        return;
+      }
+      await addFinanceMovement(connection, { kind: "expense", accountId: account.id, amount: movementAmount, name: movementName, date: movementDate });
+      setMovementName("");
+      setMovementAmount("");
+      await reload();
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : "The operation was not saved.");
+    }
+  }
   return (
     <ScreenContainer edges={["top", "bottom", "left", "right"]}>
       <ScreenHeader title="Finance Tracker" subtitle="Personal finance stays separate from trading results." />
@@ -140,6 +167,11 @@ export function FinanceTrackerScreen() {
       <SearchField accessibilityLabel="Finance currency" onChangeText={setCurrency} placeholder="Currency code" value={currency} />
       <SearchField accessibilityLabel="Opening balance" onChangeText={setOpening} placeholder="Opening balance, optional" value={opening} />
       <PrimaryButton label="Save finance account" onPress={() => { void create(); }} />
+      <SearchField accessibilityLabel="Movement description" onChangeText={setMovementName} placeholder="Income, expense, or transfer description" value={movementName} />
+      <SearchField accessibilityLabel="Movement amount" onChangeText={setMovementAmount} placeholder="Amount" value={movementAmount} />
+      <SearchField accessibilityLabel="Movement date" onChangeText={setMovementDate} placeholder="Date YYYY-MM-DD" value={movementDate} />
+      <PrimaryButton label="Save expense" onPress={() => { void recordExpense(); }} />
+      {ledger.map((line) => <SupportingText key={line}>{line}</SupportingText>)}
       {chart ? <ChartFigure title="Finance balance" data={chart} kind="bar" /> : null}
       <ContextualSourceCharts title="Source Total Balance" population="live" groups={["finance-account"]} />
     </ScreenContainer>

@@ -1,0 +1,62 @@
+name: Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - cursor/journal-finalization-310c
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Install Android SDK
+        run: |
+          set -euo pipefail
+          SDK="$RUNNER_TEMP/android-sdk"
+          mkdir -p "$SDK/cmdline-tools"
+          curl -fsSL -o "$RUNNER_TEMP/cmdtools.zip" https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+          unzip -q "$RUNNER_TEMP/cmdtools.zip" -d "$SDK/cmdline-tools"
+          mv "$SDK/cmdline-tools/cmdline-tools" "$SDK/cmdline-tools/latest"
+          export ANDROID_HOME="$SDK"
+          yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-35" "build-tools;35.0.0" "ndk;27.1.12297006"
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+      - run: npm ci
+      - name: Create a release keystore outside the repository
+        run: |
+          set -euo pipefail
+          umask 077
+          mkdir -p "$RUNNER_TEMP/signing"
+          STORE_PASS="$(openssl rand -hex 24)"
+          export STORE_PASS
+          KEYSTORE="$RUNNER_TEMP/signing/tmj-release.jks"
+          keytool -genkeypair -keystore "$KEYSTORE" -storepass:env STORE_PASS -keypass:env STORE_PASS -alias tmj -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Traders Master Journal, OU=Private, O=AI Digital Products, C=US"
+          printf '%s\n' "$STORE_PASS" > "$RUNNER_TEMP/signing/store-pass.txt"
+          chmod 600 "$KEYSTORE" "$RUNNER_TEMP/signing/store-pass.txt"
+          echo "TMJ_KEYSTORE=$KEYSTORE" >> "$GITHUB_ENV"
+          echo "STORE_PASS=$STORE_PASS" >> "$GITHUB_ENV"
+      - name: Build the signed APK
+        run: bash scripts/android-release.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: traders-journal-apk
+          path: android/app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: traders-journal-signing-material
+          path: ${{ runner.temp }}/signing
+          if-no-files-found: error
