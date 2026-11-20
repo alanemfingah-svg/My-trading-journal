@@ -40,6 +40,7 @@ import {
 import { calculatedGross } from "../domain/backtest-metrics";
 import { createSubmitGate } from "../domain/trade-repository";
 import { AnalyticsPanel } from "./analytics-panels";
+import { ContextualSourceCharts } from "./source-charts";
 
 type View =
   | { name: "list" }
@@ -234,6 +235,7 @@ export function BacktestingHome() {
       {view.name === "run" && run && report ? (
         <>
           <AnalyticsPanel title="Run analytics" population="run" runId={run.id} phase={run.phase} locked />
+          <ContextualSourceCharts title="Run source charts" population="run" groups={["day", "week", "month"]} runId={run.id} />
           <SectionCard title={run.status}>
             <MetadataText>Snapshot {run.snapshotSha256.slice(0, 12)} · {run.phase}</MetadataText>
             <MetadataText>Open trades: {report.openTrades}. Taken {report.taken}. Skipped {report.skipped}.</MetadataText>

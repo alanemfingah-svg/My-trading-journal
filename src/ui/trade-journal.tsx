@@ -38,6 +38,7 @@ import {
   type TradingSummary,
 } from "../domain/trade-repository";
 import { AnalyticsPanel } from "./analytics-panels";
+import { ContextualSourceCharts } from "./source-charts";
 import { DatabaseStatusBanner } from "./empty-state";
 import { EvidenceStrip } from "./trade-evidence";
 
@@ -153,6 +154,7 @@ export function JournalHome() {
       <SegmentedSelector accessibilityLabel="Trade views" onChange={(next) => { setPage(0); setView(next); }} options={viewChoices.map((item) => ({ id: item.id, label: item.label }))} value={view} />
       <TradeSummaryCard />
       <AnalyticsPanel title="Journal analytics" population={view === "run" ? "run" : view.startsWith("backtest") ? "source-backtest" : "live"} locked />
+      <ContextualSourceCharts title="Source time charts" population={view === "run" ? "run" : view.startsWith("backtest") ? "source-backtest" : "live"} groups={["day", "week", "month"]} accountId={accountId || undefined} modelId={modelId || undefined} symbolId={symbolId || undefined} sessionId={sessionId || undefined} runId={runId || undefined} />
       {accountId || modelId || symbolId || sessionId || runId || markerClass ? <InformationNotice>This list keeps the chart filters. Change the view to look at another population. The charts above do not use the title search.</InformationNotice> : null}
       {rows.length === 0 ? <EmptyState title="No trades in this view" message="Saved local trades appear here. Nothing is invented." /> : null}
       {rows.map((row) => (
@@ -160,7 +162,7 @@ export function JournalHome() {
       ))}
       <SecondaryButton label="Previous page" accessibilityLabel="Previous trade page" onPress={() => setPage((current) => Math.max(0, current - 1))} />
       {rows.length === 50 ? <SecondaryButton label="Next page" accessibilityLabel="Next trade page" onPress={() => setPage((current) => current + 1)} /> : null}
-      <StatusIndicator label="Source charts stay in the Chart tab. This list remains paged by 50." />
+      <StatusIndicator label="The time charts above follow this view. The Chart tab still lists all 75 source charts. This list remains paged by 50." />
       <SecondaryButton label="New Trade" accessibilityLabel="Create a trade" onPress={() => router.push("/trade/new")} />
     </ScreenContainer>
   );

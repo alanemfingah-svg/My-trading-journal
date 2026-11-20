@@ -132,9 +132,9 @@ function hourOf(entry: string | null): { id: string; label: string } | null {
 }
 
 function groupLabel(fact: TradeFact, group: ChartSourceSpec["localGroup"]): { id: string; label: string } | null {
-  if (group === "day") {
-    const day = calendarBucket(fact.entryStart, "day");
-    return day ? { id: day, label: day } : null;
+  if (group === "day" || group === "week" || group === "month") {
+    const bucket = calendarBucket(fact.entryStart, group);
+    return bucket ? { id: bucket, label: bucket } : null;
   }
   if (group === "account") return { id: fact.accountId ?? "unset", label: fact.accountLabel ?? "No account" };
   if (group === "model") return { id: fact.modelId ?? "unset", label: fact.modelLabel ?? "No model" };
@@ -220,16 +220,17 @@ export function chartFromFacts(
       if (value === null) excluded += cell.facts.length;
       else included += cell.facts.length;
     } else if (spec.localMeasure === "net") {
-      const priced = cell.facts.filter((fact) => fact.status === "Closed" && strictDecimal(fact.netPnl) !== null && fact.currency);
-      const currencies = new Set(priced.map((fact) => fact.currency));
-      if (priced.length === 0 || currencies.size !== 1) {
+      const closed = cell.facts.filter((fact) => fact.status === "Closed" && strictDecimal(fact.netPnl) !== null);
+      const labeled = [...new Set(closed.flatMap((fact) => fact.currency ? [fact.currency] : []))];
+      const unlabeled = closed.some((fact) => !fact.currency);
+      if (closed.length === 0 || labeled.length > 1 || (labeled.length === 1 && unlabeled)) {
         value = null;
         excluded += cell.facts.length;
       } else {
-        value = sumDecimal(priced.map((fact) => strictDecimal(fact.netPnl) ?? "0"));
-        currency = priced[0]?.currency ?? null;
-        included += priced.length;
-        excluded += cell.facts.length - priced.length;
+        value = sumDecimal(closed.map((fact) => strictDecimal(fact.netPnl) ?? "0"));
+        currency = labeled[0] ?? null;
+        included += closed.length;
+        excluded += cell.facts.length - closed.length;
       }
     } else {
       const field = spec.localMeasure === "marker-sum" ? "actualRr" : "maxRr";
@@ -255,19 +256,27 @@ export function chartFromFacts(
   if (spec.cumulative && spec.localMeasure === "net" && spec.localGroup === "day") {
     series = series.map((item) => {
       let running = new Decimal(0);
+      let seenCurrency: string | null | undefined;
+      let blocked = false;
       return {
         ...item,
         points: item.points.map((point) => {
-          if (point.value === null) return point;
+          if (blocked || point.value === null) return blocked && point.value !== null ? { ...point, value: null } : point;
+          if (seenCurrency === undefined) seenCurrency = point.currency;
+          else if (seenCurrency !== point.currency) {
+            blocked = true;
+            return { ...point, value: null };
+          }
           running = running.plus(point.value);
           return { ...point, value: canonicalize(running) };
         }),
       };
     });
   }
+  const anyNull = series.some((item) => item.points.some((point) => point.value === null));
   const status: SeriesStatus = series.every((item) => item.points.every((point) => point.value === null))
     ? "unavailable"
-    : excluded > 0
+    : excluded > 0 || anyNull
       ? "partial"
       : "available";
   const message = spec.cumulative && spec.localGroup !== "day"

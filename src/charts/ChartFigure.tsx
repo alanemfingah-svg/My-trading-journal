@@ -35,7 +35,7 @@ export function ChartFigure(props: { title: string; data: ChartData; kind: "bar"
       <SupportingText>{props.title}</SupportingText>
       <SupportingText>{props.data.message}</SupportingText>
       <Svg width={width} height={height} accessibilityElementsHidden>
-        {props.kind === "bar" ? barBoxes(visible, width, height).map((box, index) => box.value === null || box.height === 0 ? null : (
+        {props.kind === "bar" ? barBoxes(visible, width, height).map((box, index) => box.value === null ? null : (
           <Rect key={box.id} x={box.x} y={box.y} width={box.width} height={box.height} fill={[theme.color.positive, theme.color.negative, theme.color.info, theme.color.warning, theme.color.accent, theme.color.neutral][index % 6]} onPress={() => choose(box.id)} />
         )) : null}
         {props.kind === "line" ? (

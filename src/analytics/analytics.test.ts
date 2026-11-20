@@ -1,9 +1,13 @@
 import { readFileSync } from "node:fs";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
 import { openNodeMemoryDatabase } from "../database/node-connection";
 import { initializeFoundation } from "../database/open-journal";
+import { ChartFigure } from "../charts/ChartFigure";
 import { barBoxes, chartSummary, donutArcs, linePoints, tooltipText } from "../charts/layout";
+import { ThemeProvider } from "../design-system/theme";
 import { calculatedGross, cumulativeNet, extremeTrade, winRate, type BacktestSample } from "../domain/backtest-metrics";
 import { createStudy, recordObservation, runReport, startRun } from "../domain/backtest-repository";
 import { listTrades, tradingSummary } from "../domain/trade-repository";
@@ -11,7 +15,7 @@ import { loadFacts } from "./load-facts";
 import { mapSourceChart } from "./map-source-chart";
 import { calendarBucket, withinPeriod } from "./periods";
 import { originOf, selectPopulation, type TradeFact } from "./population";
-import { chartFromFacts, classificationChart, populationReport } from "./series";
+import { chartFromFacts, classificationChart, populationReport, type ChartData } from "./series";
 import { SOURCE_CHARTS } from "./source-registry";
 
 const catalog = JSON.parse(readFileSync("docs/source-reconstruction/prompt-03/exports/view-catalog.json", "utf8")) as {
@@ -84,6 +88,10 @@ describe("source chart registry", () => {
     expect(SOURCE_CHARTS.filter((chart) => chart.status === "unavailable")).toHaveLength(0);
     expect(SOURCE_CHARTS.every((chart) => chart.localGroup !== "none" && chart.localMeasure !== "none" && chart.renderer !== "none")).toBe(true);
     expect(SOURCE_CHARTS.every((chart, index) => chart.reason.length > 0 && JSON.stringify(chart) === JSON.stringify(mapSourceChart(charts[index]!)))).toBe(true);
+    expect(SOURCE_CHARTS.filter((chart) => chart.name === "Weekly" || chart.name === "Weekly P/L").every((chart) => chart.localGroup === "week")).toBe(true);
+    expect(SOURCE_CHARTS.filter((chart) => chart.name === "Monthly" || chart.name === "Monthly P/L").every((chart) => chart.localGroup === "month")).toBe(true);
+    expect(SOURCE_CHARTS.filter((chart) => chart.localGroup === "week")).toHaveLength(3);
+    expect(SOURCE_CHARTS.filter((chart) => chart.localGroup === "month")).toHaveLength(2);
   });
 });
 
@@ -153,6 +161,17 @@ describe("financial metrics", () => {
     ], { id: "net", name: "Net", localGroup: "account", localMeasure: "net", stackProperty: null, cumulative: false, renderer: "bar" });
     expect(chart.status).toBe("unavailable");
     expect(chart.series[0]?.points[0]?.value).toBeNull();
+    const unlabeled = chartFromFacts([
+      fact({ id: "plain-a", accountId: "desk", accountLabel: "Desk", netPnl: "2", grossPnl: "3", fees: "1", currency: null }),
+      fact({ id: "plain-b", accountId: "desk", accountLabel: "Desk", netPnl: "4", grossPnl: "4", fees: "0", currency: null }),
+    ], { id: "net", name: "Net", localGroup: "account", localMeasure: "net", stackProperty: null, cumulative: false, renderer: "bar" });
+    expect(unlabeled.series[0]?.points[0]?.value).toBe("6");
+    expect(unlabeled.series[0]?.points[0]?.currency).toBeNull();
+    const mixedBlank = chartFromFacts([
+      fact({ id: "plain", accountId: "desk", accountLabel: "Desk", netPnl: "2", grossPnl: "2", fees: "0", currency: null }),
+      fact({ id: "coded", accountId: "desk", accountLabel: "Desk", netPnl: "4", grossPnl: "4", fees: "0", currency: "EUR" }),
+    ], { id: "net", name: "Net", localGroup: "account", localMeasure: "net", stackProperty: null, cumulative: false, renderer: "bar" });
+    expect(mixedBlank.series[0]?.points[0]?.value).toBeNull();
     const split = chartFromFacts([
       fact({ id: "a", accountId: "desk", accountLabel: "Desk", netPnl: "2", grossPnl: "2", fees: "0", currency: "USD" }),
       fact({ id: "b", accountId: "other", accountLabel: "Other", netPnl: "4", grossPnl: "4", fees: "0", currency: "USD" }),
@@ -197,6 +216,44 @@ describe("chart geometry", () => {
     const boxes = barBoxes([{ id: "loss", label: "Loss", value: "-1.50" }], 100, 40);
     expect(boxes[0]?.value).toBe("-1.50");
     expect(boxes[0]?.height).toBeGreaterThan(0);
+    expect(boxes[0]?.y).toBe(0);
+    const signed: ChartData = {
+      status: "partial",
+      message: "One value is absent.",
+      unit: "money",
+      included: 4,
+      excluded: 0,
+      series: [{
+        id: "signed",
+        label: "Signed",
+        points: [
+          { id: "up", label: "Up", value: "2", currency: null },
+          { id: "down", label: "Down", value: "-1.50", currency: null },
+          { id: "flat", label: "Flat", value: "0", currency: null },
+          { id: "gap", label: "Gap", value: null, currency: null },
+        ],
+      }],
+    };
+    const html = renderToStaticMarkup(createElement(ThemeProvider, null, createElement(ChartFigure, { title: "Signed", data: signed, kind: "bar" })));
+    const rects = [...html.matchAll(/<rect\b[^>]*>/g)].map((match) => {
+      const tag = match[0];
+      const read = (name: string) => Number(tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1] ?? "NaN");
+      return { y: read("y"), height: read("height") };
+    });
+    const width = Number(html.match(/<svg\b[^>]*\swidth="([^"]+)"/)?.[1]);
+    const height = Number(html.match(/<svg\b[^>]*\sheight="([^"]+)"/)?.[1]);
+    const drawn = barBoxes(signed.series[0]!.points, width, height).filter((box) => box.value !== null);
+    const baseline = drawn.find((box) => box.value === "0")?.y;
+    expect(rects).toHaveLength(3);
+    expect(html).toContain(chartSummary("Signed", signed.series[0]!.points));
+    expect(drawn.map((box) => box.value)).toEqual(["2", "-1.50", "0"]);
+    expect(rects[0]?.height).toBeGreaterThan(0);
+    expect(rects[0]?.y).toBeLessThan(baseline ?? 0);
+    expect((rects[0]?.y ?? 0) + (rects[0]?.height ?? 0)).toBeCloseTo(baseline ?? NaN);
+    expect(rects[1]?.height).toBeGreaterThan(0);
+    expect(rects[1]?.y).toBeCloseTo(baseline ?? NaN);
+    expect(rects[2]?.height).toBe(0);
+    expect(rects[2]?.y).toBeCloseTo(baseline ?? NaN);
     expect(linePoints([{ id: "a", label: "a", value: null }], 100, 40)).toEqual([]);
     expect(donutArcs([{ id: "a", label: "a", value: "0" }])).toEqual([]);
     expect(tooltipText("January", "1.25", "money", "USD")).toBe("January: 1.25 USD (money)");

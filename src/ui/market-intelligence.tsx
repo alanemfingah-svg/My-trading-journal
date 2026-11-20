@@ -66,9 +66,10 @@ export function MarketIntelligenceScreen() {
   async function loadAuctions(force = false) {
     const result = await refreshTreasury({
       online,
-      cache: force ? null : auctions,
+      cache: auctions,
       now: new Date().toISOString(),
       lastError: force ? null : treasuryError,
+      force,
       fetcher: async (url) => {
         try {
           const response = await fetch(url);

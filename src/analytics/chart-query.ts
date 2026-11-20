@@ -19,15 +19,16 @@ const junctions: readonly { group: LocalGroup; table: string; trade: "source_id"
 export function factsForChart(
   facts: readonly TradeFact[],
   spec: Pick<ChartSourceSpec, "localFilter" | "relationScope">,
-  scope: { readonly accountId?: string; readonly modelId?: string } = {},
+  scope: { readonly accountId?: string; readonly modelId?: string; readonly symbolId?: string; readonly sessionId?: string; readonly runId?: string } = {},
 ): TradeFact[] {
   return facts.filter((fact) => {
     if (spec.localFilter === "exclude-open" && fact.status === "Open") return false;
-    if (spec.relationScope === "require-account-and-model") {
-      if (!fact.accountId || !fact.modelId) return false;
-      if (scope.accountId && fact.accountId !== scope.accountId) return false;
-      if (scope.modelId && fact.modelId !== scope.modelId) return false;
-    }
+    if (spec.relationScope === "require-account-and-model" && (!fact.accountId || !fact.modelId)) return false;
+    if (scope.accountId && fact.accountId !== scope.accountId) return false;
+    if (scope.modelId && fact.modelId !== scope.modelId) return false;
+    if (scope.symbolId && fact.symbolId !== scope.symbolId) return false;
+    if (scope.sessionId && fact.sessionId !== scope.sessionId) return false;
+    if (scope.runId && fact.runId !== scope.runId) return false;
     return true;
   });
 }
@@ -115,8 +116,10 @@ export function chartCacheKey(input: {
   readonly period: string;
   readonly accountId: string;
   readonly modelId: string;
+  readonly symbolId?: string;
+  readonly sessionId?: string;
   readonly currency: string;
   readonly revision: number;
 }): string {
-  return [input.viewId, input.population, input.period, input.accountId, input.modelId, input.currency, String(input.revision)].join("|");
+  return [input.viewId, input.population, input.period, input.accountId, input.modelId, input.symbolId ?? "", input.sessionId ?? "", input.currency, String(input.revision)].join("|");
 }
