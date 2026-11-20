@@ -22,6 +22,10 @@ if [[ ! -f "$KEYSTORE" ]]; then
   echo "The keystore file is missing. The APK was not signed." >&2
   exit 1
 fi
+if [[ -z "${STORE_PASS:-}" && -n "${STORE_PASS_FILE:-}" ]]; then
+  STORE_PASS="$(tr -d '\n' < "$STORE_PASS_FILE")"
+  export STORE_PASS
+fi
 if [[ -z "${STORE_PASS:-}" ]]; then
   echo "STORE_PASS is not set. The APK was not signed." >&2
   exit 1

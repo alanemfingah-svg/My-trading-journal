@@ -34,8 +34,9 @@ jobs:
           set +o pipefail
           yes | "$SDK/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
           set -o pipefail
-          "$SDK/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-35" "build-tools;35.0.0" "ndk;27.1.12297006"
+          "$SDK/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-37" "build-tools;37.0.0" "ndk;27.1.12297006"
           echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
       - run: npm ci
       - name: Create a release keystore outside the repository
         run: |
@@ -49,7 +50,7 @@ jobs:
           printf '%s\n' "$STORE_PASS" > "$RUNNER_TEMP/signing/store-pass.txt"
           chmod 600 "$KEYSTORE" "$RUNNER_TEMP/signing/store-pass.txt"
           echo "TMJ_KEYSTORE=$KEYSTORE" >> "$GITHUB_ENV"
-          echo "STORE_PASS=$STORE_PASS" >> "$GITHUB_ENV"
+          echo "STORE_PASS_FILE=$RUNNER_TEMP/signing/store-pass.txt" >> "$GITHUB_ENV"
       - name: Build the signed APK
         run: bash scripts/android-release.sh
       - uses: actions/upload-artifact@v4
