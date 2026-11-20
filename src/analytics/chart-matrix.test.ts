@@ -19,6 +19,7 @@ import { chartsAffectedBy, type ChartSourceSpec } from "./map-source-chart";
 import { calendarBucket } from "./periods";
 import { originOf, selectPopulation, type TradeFact } from "./population";
 import { ChartFigure } from "../charts/ChartFigure";
+import { barBoxes, chartSummary } from "../charts/layout";
 import { ThemeProvider } from "../design-system/theme";
 import { chartFromFacts, type ChartData, type ChartMemberships } from "./series";
 import { SOURCE_CHARTS } from "./source-registry";
@@ -202,6 +203,14 @@ function expectedSeries(chart: ChartSourceSpec, rows: readonly TradeFact[], link
   });
 }
 
+function rectAttributes(html: string): { y: number; height: number }[] {
+  return [...html.matchAll(/<rect\b[^>]*>/g)].map((match) => {
+    const tag = match[0];
+    const read = (name: string) => Number(tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1] ?? "NaN");
+    return { y: read("y"), height: read("height") };
+  });
+}
+
 function tagCount(html: string, tag: string): number {
   return html.match(new RegExp(`<${tag}\\b`, "g"))?.length ?? 0;
 }
@@ -246,8 +255,22 @@ function assertMounted(chart: ChartSourceSpec, data: ChartData): "marks" | "empt
     expect(arcs, chart.id).toBe(0);
     return drawn.length > 0 ? "marks" : "zero";
   }
-  const bars = visible.filter((point) => point.value !== null && Number(point.value) !== 0);
+  const bars = visible.filter((point) => point.value !== null && Number.isFinite(Number(point.value)));
   expect(rects, `${chart.id} ${chart.name} ${visible.map((point) => String(point.value)).join(",")}`).toBe(bars.length);
+  const drawn = rectAttributes(html);
+  const width = Number(html.match(/<svg\b[^>]*\swidth="([^"]+)"/)?.[1] ?? "0");
+  const height = Number(html.match(/<svg\b[^>]*\sheight="([^"]+)"/)?.[1] ?? "0");
+  const boxes = barBoxes(visible, width, height).filter((box) => box.value !== null);
+  expect(drawn, chart.id).toHaveLength(boxes.length);
+  for (let index = 0; index < boxes.length; index += 1) {
+    const box = boxes[index]!;
+    const rect = drawn[index]!;
+    const numeric = Number(box.value);
+    expect(rect.y, `${chart.id} ${box.value}`).toBeCloseTo(box.y);
+    expect(rect.height, `${chart.id} ${box.value}`).toBeCloseTo(box.height);
+    if (numeric === 0) expect(rect.height, chart.id).toBe(0);
+    if (numeric !== 0) expect(rect.height, chart.id).toBeGreaterThan(0);
+  }
   expect(circles, chart.id).toBe(0);
   expect(arcs, chart.id).toBe(0);
   return bars.length > 0 ? "marks" : "zero";
@@ -325,7 +348,25 @@ describe("each source chart", () => {
       }
     }
     expect(blocked).toEqual([]);
-    expect(withoutMarks).toEqual(["70732844-b64c-8362-8079-08b7041fffd4 Hours P/L bar"]);
+    expect(withoutMarks).toEqual([]);
+    const hoursId = "70732844-b64c-8362-8079-08b7041fffd4";
+    const hours = SOURCE_CHARTS.find((chart) => chart.id === hoursId);
+    if (!hours) throw new Error(hoursId);
+    const hoursFacts = factsForChart(selectPopulation(liveFacts, "live"), hours);
+    const hoursData = chartFromFacts(hoursFacts, hours, memberships);
+    const hoursPoints = hoursData.series.flatMap((series) => series.points);
+    expect(hoursPoints.filter((point) => point.value === null)).toHaveLength(2);
+    expect(hoursPoints.filter((point) => point.value === "0")).toHaveLength(1);
+    expect(hoursData.status).not.toBe("empty");
+    const hoursHtml = mounted(hours, hoursData);
+    expect(hoursHtml).toContain(chartSummary(hours.name ?? hours.id, hoursPoints));
+    expect(tagCount(hoursHtml, "rect")).toBe(1);
+    const hoursRect = rectAttributes(hoursHtml)[0];
+    const hoursWidth = Number(hoursHtml.match(/<svg\b[^>]*\swidth="([^"]+)"/)?.[1]);
+    const hoursHeight = Number(hoursHtml.match(/<svg\b[^>]*\sheight="([^"]+)"/)?.[1]);
+    const hoursBaseline = barBoxes(hoursPoints, hoursWidth, hoursHeight).find((box) => box.value === "0");
+    expect(hoursRect?.height).toBe(0);
+    expect(hoursRect?.y).toBe(hoursBaseline?.y);
     expect(pointsOf("e0d32844-b64c-822d-aca6-08f51284e2fd")).toEqual([
       { id: "desk", points: [["2026-01-05", "9", null], ["2026-01-06", "9", null], ["2026-01-12", "12", null]] },
       { id: "other", points: [["2026-02-03", "20", "EUR"]] },
