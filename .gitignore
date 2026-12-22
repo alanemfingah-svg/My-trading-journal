@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Expo and generated builds
+.expo/
+dist/
+web-build/
+coverage/
+expo-env.d.ts
+/ios
+/android
+
+# Native build outputs
+.kotlin/
+*.apk
+*.aab
+*.orig.*
+
+# Databases, journal data, and backups
+*.db
+*.sqlite
+*.sqlite3
+*.journal
+*.tmj
+*.backup
+/backups/
+/exports/private/
+
+# Signing material and certificates
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+android/key.properties
+
+# Environment files and local credentials
+.env*
+!.env.example
+credentials.json
+google-services.json
+GoogleService-Info.plist
+
+# Tooling and debug
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+*.tsbuildinfo
