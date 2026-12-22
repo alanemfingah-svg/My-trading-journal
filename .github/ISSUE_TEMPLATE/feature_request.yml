@@ -1,0 +1,37 @@
+name: Feature request
+description: Suggest a user-centered improvement.
+title: "[Feature]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help us understand the user problem before proposing implementation details. Do not include sensitive personal or financial information.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the situation and who experiences it.
+    validations:
+      required: true
+  - type: textarea
+    id: desired
+    attributes:
+      label: What would a good solution look like?
+      description: Explain the desired outcome, not necessarily the implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What do you currently do instead?
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data and safety
+      options:
+        - label: I have not included real trade records, account details, credentials, or private backups.
+          required: true
