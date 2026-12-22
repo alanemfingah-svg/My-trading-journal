@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use My Trader's Master Journal in research or software work, please cite the repository."
+title: "My Trader's Master Journal"
+type: software
+authors:
+  - name: "alanemfingah-svg"
+repository-code: "https://github.com/alanemfingah-svg/My-trading-journal"
+license: MIT
+version: "0.1.0"
