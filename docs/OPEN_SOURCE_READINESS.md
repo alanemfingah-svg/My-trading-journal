@@ -10,11 +10,11 @@
 - An Android APK workflow completed successfully, but the APK was not installed or tested on a physical device or emulator.
 - The Android application ID remains provisional.
 - The application reports that Google Drive backup did not run because the required OAuth configuration is absent.
-- An earlier Android workflow uploaded an artifact named `traders-journal-signing-material`. It contains a temporary keystore and password file. Because the repository is now public, this artifact must be deleted immediately. The old signing key must not be reused for a release; generate a new, properly managed key after reviewing the release process.
+- An earlier Android workflow uploaded two artifacts: `traders-journal-signing-material` (temporary keystore and password file) and `traders-journal-apk` (an APK signed with that same temporary key). Because the repository is now public, both historical artifacts must be deleted. Treat the key and password as exposed and never reuse them for a production release; generate a new, properly managed key after reviewing the release process. The updated QA workflow uploads only a short-retention QA APK and never uploads signing material.
 
 ## Required before declaring a public release
 
-- [ ] Delete the historical `traders-journal-signing-material` Actions artifact from run 44679902944.
+- [ ] Delete both historical Actions artifacts from run 44679902944: `traders-journal-signing-material` (ID `14651133984`) and `traders-journal-apk` (ID `14651029244`).
 - [ ] Treat the associated key/password as exposed; do not reuse them for production.
 - [ ] Review all historical workflow artifacts, logs, branches, commits, and pull requests for credentials, personal information, or private data.
 - [ ] Confirm the right to publish every source export, schema, screenshot, icon, font, and other asset.
