@@ -1,0 +1,21 @@
+{
+  "collectionUrl": "collection://30632844-b64c-820b-ab48-07272fe4c474",
+  "query": "SELECT \"Name\" FROM \"collection://30632844-b64c-820b-ab48-07272fe4c474\" LIMIT 100",
+  "columns": [
+    "Name"
+  ],
+  "has_more": false,
+  "rowCount": 3,
+  "error": null,
+  "rows": [
+    {
+      "Name": "Mark Douglas"
+    },
+    {
+      "Name": "Benjamin Graham"
+    },
+    {
+      "Name": "Van K. Tharp"
+    }
+  ]
+}

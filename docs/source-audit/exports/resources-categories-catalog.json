@@ -1,0 +1,24 @@
+{
+  "collectionUrl": "collection://d0232844-b64c-8375-8a55-87cb6d496503",
+  "query": "SELECT \"Name\" FROM \"collection://d0232844-b64c-8375-8a55-87cb6d496503\" LIMIT 100",
+  "columns": [
+    "Name"
+  ],
+  "has_more": false,
+  "rowCount": 4,
+  "error": null,
+  "rows": [
+    {
+      "Name": "Charting Tools"
+    },
+    {
+      "Name": "News & Analysis"
+    },
+    {
+      "Name": "Bond Market"
+    },
+    {
+      "Name": "Economic Calendars"
+    }
+  ]
+}

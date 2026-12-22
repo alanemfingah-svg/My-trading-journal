@@ -1,0 +1,45 @@
+{
+  "collectionUrl": "collection://81732844-b64c-83d7-a883-875cfbd8934a",
+  "query": "SELECT \"Name\" FROM \"collection://81732844-b64c-83d7-a883-875cfbd8934a\" LIMIT 100",
+  "columns": [
+    "Name"
+  ],
+  "has_more": false,
+  "rowCount": 11,
+  "error": null,
+  "rows": [
+    {
+      "Name": "Book"
+    },
+    {
+      "Name": "YouTube"
+    },
+    {
+      "Name": "Notes"
+    },
+    {
+      "Name": "PDF"
+    },
+    {
+      "Name": "Podcast"
+    },
+    {
+      "Name": "Article"
+    },
+    {
+      "Name": "Video"
+    },
+    {
+      "Name": "Project"
+    },
+    {
+      "Name": "Course"
+    },
+    {
+      "Name": "Tool"
+    },
+    {
+      "Name": "Website"
+    }
+  ]
+}

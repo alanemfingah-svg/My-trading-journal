@@ -1,0 +1,97 @@
+{
+  "books": [
+    {
+      "title": "The Intelligent Investor",
+      "pages": "640",
+      "authors": [
+        "Benjamin Graham"
+      ],
+      "categories": [],
+      "readingProgress": "not exported"
+    },
+    {
+      "title": "Trade Your Way to Financial Freedom",
+      "pages": "636",
+      "authors": [
+        "Van K. Tharp"
+      ],
+      "categories": [],
+      "readingProgress": "not exported"
+    },
+    {
+      "title": "The Disciplined Trader",
+      "pages": "256",
+      "authors": [
+        "Mark Douglas"
+      ],
+      "categories": [],
+      "readingProgress": "not exported"
+    },
+    {
+      "title": "Trading In The Zone",
+      "pages": "240",
+      "authors": [
+        "Mark Douglas"
+      ],
+      "categories": [],
+      "readingProgress": "not exported"
+    }
+  ],
+  "authors": [
+    "Mark Douglas",
+    "Van K. Tharp",
+    "Benjamin Graham"
+  ],
+  "categories": [],
+  "quotes": [
+    {
+      "quote": "The key to successful trading is emotional control."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Barchart",
+      "url": "https://www.barchart.com/"
+    },
+    {
+      "title": "TradingView",
+      "url": "Tradingview.com"
+    },
+    {
+      "title": "ForexFactory",
+      "url": "forexfactory.com"
+    },
+    {
+      "title": "Treasury Auctions",
+      "url": "https://treasurydirect.gov/auctions/upcoming/"
+    },
+    {
+      "title": "Excalidraw",
+      "url": ""
+    },
+    {
+      "title": "Myfxbook",
+      "url": "https://www.myfxbook.com/"
+    }
+  ],
+  "resourceCategories": [
+    "News & Analysis",
+    "Bond Market",
+    "Charting Tools",
+    "Economic Calendars"
+  ],
+  "resourceTypes": [
+    "Book",
+    "Video",
+    "Course",
+    "Article",
+    "PDF",
+    "Tool",
+    "Project",
+    "Notes",
+    "Podcast",
+    "Website",
+    "YouTube"
+  ],
+  "excluded": "Pages Read, ratings, started and finished dates, and pin flags were not exported."
+}
