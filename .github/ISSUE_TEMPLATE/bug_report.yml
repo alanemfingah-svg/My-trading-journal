@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a reproducible problem using synthetic or non-sensitive data.
+title: "[Bug]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the journal. **Do not include real trading records, account statements, credentials, database files, backup archives, or screenshots with personal information.**
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the behavior and what you expected instead.
+      placeholder: A clear and concise description.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Use synthetic examples only.
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Observe...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version or commit
+      placeholder: 0.1.0 / commit SHA
+    validations:
+      required: false
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Environment
+      options:
+        - Android physical device
+        - Android emulator
+        - Expo web preview
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs or screenshots
+      description: Remove tokens, personal details, financial information, and identifiers before sharing.
+      placeholder: Paste only sanitized technical output.
+    validations:
+      required: false
