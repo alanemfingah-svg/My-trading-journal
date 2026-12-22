@@ -4,11 +4,25 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "app/**"
+      - "src/**"
+      - "scripts/**"
+      - "*.js"
+      - "*.jsx"
+      - "*.ts"
+      - "*.tsx"
   pull_request:
     branches:
       - main
-  schedule:
-    - cron: "13 4 * * 1"
+    paths:
+      - "app/**"
+      - "src/**"
+      - "scripts/**"
+      - "*.js"
+      - "*.jsx"
+      - "*.ts"
+      - "*.tsx"
   workflow_dispatch:
 
 permissions:
