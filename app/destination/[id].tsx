@@ -13,6 +13,8 @@ import {
   SecondaryButton,
 } from "../../src/design-system/components";
 import { BiasReviewScreen, FinanceTrackerScreen } from "../../src/ui/analytics-panels";
+import { BackupScreen } from "../../src/ui/backup-screen";
+import { LibraryScreen, NotebookScreen } from "../../src/ui/library";
 import { BacktestingHome } from "../../src/ui/backtesting";
 import { MarketIntelligenceScreen } from "../../src/ui/market-intelligence";
 import { ConfigurationEditor } from "../../src/ui/configuration-editor";
@@ -38,6 +40,9 @@ export default function DestinationScreen() {
   if (destination.id === "system") return <ConfigurationIndex />;
   if (destination.id === "backtesting") return <BacktestingHome />;
   if (destination.id === "finance-tracker") return <FinanceTrackerScreen />;
+  if (destination.id === "bookshelf") return <LibraryScreen />;
+  if (destination.id === "notebook") return <NotebookScreen />;
+  if (destination.id === "settings") return <BackupScreen />;
   if (destination.id === "resources") return <MarketIntelligenceScreen />;
   if (destination.id === "bias-review") return <BiasReviewScreen />;
   const blueprint = screenBlueprints[destination.id];

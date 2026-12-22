@@ -81,7 +81,12 @@ export async function loadFinanceBalances(connection: SqlConnection): Promise<Fi
       balances.push({ id: account.id, label: account.name || "Untitled account", currency: null, balance: null, reason: "The account has no currency, so its balance is not summed." });
       continue;
     }
-    let total = new Decimal(strictDecimal(account.initial_amount) ?? "0");
+    const opening = strictDecimal(account.initial_amount);
+    if (opening === null) {
+      balances.push({ id: account.id, label: account.name || "Untitled account", currency, balance: null, reason: "The opening amount is missing, so it is not treated as zero." });
+      continue;
+    }
+    let total = new Decimal(opening);
     for (const row of incomes) total = total.plus(strictDecimal(row.amount) ?? "0");
     for (const row of expenses) total = total.minus(strictDecimal(row.amount) ?? "0");
     for (const row of inbound) total = total.plus(strictDecimal(row.amount) ?? "0");

@@ -34,6 +34,7 @@ const config: ExpoConfig = {
   ],
   android: {
     package: PROVISIONAL_ANDROID_PACKAGE,
+    versionCode: 1,
     predictiveBackGestureEnabled: false,
     adaptiveIcon: {
       backgroundColor: "#E6F4FE",

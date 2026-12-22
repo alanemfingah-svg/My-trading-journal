@@ -272,6 +272,19 @@ INSERT OR IGNORE INTO mistake_catalog (id, name, category) VALUES
   ('mistake-plan', 'No plan', 'process');
 `;
 
+export const BACKUP_LOG_MIGRATION_VERSION = "009_backup_log";
+
+export const BACKUP_LOG_MIGRATION_SQL = `
+CREATE TABLE IF NOT EXISTS backup_log (
+  id TEXT PRIMARY KEY NOT NULL,
+  channel TEXT NOT NULL CHECK (channel IN ('local', 'drive')),
+  created_at TEXT NOT NULL,
+  status TEXT NOT NULL CHECK (status IN ('prepared', 'completed', 'not-transferred', 'failed')),
+  message TEXT NOT NULL,
+  content_sha256 TEXT
+);
+`;
+
 export const TAG_MIGRATION_VERSION = "008_self_report_tags";
 
 export const TAG_MIGRATION_SQL = `
